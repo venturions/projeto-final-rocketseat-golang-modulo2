@@ -1,0 +1,10000 @@
+Ālwārkurichchi;87.0
+Archdale;82.0
+Bāba Bakāla;-62.0
+Regina;58.4
+Twinsburg;-95.3
+Padre Las Casas;95.1
+La Sierra;-0.6
+Baroda;-65.0
+Grand Bourg;-15.9
+Androka;-55.2
+Staszów;27.6
+Leutenbach;80.1
+Ubalá;91.5
+Launceston;-56.5
+Gioia del Colle;-21.1
+Tasikmalaya;87.9
+Río Bueno;-9.2
+Garlasco;-37.0
+Cavriglia;-1.7
+Vacaria;78.1
+Saito;-92.4
+Maqsūda;95.4
+Whittlesey;-23.2
+San Alejo;-67.1
+Johns Creek;27.3
+Tepic;82.0
+Mananara Avaratra;-3.9
+Bimo;-79.2
+Conner;98.9
+Ādaži;-89.3
+Madison Heights;-23.9
+Baraçlândia;67.2
+West Seneca;-65.3
+Diinsoor;-56.7
+Tecklenburg;83.5
+Beringovskiy;-66.1
+Karianga;-72.2
+Taylors;-88.7
+Castiglion Fiorentino;-78.6
+Edwardsville;41.8
+Glückstadt;63.7
+Iwate;5.6
+Karūr;38.8
+Aizawa;52.7
+Saint-Herblain;29.9
+Sicuani;32.6
+Pointe-Claire;-1.2
+Ribeira Grande;-56.6
+Flieden;-29.2
+Arma;-97.8
+West Caln;-96.9
+Butare;85.7
+Bijai;18.8
+Raynham;-48.4
+Ézanville;38.8
+Orlu;13.7
+Sudipen;-81.5
+Bounaamane;52.2
+Cruz Grande;-65.0
+Velasco Ibarra;47.3
+Belousovo;26.8
+Dunfermline;94.6
+Hershey;-39.1
+Central District;-85.4
+Morwell;83.0
+Papillion;35.7
+Nuevo Casas Grandes;76.8
+San Roque;-29.5
+Sennan;78.3
+Dokuchaievsk;56.8
+Chiampo;31.6
+Gazojak;-83.0
+Giffnock;-0.6
+Yōrō;-70.3
+San Marzano sul Sarno;-77.5
+Saint-Lys;-18.9
+Ban Bo Phlap;56.5
+Cunén;-30.7
+Altlandsberg;-81.6
+Sultanbeyli;-7.7
+Rengo;-37.7
+Cantagalo;49.2
+Morges;62.3
+Neyshābūr;-9.6
+Katangi;-91.4
+Küçükçekmece;52.4
+Cavriglia;74.7
+Putignano;-94.2
+Juan de Acosta;-55.0
+Aourir;85.6
+Le Pont-de-Claix;-78.0
+Lower Macungie;-70.8
+Anta;98.7
+Diébougou;-21.6
+Clemencia;83.7
+Mbalmayo;63.3
+Kouka;48.5
+Calauan;-4.8
+Ptolemaḯda;54.3
+Blomberg;97.0
+Wŏnsan;49.8
+Mānjhi;-53.4
+Queen Creek;0.9
+Welland;-34.5
+North Bergen;7.0
+Châlette-sur-Loing;60.1
+Payerne;6.7
+Ayagawa;-83.3
+Bainbridge Island;39.3
+Karattuppālaiyam;68.9
+Palos de la Frontera;-93.5
+Lobogo;-58.9
+Hallbergmoos;-68.4
+Jaguari;-5.0
+Yurga;-23.0
+Dimasalang;11.0
+Sütçüler;44.6
+Masamagrell;-72.2
+Babayevo;-19.8
+Hungund;-59.5
+Norðragøta;-92.1
+El Ayote;-11.9
+Santa Maria a Monte;17.2
+Tunguskhaya;-62.7
+Hueytown;47.8
+Aït Tamlil;66.0
+Ganshoren;-37.8
+East Retford;-86.0
+Amadeo;-46.6
+Golbāf;-89.4
+Clarkstown;17.6
+Songkhla;37.6
+Erbil;-33.5
+Babhangāwān;-22.0
+Poselikha;7.8
+Tejupilco;-33.9
+Gračanica;18.9
+Iskapālem;-71.8
+Yeola;-33.1
+Alcácer do Sal;-91.3
+Vignola;-67.6
+Hire Megalageri;-82.4
+Kumagaya;-34.5
+Mandalapalle;64.7
+Jīran;79.5
+Saint Neots;-71.9
+Al Madrah Samā’il;-58.6
+Métouia;71.8
+Chaoshan;-84.0
+Linquan;-6.0
+La Nucía;18.3
+Torre del Mar;82.9
+Ocara;-27.6
+Bouarouss;-87.8
+Guinguinéo;83.1
+Hakha;68.4
+Donmatías;-76.7
+Lohna;77.2
+Vangaindrano;-5.4
+Svitlovodsk;42.8
+Monastir;-22.1
+Stoke-on-Trent;-69.0
+Nāgasamudra;25.4
+Karungu;43.1
+Relizane;91.5
+Azzaba;47.3
+Sonoita;4.5
+Port Alberni;77.0
+Terre Neuve;-22.6
+Ţanţā;73.0
+Dodworth;0.0
+Perito Moreno;-74.7
+Khirpai;89.0
+Sīlaiyampatti;96.1
+East Greenbush;-90.9
+Ban Chang;-64.6
+Yulee;7.2
+Diamou;10.3
+Prosper;4.7
+Playa Vicente;-63.1
+Inole;62.4
+Tounfafi;-70.9
+San Sebastián de los Reyes;57.9
+Malo Crniće;51.4
+Kocaeli;27.5
+Catania;-70.8
+Amnéville;78.4
+Józefosław;-98.4
+Treuchtlingen;-52.8
+Lohiān;-55.5
+Miyaki;79.4
+Ratlām;10.8
+Agar;-71.6
+Dazaifu;-39.3
+Clovis;-76.1
+Penugonda;27.0
+Kaunas;19.1
+Ban Ngio Ngam;21.0
+Wiwilí;-32.7
+Koani;81.5
+Ban Mae Chedi;90.9
+Campoalegre;-80.7
+Bad Vilbel;0.3
+Justice;35.1
+Nur-Sultan;58.4
+Aït Faska;-84.2
+Zawyat Sidi al Mekki;-2.4
+Spáta;20.4
+Steinkjer;42.7
+Boise;14.1
+Magwe;69.0
+Almusafes;7.2
+Mikhaylovka;-65.0
+Kavaratti;-30.6
+Tufānganj;10.6
+Country Walk;5.5
+Teófilo Otoni;-7.8
+Brewer;-40.7
+Mansfield;36.9
+Marpingen;96.3
+Raha;15.7
+Emmen;-34.9
+Boha;-91.8
+Wasquehal;-64.5
+Bekapaika;-21.1
+Boise;-87.0
+Gualán;92.0
+Benicasim;-81.5
+Sandbach;-23.7
+Abéché;20.5
+Ganeshpur;-56.1
+Rockingham;35.2
+Quesada;-96.1
+Tougué;-98.1
+Tlacolula de Matamoros;-73.2
+Ter Apel;-55.5
+Grand-Couronne;-15.3
+Swanage;58.0
+North Versailles;8.3
+Tūkrah;27.8
+Stone Ridge;-71.6
+Yangirabot;-11.5
+Sarapul;-75.2
+Rottingdean;-54.8
+Zhongxiang;-45.7
+Shinozaki;93.4
+Bad König;-95.2
+Xinyuan;-50.9
+Canford Cliffs;14.9
+Sidi Tabet;6.2
+Manchester;8.1
+Vendrell;-43.5
+Tagajō;-19.2
+Vöcklabruck;-66.4
+Dimāpur;36.8
+Fucecchio;53.6
+Tüp;-7.0
+Hatogaya-honchō;0.7
+Hunasamaranhalli;18.6
+Apucarana;-45.2
+Xalapa;-75.6
+Atascocita;63.4
+Te Anau;-67.2
+Behara;-33.7
+Laramie;19.8
+Capitão Poço;-92.2
+Seekonk;36.0
+Attleborough;15.3
+Bluffdale;-11.4
+Farāshband;18.4
+Madan;-4.8
+Rimini;3.1
+Ménaka;31.0
+Maputo;42.5
+St. Albert;-60.5
+Monterey Park;48.9
+Woodlyn;46.1
+Jaqma;-47.5
+Jiexiu;-70.8
+Löningen;17.6
+Old Orchard Beach;-68.2
+Taihe;22.3
+Pānchi;78.2
+Carleton Place;34.0
+Sayville;-78.3
+Rāyavaram;-12.8
+Zhangping;97.9
+Gabrovo;-33.9
+São Bento;-15.6
+Xiva;-39.5
+Piraçununga;-31.3
+Gdynia;-35.0
+Castaños;26.8
+Kāmthi;84.8
+Arsanjān;-50.3
+Senda;97.8
+Jastrzębie-Zdrój;62.3
+Alhama de Murcia;-61.7
+’s-Gravenzande;24.1
+Chelmsford;5.0
+Beilngries;-15.1
+Wad Medani;24.3
+Gilgit;-67.7
+Papeete;21.2
+Blackfoot;-75.8
+Horgen;6.7
+North Adams;84.1
+Vargem Grande do Sul;-97.6
+Tourlaville;34.7
+Juan Aldama;36.5
+Chervonopartyzansk;86.5
+Mablethorpe;87.2
+Gubakha;-49.8
+Zacualpan de Amilpas;34.0
+Wŏnsan;-76.4
+Unterföhring;-9.4
+Olten;41.6
+Morganton;-54.3
+Nelspruit;-52.6
+Huntley;33.6
+Smižany;-59.6
+Saboyá;-0.2
+Unión de Reyes;-22.0
+Nampula;-20.0
+Lādwa;-89.1
+Sinanpaşa;70.0
+Fort Washington;-56.7
+Raitar;92.3
+Monroe;-57.9
+Puente-Genil;-60.7
+Bandora;59.3
+Lingen;33.8
+Torredonjimeno;61.9
+Castiglion Fiorentino;60.0
+Swellendam;39.0
+Porto Valter;65.7
+New Orleans;33.8
+Ban Phe;35.1
+Sturbridge;25.2
+Ambohidanerana;-54.7
+Rothenburg ob der Tauber;-80.3
+Nemocón;27.2
+General Santos;19.7
+Pakri;-86.4
+Balilihan;32.3
+Maibog;53.8
+Schleiden;-86.9
+Ḩaraḑ;27.9
+Matías Romero;10.9
+Tournon-sur-Rhône;76.4
+Khirkiyān;-63.7
+Horw;-73.0
+Santana do Cariri;-31.2
+Belvidere;50.8
+Dinant;93.6
+Tutrakan;-20.1
+Labinsk;58.1
+Zhetibay;16.0
+Katagami;6.8
+Guruzāla;56.1
+Sannat;-80.2
+Cistérniga;69.1
+La Serena;-62.6
+Tepatlaxco;-50.4
+Kawayan;-29.6
+Soldato-Aleksandrovskoye;-58.4
+Muniz Freire;67.4
+Shalingzicun;-53.7
+Paraćin;6.6
+Baubau;77.0
+Upi;61.9
+Fucecchio;-12.2
+Hakha;-56.2
+Deux-Montagnes;-87.6
+Königstein im Taunus;36.8
+Banora Point;63.3
+Cross Lanes;-49.4
+Kuhsān;80.2
+Carlópolis;-71.8
+Royston;17.0
+Tlacolula de Matamoros;2.7
+Ust’-Kut;68.1
+Kiskőrös;-46.8
+Realeza;-92.7
+Pihra;-25.7
+Berezhany;-44.7
+Berwick;-24.8
+Guntupalle;15.8
+Zumpango del Río;92.5
+Sault Ste. Marie;27.5
+Shentang;21.8
+Zagorje;-74.3
+Waiblingen;64.8
+Carthage;-31.4
+San Pedro de Urabá;-63.2
+Londuimbali;51.0
+Temperley;40.3
+Schiller Park;84.7
+Westmont;-74.3
+Mairi;27.1
+Samaná;47.6
+Farroupilha;-21.3
+Urbana;98.1
+Motomiya;29.5
+Kaniama;96.9
+Woodway;-80.0
+Vedāranniyam;61.7
+Mülheim-Kärlich;11.5
+Tumwater;-11.8
+Ambodimotso Atsimo;25.6
+Yongyang;9.1
+La Tour-de-Peilz;-7.7
+Sechura;-51.4
+Chumpak;43.8
+Al Qurnah;-70.0
+Sesto San Giovanni;-32.8
+Caloocan City;-4.4
+Nosibe;-14.7
+Silvia;-85.2
+Cruz das Almas;43.7
+Panaon;5.9
+Jutiapa;56.2
+Pombas;-67.3
+Kalach;69.3
+Fusō;57.4
+Terrabona;10.1
+Mianyang;95.0
+Campbellton;5.6
+Kastamonu;37.4
+Yorkton;-77.2
+Suzuka;55.4
+Madalena;-95.5
+Trenčín;-9.2
+Rangsdorf;-17.9
+Dorado;-57.1
+Valašské Meziříčí;-53.7
+Mandalapalle;89.1
+Pradera;23.6
+Carlet;-38.9
+Bielsko-Biała;16.1
+Darnah;-14.6
+Ankalgi;2.5
+Liugoucun;-49.5
+Gateway;-11.3
+Minusinsk;-9.7
+Guspini;32.0
+Walton upon Thames;-35.5
+Patna;55.0
+Bogor;-11.8
+Soverato Marina;-21.7
+Andergrove;-81.8
+Kodumudi;-58.8
+Port Coquitlam;-29.2
+Temascal;-5.7
+Dobrna;-38.8
+Andoany;60.0
+Xishrov;20.7
+Küçükçekmece;-66.2
+Perth East;-64.0
+San Felice Circeo;79.4
+Umbrete;6.0
+Castres;33.6
+Kincardine;89.3
+Ngaoundéré;-44.6
+Otradnyy;-10.0
+Lençóis;-32.6
+Maibog;-58.9
+Patna;-57.3
+Bendigo;-21.0
+Preston;93.2
+Blaydon;-62.7
+Itambacuri;-54.5
+Podčetrtek;32.0
+Sępólno Krajeńskie;76.6
+Frameries;-60.2
+Hamworthy;-4.3
+Novosibirsk;78.6
+Andenne;-33.7
+Al Quway‘īyah;-16.7
+Yuzhang;80.9
+Evergreen Park;39.1
+Rouyn-Noranda;-41.7
+Mabini;65.3
+Alebtong;14.2
+Alpignano;90.0
+Oyama;35.3
+Manresa;41.6
+Hilvarenbeek;-74.8
+Tīkamgarh;-95.8
+Phuket;-84.2
+Forécariah;-8.6
+Comayagua;-13.7
+Barwat Pasrāin;59.1
+Pennsauken;-85.6
+Medellin;-17.6
+South San Jose Hills;38.7
+Tagounite;-40.8
+Repelón;22.0
+Vĩnh Yên;-54.5
+Poselikha;19.4
+Diamond Springs;-6.8
+Itamonte;28.6
+Diapaga;-59.8
+Benaulim;76.4
+Ambohidronono;-46.9
+Yame;-90.9
+Chettimangurichchi;-28.6
+Oakham;60.2
+Carlos Chagas;-10.1
+Pinhal Novo;82.3
+Stanwell;-49.4
+Agarpur;-65.5
+Nekā;-77.9
+Ocara;10.0
+Fort Smith;-48.4
+Sorada;-43.2
+Dhanauli;97.8
+Ngaoundéré;92.4
+Manchenahalli;86.8
+San Carlos del Zulia;-95.2
+Medjez el Bab;-95.6
+Al Ḩamdānīyah;91.3
+Ovalle;46.6
+Huaquechula;-55.6
+Aşağı Quşçu;43.7
+Kandhkot;39.9
+Nichinan;67.0
+Złocieniec;-8.8
+Sungaiselam;31.6
+Ambodihara;9.6
+Pfaffenhofen;-17.8
+Moyobamba;-38.1
+Knightdale;35.3
+Perūru;36.2
+Napier;-87.0
+Kuppam;18.9
+Razua;-49.1
+Karasuk;15.9
+Caxias;51.4
+Dongxiaozhai;-90.0
+Mansidão;-74.2
+Harīpur;-80.6
+Ban Phan Don;3.1
+Rouen;2.1
+Cesenatico;-35.3
+Chimbote;-24.5
+Arauquita;-89.2
+Kākan;12.5
+Cunén;-66.5
+Naftalan;-53.5
+Pacuarito;-72.0
+Tchindjendje;-21.8
+Eldoret;4.0
+Aksay;-31.7
+Nāḩiyat al Kifl;32.9
+Baton Rouge;79.5
+Aizawa;15.1
+Surčin;90.6
+San Matías;13.4
+Villa Canales;64.8
+Wawizaght;-27.0
+Biel/Bienne;12.5
+Varakļāni;-17.3
+Talladega;-44.4
+Lefkáda;-23.1
+Shuixi;-23.5
+Flexeiras;-56.7
+Eerbeek;38.4
+Cosautlán;21.4
+Lillehammer;-51.7
+Kanyākulam;-76.7
+Richmond Hill;-79.9
+Leavenworth;32.9
+Monastir;26.0
+Ban Ngio Ngam;0.1
+Thamaga;26.7
+Ambolidibe Atsinanana;-75.3
+Chino Hills;10.0
+Unterwellenborn;-81.1
+Siderópolis;-35.2
+Luperón;60.5
+Khāpdeh;-11.7
+Capdepera;18.3
+Baní;97.8
+Wé;-65.5
+Fenoarivobe;13.5
+Ipecaetá;43.6
+Paingkyon;-97.7
+Saint-Gilles;-53.1
+Klötze;-78.6
+Greven;-20.9
+Mwenga;97.5
+Porto San Giorgio;46.4
+Lomita;28.8
+Brooklyn;-16.2
+Bind;61.7
+Hostivice;6.1
+Ostrava;-55.7
+Viqueque;-96.2
+Staryy Oskol;47.9
+Stavropol;-88.2
+Juneau;-85.4
+Rāiparthi;-97.9
+Lampa;-35.0
+South Bend;27.3
+Rocca di Papa;21.7
+Zhenbeibu;64.6
+Marchtrenk;67.7
+Monroeville;47.7
+Laboulaye;50.8
+Pachuca;-2.2
+Volgodonsk;-7.6
+Kidira;-7.3
+Los Altos;58.8
+Canal Winchester;49.9
+West Whittier-Los Nietos;0.4
+Castillo de Teayo;71.3
+Hitoyoshi;-26.7
+İncirliova;76.3
+Shanywathit;-0.6
+Sidhi;72.2
+Điện Biên Phủ;-31.1
+Zolotonosha;-14.3
+Arma;72.2
+Túquerres;-69.2
+Ghadāmis;-22.5
+Mudon;-59.2
+Guledagudda;-37.7
+Jabera;-65.6
+Ma’anshan;84.6
+Montero;-68.3
+Rosales;-49.9
+Tepic;-65.5
+Terzigno;48.9
+Ibrāhīmpatnam;-4.4
+Lonigo;-65.8
+Rieti;30.0
+Yuncos;91.4
+Saka;-86.3
+Kaédi;-13.2
+Montero;66.1
+Vevey;-61.6
+Dourbali;38.7
+São Sebastião do Alto;-18.1
+Calca;-45.8
+Simdega;84.7
+Durmersheim;24.4
+Karakax;72.5
+Lafia;-99.5
+Taihecun;92.5
+Tūkrah;-99.1
+Arāk;-15.7
+Pucioasa;-10.5
+Sohta;65.8
+Luboń;-22.7
+Xánthi;-97.8
+Gukeng;-65.0
+Gaurihar Khāliqnagar;-47.2
+Hamidiye;-7.6
+Sanza Pombo;-14.5
+Japeri;62.0
+Chinique;66.9
+Campos Belos;-42.7
+Oras;-18.0
+Gangāwati;-4.1
+Shiqiao;14.8
+Maroteza;54.2
+Netāpur Tānda;-2.0
+Qionghu;13.0
+Mantua;17.6
+Mel Bhuvanagiri;-72.6
+Juru;50.5
+Kaišiadorys;40.1
+Pradera;10.2
+Missouri City;-28.2
+Al Mafraq;-32.1
+Botucatu;36.0
+Alhaurín el Grande;-93.5
+Somotillo;19.5
+Weil im Schönbuch;46.5
+Ban Pong;65.0
+Hyosha;-80.6
+Auchel;17.6
+Vilvoorde;-32.0
+Tangará;-5.2
+Maués;-64.1
+García;63.7
+Marieville;-26.7
+Alicia;88.4
+Hanover Park;-69.1
+Semīrom;77.4
+West Caln;26.5
+Bogorodsk;-60.8
+Châlette-sur-Loing;-36.7
+Tatebayashi;-65.9
+Payerne;7.0
+Jeonghae;65.6
+Pocatello;-85.2
+Roding;89.9
+Bayur;-48.8
+Allada;-59.0
+North Little Rock;77.4
+Palhano;81.7
+Matamoros;49.9
+Nadiād;19.1
+Teltow;91.7
+Ayolas;-24.1
+Melena del Sur;-97.7
+Benešov;-13.7
+Elektrostal;5.7
+Pereslavl’-Zalesskiy;72.3
+Acul du Nord;89.9
+Peri-Mirim;-32.9
+Yazıkonak;34.8
+Millstone;16.2
+Ribeira Grande;-94.3
+Taiynsha;-90.7
+Zhovkva;28.6
+Lagoa do Ouro;-23.7
+Quibala;-6.7
+Cipolletti;-97.0
+Kotia;25.1
+Moorreesburg;20.3
+Chiredzi;-50.7
+Valinda;-0.1
+Ferraz de Vasconcelos;-40.7
+Puthupalli;71.1
+Piñan;14.8
+Rouyn-Noranda;-46.7
+Serramanna;33.2
+Przasnysz;44.9
+Cambrils;27.3
+Ma’anshan;37.1
+Seaside;-37.6
+Naini Tal;7.8
+Arauquita;-47.8
+Mbalmayo;-99.7
+Oran;3.8
+Neumünster;2.0
+Comitancillo;-31.6
+Birendranagar;-70.0
+La Sierpe;-23.3
+Gioia del Colle;-78.4
+Schwaigern;-3.2
+Uummannaq;-41.9
+Piraí do Norte;-24.7
+Maryport;-85.8
+Forécariah;-68.7
+Toyokawa;35.9
+Gżira;-60.7
+Virginia Beach;81.4
+Eastmont;72.6
+Mogotes;97.1
+Kuala Terengganu;-83.0
+Ruppichteroth;70.1
+Halls;36.3
+Dubuque;-18.9
+Ocosingo;30.4
+Graneros;-41.2
+Nuevo Ideal;-32.9
+Portchester;-89.7
+Caramoan;-56.4
+Villa Carlos Paz;-99.2
+Azové;68.2
+Quakertown;-58.4
+Tirúa;47.4
+Brixton;9.8
+Kāmākhyānagar;-17.4
+Edwardsville;-15.9
+Midland;-22.3
+Kireka;85.6
+Belmopan;22.0
+Kāmākhyānagar;70.8
+Náfpaktos;-50.8
+Čepin;-36.8
+Upi;59.0
+Volterra;56.9
+Ubalá;28.4
+Loma Plata;96.1
+Ufeyn;83.5
+‘Afrīn;85.8
+Şa‘dah;-7.5
+Bragança Paulista;52.9
+Monmouth;-18.9
+Khartsyzk;53.2
+Irbit;10.7
+Oued Lill;5.9
+Titao;94.6
+Itoigawa;-94.3
+Ngathainggyaung;-77.0
+Chintalapūdi;-62.7
+Northwich;68.5
+Bluffdale;0.6
+Pullūru;-50.3
+Würzburg;-4.0
+West Lampeter;-16.4
+Rāyagada;-23.5
+Balş;-2.3
+Udelnaya;-52.9
+Sanpozhen;79.0
+Villeneuve-le-Roi;-56.2
+Mỹ Lương;-8.0
+Old Bridge;-81.0
+Presidente Kennedy;-75.7
+Umm Qurūn;44.1
+Festus;6.2
+Angalakurichchi;71.3
+Merritt Island;48.9
+Dasai;-18.4
+Cabo San Lucas;-50.4
+Annonay;-9.2
+Changting;-66.0
+Khātegaon;-20.2
+Debre Zeyit;-12.0
+Brecht;25.3
+Sannat;-47.3
+Concepción Chiquirichapa;-83.8
+Tīrthahalli;25.8
+Zanica;9.1
+Jianshe;53.1
+Toktogul;38.7
+Beveren;-33.8
+Santa Cruz do Rio Pardo;-85.7
+Novara;-61.9
+Montecatini Terme;-32.0
+Dabeiba;28.8
+Satellite Beach;22.3
+Fair Oaks;-33.2
+Netāpur Tānda;-6.0
+Ulaan-Uul;-26.3
+Manki;-10.3
+San Andrés;-87.3
+Monastir;76.3
+Colbún;15.3
+Niutuo;-58.0
+Khem Karan;32.4
+Saldus;-20.1
+Sirugudi;14.2
+Åstorp;30.7
+Prieska;15.0
+Nelson;66.5
+Saint-Benoît;-33.8
+Araruna;-91.0
+Betsiaka;16.1
+Pendurti;-57.5
+Bou Adel;90.8
+Arawa;79.1
+Martinho Campos;48.7
+Ufeyn;78.5
+Bad Gandersheim;31.2
+Skenderaj;7.5
+Roselle;-37.8
+Coonoor;75.7
+Preston;-13.0
+Umm Qaşr;-11.2
+Dračevo;-87.4
+Umtata;45.3
+Đông Hòa;61.2
+Ambatofisaka II;-69.0
+Mỹ Lương;5.9
+Navarro;-57.9
+Porto Valter;-34.6
+Nwoya;-9.7
+Kurganinsk;32.5
+Sainthia;-79.9
+Biryusinsk;43.3
+Devanhalli;-52.4
+Sajószentpéter;-90.7
+Namakadu;-85.6
+Kavundappādi;26.2
+Port-de-Paix;27.1
+Cassano delle Murge;-86.4
+Petersfield;-23.1
+Mansidão;-62.9
+Manatuto;-91.0
+Hewitt;15.8
+Seydunganallūr;-32.2
+Quixelô;56.7
+Kovūrupalli;6.1
+Texcatepec;4.7
+Balkh;55.8
+Kavajë;71.9
+Zaṟah Sharan;-89.9
+Zemrane;69.3
+Fray Luis A. Beltrán;-54.7
+Sanson;30.9
+Downers Grove;-90.8
+Sturbridge;37.1
+Glencoe;84.8
+Buftea;56.7
+Sodražica;74.3
+Kukshi;89.3
+Nigrán;73.9
+Manresa;27.7
+Suffern;-56.0
+Mairi;-89.2
+Chhāgalnāiya;-74.1
+Jingcheng;30.1
+Mauá;-32.9
+Monte Carmelo;65.9
+Luza;-11.1
+Sidi Amer El Hadi;-43.8
+Băileşti;-67.6
+Lake Morton-Berrydale;-13.7
+Rahden;64.5
+Libreville;-11.3
+San Pedro Sacatepéquez;-66.8
+Hainichen;-79.5
+Merefa;-89.4
+Launceston;-1.6
+Ishii;66.9
+Fermo;92.5
+Drogheda;-33.4
+Ban Tha Pha;58.9
+Naula;70.0
+Mazenod;14.9
+Wallenhorst;49.0
+Liugoucun;-54.7
+Stolin;-76.2
+Brakel;79.5
+El Reno;13.4
+Coria del Río;-90.0
+Mianyang;9.0
+El Bâzoûrîyé;-15.6
+Pueblo Nuevo Viñas;-18.0
+Laatzen;-17.1
+Sarbīsheh;70.7
+Dondon;39.8
+Gojra;96.2
+Spáta;-94.9
+Duyên Hải;-15.2
+Cambre;89.0
+Port Jervis;76.4
+Monroe;-54.7
+Kawkareik;99.4
+Canillo;-53.5
+Bichkunda;53.5
+Kalynivka;-69.4
+Chimteppa;-17.3
+Douar Snada;-76.0
+Baía Farta;-60.8
+West Bradford;-84.5
+Chang’an;92.3
+Flower Hill;-20.8
+Nova Timboteua;-50.9
+Ananás;19.1
+Diekirch;55.8
+Lovejoy;-48.3
+Gardēz;-10.0
+Simijaca;95.2
+Kwai Chung;80.4
+Amgachia;-20.6
+East Grand Rapids;39.9
+Yoqne‘am ‘Illit;46.0
+Laboulaye;-43.3
+Holzkirchen;30.4
+Fredonia;-23.4
+Bayang;36.2
+Port Alfred;-45.6
+Riviera Beach;51.4
+Everswinkel;83.0
+Rubirizi;-96.1
+Cantagalo;-26.3
+Lakewood;8.1
+Wānkāner;-16.9
+Punjai Lakkāpuram;-83.9
+Eslāmābād-e Gharb;-28.6
+Santa Comba Dão;-68.9
+Nikolayevsk;-31.7
+Tanabe;-47.7
+Pulivalam;-49.3
+Tazzarine;14.1
+Porvoo;73.1
+Bobbili;-93.8
+Kalemie;85.0
+Murree;51.2
+Kavaratti;2.8
+Bacoli;-82.5
+Farnborough;-33.2
+Karebilachi;-37.1
+Poço Branco;-89.3
+Gongzhuling;53.1
+Siay;5.3
+Holíč;27.2
+Timaru;24.9
+Kattagan;-52.0
+Urandi;-88.1
+Coroico;85.0
+Tōgō;44.1
+El Espinar;45.3
+Huanghuajie;-57.9
+Peyziwat;-65.8
+Burscough;68.4
+Cajibío;-68.5
+Ficarazzi;90.2
+Klyetsk;-14.9
+Vaikam;-73.8
+Heppenheim;26.5
+Thāthūpur;-27.4
+Koropí;44.3
+Lazi;-44.1
+Nurmo;-45.7
+Mbarara;-85.4
+Gingoog;42.7
+Nyaungu;-17.7
+Puerto Lleras;-62.0
+Morro da Fumaça;92.4
+Barañáin;73.3
+Bazhajiemicun;41.3
+Staveley;1.3
+Leppävirta;69.3
+Quíbor;-39.2
+L’Assomption;32.2
+Nilaiyūr;1.6
+Kopoky;-78.0
+Kokubunji;-27.7
+Sahavato;-64.4
+Petilia Policastro;34.5
+Pāchhāpur;36.5
+Kopoky;40.7
+Balayan;49.4
+Soklogbo;-8.2
+Tōgō;-61.9
+Yingcheng;-26.9
+Hürtgenwald;3.3
+Sinanpaşa;-6.6
+Pazarcık;71.1
+Altenbeken;33.5
+Łowicz;-99.9
+Yosano;-47.2
+Baní;21.8
+Gerona;94.3
+Viramgām;28.9
+Malapannanagudi;-4.9
+Ramenskoye;-87.3
+Jamestown;-9.9
+Saint-Benoît;-15.4
+Şāfītā;41.8
+Tshikapa;-99.7
+Cao Bằng;-94.0
+Majra;57.3
+Le Locle;-64.2
+Reserva;98.6
+Koila Dewa;-4.7
+Nalbach;84.9
+Park Ridge;-96.1
+Nakhon Sawan;28.1
+Dŭstí;-31.8
+Diriamba;7.1
+Hallbergmoos;28.9
+Daljā;71.6
+Barberena;14.1
+Canindé;73.3
+Kaukauna;-68.3
+Oildale;-10.4
+Morwell;83.7
+San Zenón;-65.2
+Picuí;-35.2
+Hostivice;97.4
+Sumbawa Besar;26.2
+Neves;95.3
+Merthyr Tudful;-42.0
+Ostrów Mazowiecka;-62.5
+Santa Rosa del Sur;80.3
+Mettet;-70.0
+Simijaca;-64.1
+Erzincan;-73.5
+Andalusia;-35.0
+Portão;-71.3
+Someren;-70.1
+San Manuel Chaparrón;-38.3
+Qal‘eh Tall;-66.5
+Pastavy;-71.0
+Kribi;19.4
+Bergisch Gladbach;-48.1
+Manzanillo;-25.7
+Canguçu;-11.3
+Galeana;-76.5
+Phangnga;-73.6
+Kidira;91.7
+Corbera de Llobregat;-44.1
+Boppard;3.7
+Dembecha;-37.5
+Kungälv;-48.3
+Joplin;87.2
+Vihari;-2.0
+San Remigio;99.3
+Tlacolula de Matamoros;-29.4
+Palmaner;75.4
+Kasaji;26.8
+Mellacheruvu;-96.5
+Hopkinton;77.8
+Ovalle;5.2
+Mansidão;78.1
+Homestead;89.8
+Si Wilai;-59.9
+Wijnegem;37.1
+Sumbas;5.9
+Francisco I. Madero;-63.2
+Paianía;44.1
+Uzwil;77.8
+Alcanena;-43.7
+Mijas;15.5
+Antratsyt;27.9
+Nāgathān;-93.6
+Vedāranniyam;-4.5
+Kundgol;12.9
+Lake Morton-Berrydale;38.7
+Almusafes;10.7
+Middlebury;66.4
+Mānākondūr;-53.0
+Amizmiz;-30.3
+Attapu;31.8
+Rāiganj;-90.8
+Ski;7.1
+Zhongxiang;97.6
+Upi;28.5
+Cobram;22.9
+Xiaobazi;-43.5
+Hucclecote;75.5
+Laranjeiras do Sul;-39.1
+Ammanford;-17.9
+Luís Antônio;-67.5
+Ben;53.1
+Kotor;-81.3
+Sihma;-22.1
+Tadjourah;-22.0
+Gusau;-91.9
+Hindupur;-85.1
+Galūgāh;66.2
+La Orotava;-40.7
+Rogatec;-30.3
+Solano;-48.7
+Waldorf;-18.7
+Domingos Martins;-67.3
+Er Regueb;-88.1
+Aracruz;83.2
+Lesnoy;-94.6
+Anivorano Avaratra;71.4
+Madakasīra;-20.1
+Laranjeiras;99.5
+Polkowice;-24.4
+Kezi;12.5
+Pärnu;88.0
+Tranqueras;-66.2
+Laanoussar;32.4
+Bampūr;-71.5
+Trostberg an der Alz;-67.1
+Morges;97.8
+Nagtipunan;29.8
+Poço Fundo;-54.8
+Mettet;84.7
+Pakri;-98.0
+Bijaynagar;-80.6
+Arklow;-87.0
+Remígio;-48.0
+Sarai Alamgir;-38.4
+Arāria;71.9
+San Carlos City;62.8
+Sebastião Laranjeiras;27.6
+Shaliuhe;-37.7
+Bairāgnia;-93.9
+Surajpura;73.7
+Razua;-68.5
+Siay;-61.4
+Hidrolândia;-63.0
+Longkoucun;65.0
+Sumbas;64.1
+Sahasmal;-68.1
+Longford;58.2
+Nawabshah;43.6
+Ngaparou;-42.4
+Amadeo;94.1
+Chong Nonsi;49.7
+Ambohitromby;-87.0
+Shiraoka;82.7
+Nasir;-47.2
+Northlake;72.6
+Hewitt;45.9
+Vacaria;-66.3
+Deodha;-21.0
+Kāmthi;-80.9
+Jicomé;9.3
+Vadugapatti;67.4
+Morriston;39.8
+Temascalapa;-35.1
+Bom Jesus da Serra;-83.3
+Januário Cicco;-19.6
+Kafr Qāsim;80.1
+Krasnyy Kut;67.7
+Sosale;-52.2
+Glyká Nerá;-43.3
+Voghera;82.5
+Mel Bhuvanagiri;76.4
+Moorreesburg;-67.5
+Astoria;55.5
+Heerde;-56.6
+Bexleyheath;69.5
+Gevelsberg;-34.1
+Sujāpur;50.0
+Baalbek;-91.6
+São Vicente Ferrer;2.9
+Navgilem;-51.6
+Surt;25.3
+Dire Dawa;68.8
+Ālangulam;44.8
+Tshikapa;58.3
+Andenne;32.4
+San Bartolomé Jocotenango;85.0
+Hounslow;-64.9
+Nogales;-25.2
+West Seneca;-53.4
+Mutis;-4.0
+Cavriglia;-42.6
+Puerto Octay;-29.8
+Behara;37.6
+Annan;-92.4
+Khaniādhāna;20.0
+Cagayan de Oro;79.8
+Skippack;34.4
+Martin;48.6
+Dalgān;55.1
+Windsor;-82.2
+Dar el Beïda;-11.6
+Manjimup;-33.4
+Vāsco Da Gāma;60.5
+Gualán;-45.4
+Needham;-32.8
+Blaydon;-50.0
+Chumpak;78.0
+Ban Wang Krachae;43.4
+Gukeng;88.1
+Anosipatrana;-34.3
+Mediouna;74.5
+Montero;65.1
+Fife;0.1
+Arantāngi;79.6
+Khuzdar;-53.8
+Frameries;34.3
+Vimercate;81.9
+Istmina;24.4
+Harenkarspel;-53.1
+Negēlē;50.5
+Māmā Khēl;-8.9
+Falls;-57.6
+Vārānasi;82.0
+Salinas da Margarida;61.1
+Kalaki;-29.7
+Bithlo;-85.2
+Chimbas;-91.7
+Ansfelden;23.7
+Gavere;58.4
+Yingcheng;-0.3
+Jāwalgeri;55.4
+P’ungsan;26.2
+Phan Thiết;62.5
+Ter Apel;16.9
+Caramoan;71.0
+Fuenlabrada;52.9
+Adeje;-26.0
+Newcastle under Lyme;-82.1
+Mahonda;-46.8
+El Tocuyo;66.5
+Monteros;-38.1
+Parnarama;37.1
+Lebach;-35.3
+Sylvan Lake;30.7
+Pozorrubio;75.7
+Folsom;-4.7
+Hagi;26.2
+Szubin;31.5
+Coachella;13.2
+Camamu;-17.5
+Eskişehir;-38.7
+Popayán;-75.6
+Chom Thong;-1.7
+Nova Serrana;78.4
+Ichinomiya;56.6
+Petrel;72.4
+North Vancouver;-78.9
+Mogotes;42.2
+Leonia;83.8
+Cavallino;92.9
+Hillcrest;67.1
+Labytnangi;78.3
+Del Carmen;-75.3
+Serra Talhada;34.2
+Kulmbach;-89.4
+Mehtar Lām;26.2
+Jīran;-65.6
+Oeiras do Pará;51.1
+Moulins;1.8
+Leavenworth;44.7
+Peka;-61.9
+Giffnock;-67.9
+Tougué;7.9
+Charsadda;-39.4
+Berkley;-11.0
+Plungė;-48.2
+Klazienaveen;-52.2
+Huntley;-29.5
+Bhīmunipatnam;81.3
+Harran;-1.3
+Rossville;52.9
+Snyder;38.2
+Mahespur;-64.7
+Bishops Cleeve;-89.0
+Lakinsk;-25.1
+Norðragøta;-87.9
+Hœnheim;54.3
+Doctor Mora;-78.6
+Velden am Wörthersee;40.1
+São Sebastião do Paraíso;-48.7
+Ladue;-99.2
+Satellite Beach;-61.9
+Rice Lake;-73.7
+Sonwān;-11.9
+Pulgaon;-2.6
+Apatzingan de la Constitucion;30.1
+Petrinja;-24.2
+Punakha;-76.3
+Plaisir;-27.3
+Sārī;-48.3
+Temixco;-65.2
+Pillutla;-37.7
+Hythe;-6.0
+Aït Bouchta;10.1
+Oak Park;37.2
+Montecatini Terme;17.6
+South San Jose Hills;-61.1
+Curuá;92.0
+Padre Las Casas;-59.1
+Liberia;-15.8
+Qal‘eh Tall;55.2
+Potters Bar;43.5
+Capas;90.4
+Knik-Fairview;66.3
+Anini-y;79.8
+Sugar Land;-56.1
+Valga;-59.3
+Varandarapilli;63.0
+Ūttukkottai;22.2
+Parkland;21.3
+Adeje;-17.1
+Kawai;94.5
+Aïn Taoujdat;-61.6
+Morton;64.9
+Cergy;-0.5
+Angeles City;-91.7
+Dazaifu;60.5
+Ekazhevo;-30.8
+Longbenton;-96.7
+Cabo Frio;-20.9
+Minobu;-49.6
+Urzhum;30.5
+Cardonal;58.5
+Saidoke;70.8
+Naini Tal;84.8
+Taverny;-41.6
+Hirakawachō;-5.5
+Praia do Carvoeiro;0.2
+Zijinglu;-91.4
+Tiana;4.3
+Banabuiú;-53.5
+Horw;-35.1
+Karlovo;-98.7
+Jessup;-75.3
+Fengyicun;-49.6
+Tagounite;-24.2
+Lakeside;85.5
+Kunsan;90.2
+Shatrāna;-50.0
+Kabarnet;-21.4
+Perry Heights;-0.9
+Duzhuang;-89.4
+Yunoshima;87.8
+Bandar Seri Begawan;-37.1
+Chongoroi;-15.7
+Zipaquirá;-40.6
+San Pedro de Urabá;23.1
+Cuyotenango;0.8
+Flörsheim;-99.1
+Messaména;-21.7
+Říčany;46.0
+Agde;-12.0
+Merelbeke;31.0
+Menglie;39.7
+Fier;26.7
+Merrydale;97.3
+Ban Yaeng;-12.4
+Hurricane;-61.2
+Mahārājgani;91.8
+Alboraya;-11.2
+Saitama;54.3
+Büyükyoncalı;18.5
+Pageralam;45.0
+Devanhalli;-77.2
+Balagtas;18.9
+Deming;-4.4
+Kocaeli;13.8
+Yasnogorsk;36.2
+Seven Oaks;-46.9
+Ampefy;-0.9
+Huaraz;59.6
+Sablan;-77.7
+Ferfer;-70.8
+Ampatuan;36.1
+Criciúma;-39.2
+Birqāsh;-24.7
+Felpham;-33.0
+Nabua;-24.0
+Arima;53.0
+Beydağ;-81.0
+Denby Dale;-72.5
+Tawaramoto;43.6
+General Pico;-94.8
+Piraçununga;-3.4
+Orpington;64.1
+Rio Acima;41.4
+Al Atārib;-36.1
+Malanville;51.2
+Lakewood Ranch;40.6
+Pennsauken;16.5
+Alfonsine;17.0
+Vilnohirsk;-59.0
+Sogod;-9.0
+Paracuellos de Jarama;90.3
+Lambarkiyine;15.0
+Ceará-Mirim;-45.5
+Thorold;53.6
+Shinjō;40.8
+Koriāpatti;79.3
+Fier;-92.8
+Monastir;41.8
+Yame;-59.1
+San Pancrazio Salentino;-23.9
+Piggs Peak;-53.6
+Haliyāl;13.7
+Tinglayan;-0.8
+Eslāmābād-e Gharb;59.3
+Shiqiao;-29.4
+Náfpaktos;99.6
+Isrāin Kalān;-72.2
+Ransiki;11.5
+Myrtle Beach;-8.2
+Arenzano;-12.5
+Sturgeon Bay;-91.6
+Metzingen;30.3
+Biryusinsk;-59.0
+Zile;-57.3
+Coseley;-47.5
+Dachau;-99.6
+Lagoa do Ouro;-54.3
+Žepče;6.4
+Onomichi;-90.0
+Lauderdale Lakes;-8.6
+Villa Carlos Paz;44.1
+Monroeville;-11.3
+Small Heath;-80.5
+San Giorgio del Sannio;40.2
+Pijiño del Carmen;74.9
+Puerto Caimito;-87.0
+Pehčevo;7.8
+Perivale;88.5
+Itapiranga;44.3
+Chubbuck;-12.8
+Cornate d’Adda;89.7
+Balch Springs;20.7
+Tiruttangal;-14.0
+Vemulapūdi;17.1
+São Miguel dos Campos;-61.6
+Mālthone;18.7
+Amizmiz;46.9
+Waalre;-70.8
+Chās;58.8
+Kita Chauhāttar;-43.7
+Vila Bela da Santíssima Trindade;54.5
+Jaguaquara;-13.8
+McAllen;-21.7
+Thiruvananthapuram;12.5
+Kirrāyach;3.0
+Aïn Defla;-3.8
+Līvāni;12.7
+Ampanefena;-41.6
+Beasain;-21.2
+São Sepé;-97.5
+Coria del Río;-59.1
+Rogatec;18.8
+Cunén;76.9
+Temixco;-76.4
+Cachoeiras de Macacu;-77.4
+Kasese;50.9
+Kaliningrad;-24.4
+Titao;53.1
+Colwyn Bay;65.9
+São Vicente Ferrer;-24.8
+Lontras;-43.5
+Groesbeek;69.5
+Hadleigh;71.9
+São José do Jacuípe;-75.4
+El Marmouta;-79.4
+Vulcan;-16.1
+Rio Real;-37.0
+Muyinga;4.5
+Ishikari;-77.6
+Zemrane;31.5
+Païta;-13.1
+Hadim;-9.3
+Khorramdarreh;10.7
+Ansan;-77.5
+Sarso;52.5
+El Limón;-12.0
+Echternach;27.3
+Ban Bong Tai;90.3
+Yurga;47.3
+Aïn Taoujdat;-11.5
+Kokiladānga;-2.6
+Ourinhos;6.4
+Kothi;-84.8
+North Smithfield;-94.8
+Leonia;47.4
+Prudentópolis;-64.2
+Agarpur;59.2
+Bata;69.1
+Ascheberg;-25.0
+Muban Saeng Bua Thong;-99.6
+Chodov;-33.5
+Totteridge;-20.2
+Huangshan;84.1
+Cuencamé de Ceniceros;36.5
+Ban Wang Krachae;-60.3
+Sabbavaram;-20.2
+Palmares;14.9
+North Miami Beach;64.3
+Dunn;-24.8
+Basāpatna;-60.9
+Rifle;-2.3
+Rialto;23.3
+Vyshneve;9.5
+Ihumwa;-35.1
+Ambatomivary;-99.1
+Borsbeek;-19.8
+Grodzisk Wielkopolski;83.7
+Chintalapūdi;-80.4
+İncirliova;-9.5
+Quesada;-1.1
+Silvia;95.8
+Perungulam;46.4
+Bandora;49.9
+Poninguinim;-2.4
+Talant;80.2
+Sānrha;-14.8
+Nāgathān;38.5
+Nakoushi;-56.9
+Narasāpuram;45.6
+Parādīp Garh;-24.3
+Manicaragua;-82.0
+Nopala de Villagran;-69.3
+Goaso;-67.7
+Cartaya;91.4
+Al Atārib;7.3
+Walvisbaai;56.3
+Tepelenë;-14.7
+Ortona;-68.2
+Panthersville;16.3
+Pala Oua;-59.0
+La Nucía;-90.0
+Snina;80.7
+Kalach;60.1
+Bugalagrande;21.2
+Andhana;-56.2
+Aberystwyth;45.0
+El Qâa;-84.7
+Batāla;-89.1
+Itororó;-89.1
+Debre Zeyit;-77.8
+Regenstauf;-97.1
+Spoleto;-7.8
+Gołdap;-95.7
+Debark’;99.6
+Nangis;-86.9
+Ngaoundéré;-6.4
+Guttikonda;71.5
+Condeúba;23.0
+Pulgaon;74.2
+Jīdigunta;-77.5
+Rājgarh;53.3
+Dzhalka;-79.6
+Barra Mansa;73.0
+Soverato Marina;-86.1
+Savissivik;36.0
+Glenn Heights;41.5
+Alabat;78.2
+Choix;-36.1
+Doctor Mora;-61.2
+Škofljica;11.1
+Schiller Park;-96.3
+Sangamner;-65.0
+Asakuchi;36.0
+Lendava;-14.1
+Larnaca;-7.3
+Linnich;89.7
+Kaboua;-11.4
+Ransiki;-48.0
+Göytəpə;-75.9
+Uithoorn;16.3
+Tzaneen;-94.5
+Xingtai;-81.4
+Yunak;86.2
+Ambohitromby;74.5
+Zhabinka;41.7
+Siddāpur;82.8
+Infanta;81.3
+Chahār Dangeh;34.7
+Åmål;-37.6
+Bala Cynwyd;24.3
+Monkseaton;-81.5
+Ghusiya;63.3
+Xingyi;15.4
+Yecuatla;32.8
+Katagami;86.9
+Kannapolis;71.8
+Gotha;67.1
+Sion;77.4
+Arles;40.5
+Haeryong;19.2
+Akanavāritota;-58.3
+Gyomaendrőd;53.6
+Poggiomarino;51.3
+Hopkinton;-67.9
+West Falls Church;-71.9
+Takkolam;8.6
+Piraí do Norte;13.2
+Pombas;90.1
+Pointe-Claire;23.7
+Villamediana de Iregua;-84.7
+Southern Cross;6.6
+Monastir;-1.0
+Khātegaon;-2.4
+Phatthaya;-82.3
+Prudentópolis;5.0
+Kitob;-58.2
+Guaranésia;40.8
+Guri;83.8
+Kurtalan;-54.9
+Hythe;64.5
+Cêrro Grande;13.5
+Borodyanka;84.6
+Wittstock;46.0
+Mirganj;-35.0
+Roccastrada;97.0
+Itauçu;23.8
+Bình Minh;42.4
+Ḩalwān;-47.6
+Shahr-e Bābak;62.6
+Tejutla;91.7
+Jīran;75.6
+Capas;-33.6
+Podčetrtek;-42.4
+Yelmalla;-95.4
+Irungalūr;15.7
+Melton Mowbray;-51.0
+Barañáin;68.8
+Ak-Suu;59.6
+Tunzi;55.6
+Lanškroun;91.4
+Mont-Organisé;-5.4
+Tibbar;-35.4
+Saint-Gilles;21.5
+Sutton in Ashfield;-36.2
+Villa Comaltitlán;-82.7
+Tsimlyansk;-94.3
+Fuerte Olimpo;82.0
+Partūr;27.2
+Lupi Viejo;2.4
+Slochteren;-98.0
+Mastchoh;7.7
+Newberg;-59.4
+Sompeta;3.8
+Teutschenthal;15.9
+Kennett;96.0
+Gangaikondān;-36.8
+Tummapūdi;-67.7
+Ingeniero Pablo Nogués;-65.5
+Muddanūru;50.8
+Zrnovci;61.0
+Franklin;-1.2
+Tirúa;19.9
+Michurinsk;96.5
+Tanki Leendert;-62.3
+Acatic;97.7
+Köse;-81.4
+São Luís;59.1
+El Fasher;94.9
+Husepur;-26.0
+New Bern;67.6
+Montevista;83.0
+Ambohitromby;-34.4
+Pakwach;33.5
+Sneek;12.0
+Mellacheruvu;-56.4
+Nabilatuk;-47.7
+Librazhd;21.5
+Rapu-Rapu;34.9
+Donggou;-55.4
+Dimiao;-22.4
+Ryki;45.8
+Wanding;49.1
+Karbalā’;-31.1
+Anan;-12.5
+Beilngries;99.4
+Tuapse;9.5
+Montmagny;3.2
+Cortalim;78.1
+Raitar;18.2
+Cravinhos;83.2
+Volsk;27.6
+Beringovskiy;45.4
+Citrus Heights;74.7
+Handa;-62.2
+Swabi;-49.2
+Lenguazaque;17.4
+Machagai;94.2
+Prosper;-28.5
+La Ligua;92.6
+Itapororoca;-0.2
+Hardia;-82.0
+Říčany;-96.7
+Demerval Lobão;-81.9
+Nanuet;-19.2
+Ātmakūru;-17.6
+Charkhi Dādri;-74.3
+La Tuque;-68.5
+Kremenchuk;-84.0
+Fayzobod;31.2
+Bāsmenj;-84.5
+Corumbá de Goiás;-25.0
+Lagunas;43.9
+Puerto Villarroel;-12.1
+Lake Zurich;65.8
+Cruzília;-96.0
+Lenzburg;-71.9
+Oakland Park;-81.9
+Dimiao;95.1
+Chīchkah;-8.1
+Thornton Heath;-73.1
+Rumuruti;-93.7
+Paks;76.5
+Taldom;-38.9
+Waidhofen an der Ybbs;-92.0
+Cumayeri;-44.1
+Dindori;62.9
+Altônia;-61.0
+Sheridan;91.7
+Warni;78.2
+Solothurn;5.6
+Pānapur;-28.6
+Umm Qurūn;27.3
+Mallasamudram;-99.7
+Matsushima;-72.0
+Belfast;20.6
+Higashimurayama;88.6
+Marotsiraka;-24.0
+Gerstungen;-19.7
+Ichalkaranji;-23.3
+Mitane;39.8
+Isperih;96.5
+Bryne;-24.1
+Grey Highlands;-22.4
+Varėna;40.0
+Croissy-sur-Seine;-74.6
+Opmeer;4.6
+Cebu City;39.4
+Tlalpujahua de Rayón;-11.1
+Podatūrpeta;59.7
+Plungė;27.1
+Baisa;-44.6
+Nagtipunan;38.3
+Al Fāw;-19.5
+Erlun;97.9
+Carthage;57.1
+Galt;80.5
+Lope de Vega;-81.7
+Vero Beach South;81.8
+Mpanda;-20.8
+Inékar;51.9
+Tijucas;-22.6
+Kusapín;-0.2
+Ust’-Kut;10.1
+Puebla;66.0
+Shuizhai;-87.1
+Poranki;-41.2
+Kamlāpur;-51.5
+Lüchow;-36.6
+Opole;-65.4
+Laren;84.3
+Bethany;-55.4
+Výronas;-75.1
+Holden;-92.1
+Xuqiaocun;16.4
+Artondale;-71.8
+La Cruz;-75.5
+Ariranha;12.0
+Reston;-77.7
+Gudipallipādu;60.7
+Tuzla;33.5
+Tāmaraikkulam;-77.5
+São Luís Gonzaga do Maranhão;-3.1
+Country Walk;-37.0
+Imerintsiatosika;-6.8
+Kavaratti;71.9
+Siniloan;34.5
+Harduli;40.5
+Tarikere;-60.6
+Karattuppālaiyam;-97.6
+Moscow;9.6
+Waterlooville;39.5
+Balikumbat;-56.5
+Wisbech;49.5
+Riachão do Dantas;-82.2
+Al Muḑaybī;-41.2
+Beringovskiy;-70.4
+Ostrava;99.5
+Fria;46.1
+Qinhe;43.5
+Yanbu;59.6
+Antsoso;-51.6
+Karhula;-6.7
+Agua Blanca;-0.1
+Chamtha;77.1
+Mahatsinjony;-13.2
+Năsăud;-97.2
+Minusinsk;-84.9
+Marshfield;-33.8
+Lanham;-70.1
+Mimoso do Sul;11.6
+Egilsstaðir;70.0
+Balvi;-24.3
+Saint-Cloud;-15.6
+Bounaamane;58.9
+Babar;93.5
+Hillcrest Heights;56.0
+Coondapoor;-39.9
+Tarancón;76.1
+Kurnool;-30.9
+Monteros;5.0
+Zumbo;12.1
+Lecherías;-39.0
+Penonomé;19.5
+Soisy-sous-Montmorency;34.3
+Sōka;40.7
+Kaeng Khro;-97.1
+Winston-Salem;76.7
+Coyuca de Catalán;-11.4
+Heiloo;-65.6
+Kalgi;-4.1
+Akbou;-74.5
+Ikongo;91.9
+Dinant;8.4
+Satu Mare;-6.6
+Shiliguri;48.0
+Wauwatosa;83.3
+Kinhālu;-21.1
+Le Petit-Couronne;40.8
+Longueuil;-1.3
+Chkalovsk;35.1
+Kitob;-24.9
+Borşa;-76.6
+Pine Creek;-68.3
+Amondara;70.4
+Portomaggiore;8.0
+Harran;41.7
+Las Nieves;-28.7
+Newcastle under Lyme;25.9
+Varakļāni;11.7
+Kalawana;-26.7
+Panglao;-71.2
+Campos Belos;-25.0
+Lesnoy;-13.8
+Jutiapa;-99.3
+Castel San Giovanni;-33.6
+Tabarre;-20.1
+Bratsk;-55.9
+São Gonçalo do Amarante;49.6
+Kurnool;13.9
+Pinukpuk;-55.8
+Lesnoy;-47.3
+Kiełczów;30.3
+Himatnagar;-8.9
+Sovicille;94.2
+Thuân An;-57.9
+Vilnius;-76.6
+Ecclesall;32.0
+Halikko;69.0
+San Biagio di Callalta;42.8
+Long Eaton;-54.5
+San Rafael Obrajuelo;79.2
+Grünstadt;-69.9
+Bhayandar;81.8
+Mỹ Lương;44.4
+Kottacheruvu;-58.6
+White Meadow Lake;-14.7
+Arumbāvūr;43.1
+Windhoek;-53.4
+Zamora;-52.6
+Nelamangala;35.0
+Hœnheim;-63.2
+Bholsar;23.9
+Attapu;-16.1
+Bad Reichenhall;-49.0
+Bolintin Vale;-33.9
+Alangalang;-23.4
+Pedda Kotayalanka;-89.9
+Bou Salem;30.9
+Wawizaght;-63.6
+Nagtipunan;49.1
+Vladimirci;-38.0
+Tullahoma;67.7
+Maní;-92.1
+Cedar Lake;36.3
+Torelló;22.3
+Nabarūh;-77.8
+Featherstone;36.5
+Guaymate;-82.6
+Ribeira Grande;58.8
+Siddāpur;42.8
+Leigh;-85.1
+Vinces;22.2
+Kaniama;-79.3
+Split;-57.8
+Bormujos;56.2
+Porumāmilla;-30.2
+Kouvola;86.9
+Kilkenny;17.7
+Ankilimivory;43.3
+Parobé;-93.7
+Aruvikkara;69.4
+Arenzano;56.7
+Tasiusaq;5.2
+Poxoréo;-7.9
+Fruitville;36.6
+Cunén;66.7
+Niquelândia;-55.9
+Nádudvar;-22.1
+Phichit;-18.4
+Cascades;24.7
+Montefiascone;0.5
+Jalandhar Cantonment;-77.9
+Diu;69.7
+Yamba;-54.3
+Dazaifu;13.3
+Montevista;-34.6
+Velasco Ibarra;-99.0
+Shinozaki;61.5
+Yingcheng;64.9
+Balch Springs;38.2
+Mochudi;-35.9
+Nakhl-e Taqī;-16.1
+Cross Lanes;-19.2
+Santa Rita de Caldas;32.3
+Aytos;-79.6
+Aerzen;-79.6
+Ngara;72.8
+Galhinna;15.6
+Oiba;12.8
+Riachão do Dantas;-45.9
+Kayes;-49.0
+Playa Vicente;-2.6
+Rabinal;-22.6
+Coatbridge;17.4
+Defiance;86.4
+Suwanee;-11.8
+Penig;45.8
+Irbit;87.6
+Srikhanda;71.1
+Løgten;84.1
+Ahar;-48.7
+Xiadian;-73.5
+Banská Bystrica;-26.9
+East Peoria;94.1
+Baraboo;-77.2
+Naval;89.7
+Mount Evelyn;41.0
+Andāl;20.7
+Moul El Bergui;11.5
+Manadhoo;98.2
+Bitung;58.4
+Paramanandal;97.0
+Xiedian;-39.4
+Zhukovka;-80.8
+Tahara;35.0
+North Bergen;30.3
+Banane;-72.5
+Lakewood;56.5
+Bryans Road;-91.1
+Hungen;33.8
+Dunaföldvár;-12.5
+Malanville;-46.8
+Salta;83.4
+Zhongcun;-78.8
+Cedar Hill;45.0
+Grottammare;50.3
+Hailsham;18.4
+Newbury;77.5
+Al Quway‘īyah;82.9
+Magione;-65.5
+Waukee;47.0
+Parbhani;76.7
+Initao;-62.1
+Lalian;25.3
+Samrāla;80.1
+Rygge;21.1
+Tolosa;36.4
+Thalwil;-7.9
+Montecatini Terme;78.1
+Gaz;-55.8
+East Hampton;-84.1
+Ntchisi;-86.2
+Luza;-41.8
+Coria del Río;61.1
+Sātkhira;88.8
+Nordestina;85.4
+Dalfsen;42.0
+Avon Park;-56.7
+Kāuriya;66.8
+Chembagarāmanpudūr;-22.3
+Quintero;51.7
+Gorham;59.8
+Solita;-15.4
+Gibraleón;-57.5
+Málaga;-47.9
+Trzin;65.4
+Hannō;28.4
+Stoke-on-Trent;-17.2
+New Windsor;-64.0
+Rosaryville;-4.8
+Bandar Seri Begawan;-59.0
+Burhia Dhanghatta;31.5
+East Rockaway;-22.4
+Terdāl;93.3
+Camponogara;-84.5
+Mianyang;95.0
+Locorotondo;-66.3
+North Mankato;41.3
+Saint-Lys;-4.0
+Arroyos y Esteros;45.4
+Pastrana;-53.3
+Nānguneri;4.7
+Solita;-66.7
+Bevonotra;51.1
+Nāgasamudra;-43.5
+Pančevo;-43.3
+Bartlett;93.6
+Korolëv;-2.6
+Charsadda;88.7
+Farmington Hills;-40.6
+Alamogordo;-66.2
+Guariba;-19.0
+Yirga ‘Alem;-24.7
+Māgam;-28.8
+Baiyin;41.9
+Kānchrāpāra;-25.7
+Douar El Mellaliyine;78.9
+Kincardine;54.8
+Santa Catalina;79.4
+Sutton on Hull;-99.2
+Uppidamangalam;98.3
+Parihārpur;2.5
+Varandarapilli;-90.4
+Madaoua;48.5
+Solita;13.1
+Janhapāra;-12.3
+Casa Branca;34.3
+Dhorāji;-36.0
+Halfmoon Bay;-59.6
+Oldenzaal;-81.2
+Bandung;-76.0
+Baláo;-60.7
+Kérkyra;44.7
+Vīrapalle;-84.0
+Boguchar;-78.8
+Quiapo;-2.9
+Guaraçaí;36.1
+Central;-72.2
+Amānganj;79.2
+Tunguskhaya;7.2
+Abashiri;-90.6
+Pantabangan;85.5
+Botucatu;55.5
+Kannampālaiyam;24.4
+Plattsburgh;54.7
+Itapetim;87.5
+Beek;-6.8
+Hulgūr;-84.4
+Nanxingguo;32.7
+Intibucá;-50.6
+Erzurum;-20.6
+Mahuākherāganj;-22.4
+Tenango del Aire;-78.4
+Opelika;92.0
+Sítio Novo de Goiás;-14.7
+Infanta;2.1
+Vaiano;-62.6
+Lingyuan;55.7
+Herford;-10.0
+Sciacca;-6.0
+Albatera;-60.7
+Sainte-Marthe-sur-le-Lac;-11.7
+Madirovalo;78.7
+Saint-Jérôme;23.4
+Eraclea;23.1
+Sareh Mowndeh;72.5
+Limonar;10.7
+Coolidge;-74.0
+Easton;18.0
+Huanghuajie;93.7
+Shawnee;-29.0
+Tongliao;71.0
+Büyükçekmece;-12.2
+Komatsu;86.5
+Royal Leamington Spa;-63.0
+Omaruru;-74.3
+Tuku;34.5
+Seyhan;-2.0
+Dingcheng;-53.2
+Mengla;-53.0
+Narlıca;14.7
+Sūrandai;-29.9
+Itāmāti;56.5
+Dongmaying;10.6
+Konotop;64.6
+Bilāsipāra;7.4
+Bryans Road;35.5
+Aralık;14.4
+Lumbayanague;62.1
+Torre del Campo;-13.2
+Sidlice;-74.1
+Zile;71.1
+Adeje;13.8
+Qigexingcun;96.0
+Beecher;70.5
+Yurga;-77.1
+Jolo;-43.3
+Hannover;-11.8
+Simeria;65.0
+Gouvêa;11.0
+Vecchiano;52.5
+Kapelle;9.6
+Conner;-12.4
+Lālgola;-88.4
+Oplotnica;-18.3
+Belpasso;97.4
+Santaquin;64.2
+Harihans;83.2
+Chiang Mai;70.8
+Việt Trì;-89.5
+Fair Lakes;-77.8
+Hiranai;-96.9
+Ofunato;-43.6
+Imerimandroso;-44.9
+Dewās;-26.8
+Liushuquan;24.7
+Highlands;-61.8
+Wé;60.6
+Montero;22.4
+Landsberg;-7.7
+Port Colborne;76.9
+Sarykemer;28.4
+Forbach;88.9
+Split;-18.8
+Bulolo;13.1
+Bad Bentheim;-51.6
+Sivas;54.3
+Merzenich;-51.9
+Kurşunlu;-18.9
+Willistown;35.2
+Stone Ridge;-46.2
+Port Orange;-52.9
+Zamora;66.8
+Ciudad Guayana;-70.3
+Sareh Mowndeh;99.2
+Launceston;87.5
+Paulo de Faria;-2.1
+Barhiya;-11.5
+Sayville;-22.5
+La Vista;-6.1
+Kürten;49.9
+Richmond;-14.3
+Khulm;-41.3
+Losino-Petrovskiy;78.5
+Fossano;-79.3
+Daejeon;-48.4
+Khā̃dbāri̇̄;85.5
+Bāba Bakāla;-18.3
+Çatalpınar;3.3
+Newport Pagnell;-82.4
+Trenčín;74.9
+Mamborê;-95.0
+Port Alberni;-56.4
+Flower Hill;28.4
+Ādra;66.0
+Bickley;51.9
+Benaulim;-6.0
+Morro da Fumaça;38.9
+São Romão;-5.7
+Bedford Heights;64.0
+Belmopan;-50.0
+Baranzate;0.7
+Kulmbach;70.0
+Takikawa;-56.8
+Elista;80.7
+Pran Buri;5.6
+Al Jīzah;90.1
+Galt;-17.4
+Andacollo;40.0
+Rostam Kolā;-57.6
+Bittou;57.8
+Relizane;-43.7
+Coto de Caza;-20.1
+Victoriaville;53.2
+Mandalgovĭ;71.8
+Qarataū;88.8
+Ānavatti;-94.3
+Matias Cardoso;4.5
+Ludhiāna;74.5
+Waukesha;84.1
+Aurahi;-28.3
+Ramat Gan;30.6
+Bourne;-67.3
+Phopnār Kalān;68.7
+Grove City;75.6
+Aurād;93.0
+Buthidaung;-77.4
+Chillicothe;-55.4
+Oktyabr’skiy;-5.6
+Küçükçekmece;54.9
+Jettihalli;46.7
+Altenbeken;5.7
+Barrhead;6.0
+Támesis;80.0
+Périgny;66.0
+Khokha;63.8
+Monclova;97.0
+Muli;60.3
+Ōmachi;-93.3
+Jessup;91.6
+Gelemso;60.3
+Piraju;-92.1
+Igaratá;39.8
+Morwa;-57.8
+Hranice;-50.2
+Abancay;89.2
+Kirikera;13.3
+Varėna;-38.5
+Ambinanindrano;-87.9
+Kempele;-38.4
+Schwerin;75.3
+Comitancillo;-32.4
+Bhawana;-33.4
+Isaka;4.7
+Rājgarh;-34.8
+Villamediana de Iregua;-80.3
+Haeryong;-12.3
+Huntley;13.9
+San Ġiljan;-1.6
+Hrebinka;-78.2
+Samāstipur;79.2
+Ampatuan;-21.5
+Costa Volpino;-5.0
+Teófilo Otoni;26.1
+Zorgo;-26.1
+Ban Bo Phlap;-3.7
+Uvarovo;59.5
+Cheste;-8.6
+Statesville;88.6
+Mitrapur;-26.9
+Bălţi;22.8
+Ambatomirahavavy;60.6
+Milford Mill;36.9
+Bayat;-6.3
+Goito;57.0
+Tottori;49.7
+Farnley;17.1
+La Orotava;65.7
+Nabarūh;43.4
+Kawai;-10.1
+Fanipal;-52.5
+Tissemsilt;-22.7
+Lower Macungie;5.3
+Mutis;69.6
+Uvarovo;65.1
+Bendigo;37.3
+Banská Bystrica;45.3
+Porcia;-49.5
+Stockerau;-64.9
+Danilovgrad;-44.1
+Hamīra;-7.0
+Huanian;-70.2
+Sihui;46.4
+Glossop;-24.7
+Enamadala;21.0
+Xo‘jaobod;-26.3
+Shangtianba;-90.7
+Funyan Bīra;97.2
+Skoghall;20.8
+Founougo;-28.2
+Budrio;-56.7
+Meschede;-67.3
+Kitaotao;-31.6
+Bhadrāvati;67.1
+Zrnovci;-79.5
+Río Negro;-40.3
+Tokunoshima;24.0
+Dharmapuri;15.7
+Katoomba;-33.6
+Sevenoaks;97.8
+Nanwucun;98.6
+Ban Tha Phra;2.8
+Cowansville;-14.7
+Salaspils;-27.5
+Gamarra;-20.0
+Dodworth;80.6
+Malilipot;71.9
+Chaman;23.0
+Lata;-64.7
+Guarulhos;-34.7
+Tarakeswar;57.8
+Lowshān;-60.1
+Chegūr;-17.0
+El Reno;78.8
+Ambalamanasy II;78.0
+Fortim;-91.6
+Jüterbog;-65.2
+Coronel Vivida;15.2
+Pachuca;26.4
+Amnéville;-87.2
+Rodolfo Sánchez Taboada;-54.1
+Quartu Sant’Elena;-1.1
+Seyyedān;-8.1
+Baubau;14.9
+Lumbatan;52.0
+Nakhon Sawan;32.6
+North Madison;21.3
+Khānsāhibpuram;80.5
+Kara-Suu;15.4
+Isperih;-7.9
+Bluefields;-65.2
+Southeast;67.0
+Sidhi;-93.2
+Irungalūr;4.4
+Saint Neots;44.1
+Eséka;-48.4
+Melegnano;-84.7
+Pruszków;22.3
+Khagaul;92.6
+Churi;70.9
+Linxi;21.7
+Chhatarpur;67.0
+Alto Rio Doce;79.8
+Newport Pagnell;-67.4
+Parnarama;-65.2
+Falmouth;-71.9
+Lumphat;-42.2
+Brandermill;-41.2
+Bolhrad;11.3
+Ban Mae Chedi;-43.7
+Thornton Heath;75.9
+Berasia;24.8
+Buved;-59.7
+Qaratog;88.9
+Tonantins;-34.2
+Capiatá;-72.5
+Hanumantanpatti;-44.6
+Líbano;-91.7
+Şāfītā;97.9
+Plaisir;-9.7
+Isla Vista;98.2
+Yomitan;98.7
+Lindi;-83.3
+Catamarca;37.2
+Islāmābād;58.6
+Chenārān;-52.3
+Groveland;81.2
+Paro;72.4
+Knowsley;-18.3
+Hellín;-49.7
+Ousseltia;55.5
+Marāi Kalān;-69.3
+Los Amates;-94.0
+Vedāranniyam;55.2
+Caramoran;-39.1
+Baruāri;55.0
+Mangūr;-87.5
+Louis Trichardt;-38.9
+Merzenich;-43.7
+Ghaura;61.8
+Motomiya;8.8
+Abaíra;-33.2
+Nāmagiripettai;-30.0
+Nāmagiripettai;-80.1
+Sertã;-33.7
+Wernau;-51.5
+Mānkur;48.4
+Kilibo;-71.6
+Al Qurnah;40.2
+Royal Leamington Spa;-37.0
+Maiquetía;-17.2
+Ukmergė;78.2
+Sultandağı;-89.5
+Karabanovo;-22.7
+Xikeng;58.8
+Hazelwood;-20.3
+Phú Yên;16.3
+Mananjary;-28.8
+Ban Mueang Na Tai;69.0
+Bury Saint Edmunds;31.0
+Ignacio de la Llave;-56.6
+Brzeg;-10.6
+Giesen;-15.3
+Merchtem;80.8
+Shahmīrzād;-87.4
+Guilford;20.0
+Le Mans;18.1
+Westview;-8.9
+Solano;11.4
+Luperón;-98.0
+Sátoraljaújhely;2.2
+Eastmont;59.7
+Tissemsilt;36.9
+Ciudad Insurgentes;-45.5
+Parnarama;-58.9
+Gardabani;-28.2
+Telmar;-18.0
+Le Petit-Couronne;1.3
+Ierápetra;-70.0
+Helena;94.2
+Kontiolahti;-7.3
+Villaricca;-52.9
+Vreden;-60.3
+Mumbwa;87.7
+Teodoro Schmidt;53.1
+Jutiapa;-82.4
+Katherine;-18.8
+Codru;53.1
+Mortsel;-67.4
+Flexeiras;15.1
+Kalyazin;-31.7
+Bajo Boquete;23.8
+Temperley;59.8
+Kadwa;79.5
+Litovel;-9.2
+Xo‘jayli Shahri;-21.2
+Koumassi;-11.7
+Ban Du;-30.7
+Rosarno;-88.6
+Clichy;-45.1
+New Amsterdam;30.7
+Dhorāji;-22.8
+Tokat;-70.7
+Lebbeke;-24.4
+Drogheda;47.8
+Al Madrah Samā’il;9.6
+Rēzekne;96.9
+Quimperlé;56.8
+Forfar;88.8
+Pastavy;-89.1
+Sępólno Krajeńskie;25.0
+Moldova Nouă;12.9
+Akropong;35.2
+Kaeng Khro;-52.0
+Horw;58.3
+Manzanillo;57.5
+Gonegandla;40.4
+Cabo San Lucas;71.9
+Hennef;70.7
+Métouia;-19.8
+Moskovskiy;-72.8
+Talant;-98.5
+Tecklenburg;-77.5
+Canandaigua;-51.3
+Xishrov;-37.3
+Varkaus;83.5
+Vadapalanji;59.3
+North Mankato;70.6
+Zombo;41.7
+Quesada;40.6
+Saint-Jean-d’Illac;27.6
+Park Ridge;-42.1
+Kościelisko;95.9
+Vigneux-sur-Seine;53.1
+Marblehead;-5.6
+Mablethorpe;-62.4
+La Mesa;79.7
+Laiyuan;-98.6
+Neufahrn bei Freising;-40.7
+Biel/Bienne;-71.2
+Seligenstadt;30.6
+Menggala;-68.2
+Cumayeri;35.7
+Silverdale;52.8
+Dazaifu;83.4
+Ágios Dimítrios;-42.7
+Ladyzhyn;69.5
+Mortara;5.8
+Gingin;26.5
+Riofrío;8.3
+Lice;-28.3
+Valday;-92.0
+Masangshy;-73.5
+Sidi Amer El Hadi;-98.5
+Grand-Bassam;-38.2
+Baía Formosa;89.2
+Agrigento;-68.9
+Sōka;60.3
+Leerdam;20.3
+Dashtigulho;-31.8
+Bairia;69.0
+Lomita;29.8
+Jataìzinho;95.8
+Nalayh;-93.5
+Caoayan;-65.6
+Fujikawaguchiko;57.1
+Horwich;-66.6
+Schofield Barracks;-96.6
+Ribeirão;30.3
+Mirador;34.3
+Reidsville;-2.4
+Parasurāmpūr;-26.0
+Huejutla de Reyes;-26.7
+Tlanalapa;-11.6
+Pendurti;-66.0
+Shahr-e Kord;89.8
+Zvenigovo;-71.0
+Muddanūru;49.5
+Parsāhi Sirsia;15.2
+Urasoe;41.9
+Arauquita;97.2
+Kolonodale;-81.2
+Haomen;-73.5
+Saint John;-68.0
+Yirga ‘Alem;-0.1
+Löningen;-52.2
+Punta Arenas;-31.5
+Burghausen;-34.5
+Altlandsberg;11.3
+Taounate;49.5
+Drogheda;-53.4
+Kingman;74.2
+Myski;1.4
+Yapraklı;18.3
+Izalco;33.9
+Nanyangcun;41.3
+Grove City;21.4
+Aytos;-19.8
+Menglang;80.5
+Calumpit;-16.8
+German Flatts;51.0
+Jessup;-91.4
+Mmadinare;-58.4
+Maihma Sarja;39.9
+Sākhmohan;-83.1
+Hanover Park;17.6
+Woodburn;27.3
+Moulins;47.2
+Eshtehārd;-75.6
+Nieuw Amsterdam;89.0
+Criciúma;46.5
+Baiheqiao;-65.7
+Pāta Ellamilli;-65.5
+Amoucha;-22.3
+Bo‘ka;1.4
+Porumāmilla;11.7
+Mundargi;-94.8
+Mukilteo;-82.2
+Forécariah;44.2
+Havza;-18.3
+Wörth am Rhein;10.0
+Canford Cliffs;-84.4
+Boa Esperança;92.3
+Soverato Marina;1.9
+Toamasina;-68.1
+Glodeni;-9.9
+Canillá;26.9
+Downers Grove;51.5
+Kappeln;66.9
+Vitória;61.4
+Ahmadābād;-97.3
+Ban Mae Sam Laep;-87.6
+Driouch;91.9
+Buşrá al Ḩarīr;-14.6
+Tuchola;81.5
+Padang;-4.8
+Airdrie;35.6
+Olten;27.8
+La Crescenta-Montrose;19.2
+Bilāsipāra;63.8
+Valinda;32.1
+Castrop-Rauxel;-38.9
+Pôrto União;71.7
+Itaparica;-79.4
+Al Quway‘īyah;-52.3
+Ban Duea;13.0
+Ofunato;62.4
+Endicott;25.6
+Panchimalco;48.0
+Barod;18.5
+Santa Lucía del Camino;13.7
+Aurahi;27.8
+South Charleston;-30.2
+Toyokawa;98.6
+Neihuzhai;-36.3
+Barreiras;92.5
+Ifs;-64.6
+Alhama de Murcia;-88.5
+Higashi-Hiroshima;-39.9
+Yazoo City;60.6
+Susa;-50.9
+Ringsted;43.3
+South Portland;-73.9
+Dalāwarpur;-17.8
+Altata;44.7
+Rinópolis;-87.7
+Limbiate;-83.1
+Zhukovskiy;-30.0
+Sāhibganj;18.1
+Kundgol;-22.9
+Konganāpuram;6.3
+Wakefield;-88.2
+Lapão;11.6
+Tonekābon;-47.8
+Unaí;-70.3
+Hounslow;-30.3
+University Heights;7.3
+Karmiel;65.1
+Suttamalli;80.8
+Teningen;27.3
+Pontoise;-97.2
+Ambalamanasy II;1.0
+Linnich;29.2
+Barhiya;37.5
+Battambang;-81.4
+Sint Anthonis;32.9
+El Monte;51.4
+Ampanefena;-27.8
+Tshikapa;-9.1
+Anshun;36.0
+Malkara;39.3
+Monserrat;-26.3
+Nilaiyūr;89.8
+Brody;13.5
+Kovvali;-84.4
+Bainet;1.0
+Yedrāmi;-34.3
+Uummannaq;-93.6
+Kumbhāri;49.5
+Chimteppa;-84.1
+Huebampo;-31.3
+Ambilobe;-97.2
+Würzburg;-40.9
+Profesor Salvador Mazza;90.2
+Jouy-le-Moutier;-6.8
+Mogotes;78.2
+Behara;46.4
+São Gonçalo;25.1
+Hillcrest;-56.7
+Lathrop;-73.4
+Macerata;-53.3
+Starše;-97.0
+Cebu City;-99.3
+San Giorgio del Sannio;-45.5
+Bosilegrad;71.5
+Gatunda;-91.7
+Morwell;-32.5
+Rāni Shakarpura;70.5
+Arjona;72.5
+Akureyri;-14.8
+Waukesha;-21.7
+Changde;23.6
+Gelemso;-98.2
+Kahama;48.6
+Comitancillo;56.1
+Tigbauan;88.9
+Gaz;-44.1
+Sulop;83.6
+Eenhana;76.3
+Santa Cruz do Rio Pardo;67.5
+Bhiwāni;-69.9
+Koila Belwā;-53.1
+Duyên Hải;-37.1
+Sandino;21.2
+Liubotyn;28.5
+Arroyito;76.3
+Anan;4.5
+Bamessi;-24.1
+Koronowo;95.7
+La Bañeza;93.7
+Avon Lake;61.5
+Gaurihar Khāliqnagar;-52.4
+Ciudad General Escobedo;-15.4
+Nadikūde;-73.4
+Concepción Chiquirichapa;-28.2
+Santa Maria a Monte;-7.5
+Soyaux;21.8
+Balilihan;44.0
+Yakushima;11.8
+Coromandel;-78.2
+Sidlaghatta;-11.1
+Port Alberni;-75.8
+Santa Rita de Caldas;-6.3
+Arroyito;60.1
+Tōon;-20.8
+Kežmarok;-50.4
+Piazza Armerina;64.5
+Reykjavík;95.2
+Cudworth;77.0
+Comitancillo;-73.6
+Silverdale;-21.9
+Kranj;-7.1
+Ciudad General Escobedo;55.7
+Ijevan;-47.3
+Kaeng Khoi;70.9
+Daireaux;69.0
+Sehnde;48.2
+Malkā;64.5
+Penwortham;87.8
+Gokāk;17.0
+Jemaat Oulad Mhamed;-75.6
+Gorantla;-35.4
+Kansk;26.8
+Kameoka;62.1
+Ashmyany;-34.3
+Quirino;-53.8
+Şaydnāyā;44.5
+Inverness;6.1
+Corbetta;58.4
+Petrovsk-Zabaykal’skiy;-50.1
+El Molar;9.5
+Afmadow;57.8
+Bainet;69.0
+Knowsley;96.5
+Lincoln City;60.0
+Boissy-Saint-Léger;18.1
+Middle Valley;97.1
+Rybinsk;59.8
+Jāmtāra;-33.1
+Panying;22.4
+Woodlyn;58.3
+Harsewinkel;-6.5
+Swanage;88.1
+Kraków;-90.2
+Upper Darby;57.8
+Beledweyne;13.1
+Labinsk;38.0
+Danville;-12.3
+Laurens;-3.9
+Mangūr;-69.8
+Beichengqu;-45.6
+Kenafif;80.0
+Pontiac;82.5
+Mohács;-7.6
+Killingworth;8.8
+Veldhoven;-90.8
+Lonāvale;93.6
+Bhadrāvati;26.6
+Mau;19.1
+Hattiesburg;-15.9
+Berre-l’Étang;-25.1
+Penig;-29.9
+Fernán-Núñez;28.4
+Tōin;37.1
+Liperi;14.4
+Nāḩiyat al Kifl;-6.9
+Tacuba;71.6
+Lingolsheim;-12.1
+Issum;97.8
+Jobat;-59.3
+Sanare;78.8
+Ban Bo Phlap;3.5
+’s-Gravenzande;39.6
+Tewksbury;-66.2
+Lopary;-82.5
+Kutná Hora;68.0
+Ometepec;6.6
+Vorsma;23.0
+Cudworth;-8.5
+Basibasy;2.8
+Ramsey;48.4
+Ebo;-35.4
+Jesús María;47.4
+Alfonsine;33.8
+Roselle;-35.9
+Jangaon;-32.0
+Rio Pomba;-86.3
+Rio Pardo;40.3
+Hanımçiftliği;78.8
+Neston;29.6
+Łask;15.7
+Barrinha;42.2
+Kottá Kalidindi;38.7
+Torre del Campo;20.0
+Bad Liebenzell;-58.7
+Neu-Anspach;99.4
+Xiaobazi;-53.4
+Waterlooville;23.7
+Lillehammer;20.0
+Sremski Karlovci;36.0
+Lauffen am Neckar;-50.3
+Tapolca;39.2
+Poko;30.1
+View Royal;4.6
+Isperih;-49.5
+Barhiya;80.6
+Kāttukkottai;-1.7
+Coromandel;70.0
+Paracuellos de Jarama;81.7
+Chettimangurichchi;-31.6
+Heemstede;36.0
+Fujikawaguchiko;38.9
+Tufanbeyli;-0.8
+Baubau;-79.2
+Bielsko-Biała;-55.3
+Coral Terrace;-91.2
+Banaybanay;-74.2
+Duayaw-Nkwanta;32.6
+Jalandhar;61.6
+Oshkosh;77.4
+Racale;52.6
+Goussainville;-63.8
+Māndvi;78.9
+Ma’mūnīyeh;-26.1
+Nallıhan;-17.9
+Karivalamvandanallūr;90.9
+Shiliguri;2.1
+San Felipe Jalapa de Díaz;94.7
+Târgu Jiu;90.8
+Greystones;79.7
+Kuju;0.6
+Rosário do Sul;17.0
+Pādiyanallūr;49.8
+Dirusumarru;-25.2
+Basse Santa Su;-22.3
+Kawai;-95.7
+Lousã;30.8
+Chernivtsi;-47.6
+Brzeg;99.5
+Groesbeek;-49.2
+Jayrūd;2.3
+Parksville;-86.9
+Guelmim;15.0
+Temascal;-20.2
+Chārīkār;37.4
+Naic;2.0
+Umm Qaşr;-59.7
+Lang Suan;76.7
+Nsiika;-50.8
+Son en Breugel;56.0
+Cururupu;-0.5
+Holzkirchen;-40.7
+Lake Forest Park;47.0
+Asarcık;80.5
+Aravakkurichchi;-31.1
+Siktiāhi;-10.3
+Ixtlahuacán del Río;-32.9
+Ruhango;-37.7
+Kappeln;81.6
+Siddāpur;-17.2
+Te Anau;91.8
+Kozlovka;-8.3
+Mecitözü;-8.1
+Monsey;65.4
+Masjed Soleymān;58.3
+Lagdo;-85.9
+Hatvan;-56.6
+Maputo;-78.9
+Poynton;-72.1
+Cagayan de Oro;58.4
+Lakhzazra;-0.4
+Ajaccio;78.4
+Cabo Frio;-50.5
+Almusafes;-20.0
+Poninguinim;-72.6
+Lucca;52.6
+Dresden;-94.9
+Mittweida;78.4
+Taormina;47.9
+Rudauli;83.7
+Hunasamaranhalli;6.8
+Madhubani;66.0
+Besozzo;-46.7
+Willistown;-15.4
+Ālampur Gonpura;91.0
+Annan;21.5
+Schotten;-86.7
+Richmond;-16.1
+Srīmushnam;-68.8
+Dinant;-35.1
+Saint-Jérôme;13.2
+Vĩnh Yên;73.4
+Petropavlovsk-Kamchatskiy;-2.1
+Os;15.7
+West Whittier-Los Nietos;-14.1
+Jūrmala;-70.3
+Ta’ Xbiex;-80.8
+Woodlesford;-76.5
+Kilibo;35.7
+Kalungu;-76.5
+Guacara;62.0
+Nowogard;-69.5
+Eral;55.7
+Te Anau;7.6
+Dodworth;-66.9
+Liantang;-68.9
+Kolonia;-67.3
+Blachownia;-96.3
+Kouvola;57.4
+Chula Vista;83.8
+Eslohe;68.8
+Singanamane;41.3
+Ibiúna;40.2
+Lalmanirhat;-93.5
+Lake Zurich;-2.5
+Passagem Franca;26.4
+Ninheira;-31.2
+Anjad;-86.8
+Praia Grande;-61.3
+Siddāpur;68.6
+Ibrāhīmpatnam;24.1
+Antibes;5.4
+Al Kūfah;-51.8
+Tansandra;51.8
+Dahibhāt Mādhopur;43.5
+East Longmeadow;-59.5
+Bulacan;-30.9
+Crigglestone;56.0
+Reidsville;75.5
+Vigan;5.6
+Houndé;73.1
+P’ungsan;49.3
+Sri Mādhopur;17.4
+Oulad Fraj;-95.3
+Jamsher;-92.7
+Chauki;20.3
+Guixi;-90.8
+Lumbatan;81.5
+Teutônia;-4.5
+Veldhoven;-69.5
+Quirihue;-0.1
+Al ‘Arīsh;52.2
+Andacollo;-54.5
+Langsa;-27.6
+Anosipatrana;-65.1
+Ljubovija;-1.4
+Arvin;-70.7
+Cranendonck;-30.3
+Belvidere;86.6
+Terrabona;1.0
+Ambinanitelo;69.6
+Santa Juliana;37.2
+Valkeala;34.2
+Kasane;-53.4
+Tahara;-9.7
+Samashki;64.9
+Kolding;35.6
+Fort Walton Beach;-77.3
+Hudiksvall;-91.7
+Boissy-Saint-Léger;-61.7
+Debre Zeyit;13.2
+Almusafes;47.1
+Nārona;62.5
+Kolhāpur;71.7
+Joniškis;84.3
+Delmenhorst;65.6
+Ātmakūru;48.7
+Libertyville;-39.6
+Petrovec;43.8
+Drahichyn;-57.7
+Pannimadai;-49.3
+Sardhana;-86.6
+Whitburn;-70.7
+Gandikunta;-28.2
+Boppard;63.4
+Leizhou;62.1
+Ash Shinān;91.7
+Hillsborough;-66.9
+Sortavala;92.0
+Baihar;24.5
+Thenia;-20.6
+Pacatuba;46.7
+Bainbridge Island;12.8
+La Cruz;54.2
+Chengtangcun;7.6
+Lubumbashi;80.9
+Teolândia;12.0
+Ban Yaeng;-26.3
+Huaishu;-28.8
+Menglie;97.2
+Quela;-9.8
+Lakkampatti;-97.7
+Lonquimay;29.8
+Bīr;60.0
+Qarataū;52.4
+Needham;-9.6
+Ulao;-42.7
+Schiedam;13.8
+Gingin;-23.0
+Biblis;-64.2
+Theodore;-24.7
+Henstedt-Ulzburg;41.2
+Kalawana;36.7
+Wichita;31.2
+Zozocolco de Hidalgo;-60.3
+Karibib;-44.1
+Puerto de la Cruz;-24.1
+Pebble Creek;32.9
+Hillside;-52.8
+Old Bridge;-74.9
+Tomiño;-47.1
+Białogard;48.3
+Mildenhall;-0.3
+Melonguane;50.5
+Darby;-61.7
+Orpington;12.5
+Dumfries;-94.2
+Alūksne;-31.8
+Sidlaghatta;94.1
+McNair;16.2
+Livny;57.4
+Juan de Acosta;94.0
+Avaré;50.0
+Tuy;47.3
+Taubaté;-90.3
+Upplands Väsby;46.4
+Nantang;-83.4
+Obernai;57.0
+Chatham;-51.8
+Casatenovo;34.8
+Tanki Leendert;-1.4
+Piraju;14.3
+Herford;-50.4
+Schöningen;18.1
+Sainte-Marthe-sur-le-Lac;-2.6
+Nevele;-37.3
+Dipaculao;-32.0
+Pordenone;29.3
+Malo Crniće;38.9
+Manuel Ribas;-11.4
+Soverato Marina;-57.5
+Alfafar;-16.6
+Montero;3.1
+Amgachia;-65.0
+Bloxwich;-41.8
+Kenilworth;-47.0
+Depok;48.8
+Motul;-94.3
+Ajax;31.2
+Mörlenbach;-43.7
+Barnstaple;-60.6
+Zacapa;-33.4
+Canteras;-59.4
+Huanta;-62.8
+Āz̄arshahr;52.9
+Keāl;-64.8
+Baohe;-82.1
+Burien;-76.2
+Hounslow;-59.2
+Kunnamkulam;97.8
+Duzhuang;-98.4
+Monza;86.9
+Nguékhokh;81.2
+Sūrat;-95.3
+Hranice;-83.7
+Vlašim;8.5
+Calvizzano;29.4
+Jemaat Oulad Mhamed;-34.2
+Arroyito;93.4
+Ibirama;87.4
+Papeete;18.2
+Asahi;-82.9
+Donaueschingen;45.4
+Bandar-e Torkaman;28.8
+Lower Macungie;53.4
+Guane;-69.0
+Liangwancun;-87.5
+Ban Thung Tam Sao;23.6
+Sayula;-93.5
+Çeltik;32.5
+Seinäjoki;-39.9
+Lyepyel;-76.6
+Buíque;80.0
+Zittau;85.3
+Moskovskiy;33.3
+Kharkiv;-99.4
+Molde;-83.2
+Suwanee;-22.6
+Polignano a Mare;48.0
+Ampelókipoi;-90.8
+Langerwehe;-18.2
+Kolonodale;89.8
+Bhayandar;5.6
+Revere;-80.1
+Oulad Zemam;-45.6
+Osan;66.3
+Bela Crkva;-8.9
+Rancho Arriba;28.5
+Merrydale;14.9
+Khartoum;-97.3
+Telwa;-40.8
+Macetown;-69.6
+Lake Monticello;-65.3
+Dire Dawa;-88.3
+Yanggao;-1.8
+Puntarenas;77.3
+East Retford;34.2
+Puerto Caimito;-34.2
+Ban Mueang Na Tai;21.3
+Guspini;80.0
+Laurens;-22.7
+Macetown;54.3
+Altos del Rosario;-80.4
+Suthālia;-94.6
+Bantacan;-74.9
+Pillutla;-21.1
+Eastmont;20.4
+Galliate;93.7
+Attleborough;-6.1
+Beyla;-41.1
+Nalbach;51.0
+Jitwārpur Chauth;-39.9
+Algiers;18.2
+Hazelwood;8.2
+Puerto Octay;84.5
+Ban Mae Chedi;-15.4
+Muna;13.9
+Rio Negrinho;2.1
+Morena;-20.0
+Balkh;-75.1
+St. George;68.1
+Podatūrpeta;-94.2
+Dembī Dolo;-23.2
+Çumra;9.0
+Volgodonsk;-47.0
+Carlópolis;74.4
+Río Bravo;61.4
+Baabda;-48.8
+Valeggio sul Mincio;-39.0
+Soldato-Aleksandrovskoye;-29.0
+Argelès-sur-Mer;12.6
+Sainte-Julienne;59.4
+Sibiti;-22.9
+Harmanli;-31.8
+Ambositra;-91.1
+Ak-Suu;-26.3
+Akbou;-90.7
+Hirado;0.8
+Manerbio;-50.1
+Churi;58.0
+Rio de Contas;-73.0
+Pennsauken;-77.1
+Brčko;27.7
+Castanet-Tolosan;-17.9
+Philippsburg;33.7
+Narasāpuram;-76.6
+Philippeville;13.7
+Kalavai;6.5
+Cacuso;-19.3
+Basso;-20.7
+Mweka;-3.9
+Baláo;37.8
+Protvino;-7.5
+Santo Domingo de los Colorados;52.3
+Kalynivka;-95.3
+Santa Bárbara de Pinto;89.4
+Jinxing;57.3
+Mounds View;-44.6
+Nālchiti;32.4
+Auchel;-18.1
+Oras;-58.0
+Sétif;-75.2
+Calasparra;-62.9
+Glyká Nerá;-75.5
+Annonay;-29.4
+Nocatee;66.2
+Perumuchchi;23.3
+Kilkenny;-21.1
+Lovejoy;2.3
+Ambalajia;-16.4
+Havlíčkŭv Brod;28.1
+Oktyabrsk;47.3
+Ilaiyānkudi;-85.2
+Los Amates;79.4
+Undi;-15.8
+Marktheidenfeld;50.4
+Štore;71.0
+Yahotyn;16.6
+Stanwell;-46.1
+Manta;-59.2
+Kārkūdalpatti;-80.2
+Püspökladány;45.4
+Guspini;89.2
+Bulacan;88.5
+Spoleto;2.0
+Varre-Sai;-73.8
+Kungsängen;55.1
+Çumra;62.2
+Waidhofen an der Ybbs;-70.7
+Palagonia;-79.0
+Ankiabe-Salohy;95.4
+Lismore;27.6
+Nabas;-53.0
+Indio;43.7
+Chaniá;82.9
+Herzberg am Harz;-40.0
+Mumbwa;-21.9
+Evanston;68.9
+Alabat;-48.2
+Philippsburg;-59.3
+Hagaribommanahalli;60.9
+Ibrāhīmpatnam;-97.8
+Burntwood;-34.7
+An Thành B;-96.8
+Suan;-90.7
+Tecámac;24.4
+Vihari;80.0
+Tuchola;13.5
+Nāḩiyat al Kifl;-41.1
+Oldenzaal;66.5
+Lambeth;-20.1
+Montecatini Terme;-28.7
+San José Tenango;45.0
+Longueuil;-94.8
+Suthālia;-70.4
+Duggirāla;-39.4
+Medulla;-75.9
+Esparza;13.7
+Stepnogorsk;-13.5
+Trecate;-23.8
+Kopoky;-17.5
+Palhālan;62.7
+Bünde;-56.2
+Kujri;-19.2
+Mangūr;79.6
+Hillcrest Heights;-67.3
+Jagatpur;89.1
+Vulcan;-73.5
+Khirkiyān;25.4
+Mahambo;-57.7
+Eckernförde;-63.0
+Bugalagrande;16.6
+Tongxiao;-51.6
+Glenn Heights;-31.1
+Navipet;-43.8
+Huelva;-36.8
+Mahuākherāganj;70.2
+Carei;-62.8
+Suzuka;27.9
+Itatuba;-93.6
+Cabral;22.5
+Saint David’s;-34.2
+Trentola;42.3
+Kostel;-74.6
+Mnichovo Hradiště;-59.4
+Katangi;-59.3
+Rostam Kolā;-92.3
+Milicz;-48.0
+Kathāniān;-80.6
+Guinguinéo;35.3
+Middle Valley;5.5
+Pachrukhi;-89.5
+Governador Archer;-82.7
+Akşehir;71.7
+Sāho;63.7
+Calimesa;-14.4
+Campinas;21.2
+Candaba;3.1
+Ierápetra;72.7
+Dalfsen;-13.2
+Knightdale;-93.6
+Derby;-31.3
+Thongwa;43.2
+Frýdek-Místek;-11.2
+Casinhas;99.8
+Santa Cruz Itundujia;-82.7
+Asola;-42.2
+Posoltega;-66.9
+Rignano Flaminio;58.4
+Shīrūru;50.0
+Khokha;59.2
+Chifeng;-26.8
+Urandi;-63.2
+Karema;-0.0
+Ban Du;63.7
+Villa González;-95.4
+Sadābād;-5.2
+Saidoke;-96.3
+Half Moon Bay;68.2
+Peyziwat;9.9
+Yaguará;-20.4
+Ágios Ioánnis Réntis;-16.5
+Hobe Sound;-10.3
+Sehnde;47.1
+Sakaiminato;-92.2
+Grez-Doiceau;-22.1
+Vega Alta;96.5
+Bayburt;-41.1
+Pinjranwān;14.5
+Tzaneen;90.3
+Băicoi;30.0
+Capitão de Campos;23.1
+Tonk Khurd;-78.9
+Jeonghae;-18.7
+Killamarsh;7.4
+Sitrah;-91.7
+Tixtla de Guerrero;-93.8
+Riemst;73.9
+Silverdale;55.0
+Sathiāla;44.2
+Dedza;2.5
+Prieska;-63.7
+Ciudad Tula;33.3
+Hershey;79.9
+Samundri;-8.1
+Madaoua;-90.5
+Joubb Jannîne;90.3
+Arpaçay;65.5
+Bokākhāt;35.9
+German Flatts;-7.6
+Hadiāya;-83.4
+Nabarūh;-95.8
+Cacuaco;65.6
+Bad Oeynhausen;-30.5
+Temascalapa;-34.0
+Chaniá;-85.6
+Sant’Ilario d’Enza;78.2
+Hillside;16.5
+Ma’anshan;-58.0
+Wan Tau Tong;60.4
+Xinyuan;-53.5
+Erbil;-52.5
+Mīnākshipuram;0.4
+Farnborough;41.1
+Pendurti;-95.3
+Sidi Bousber;59.4
+Alīgūdarz;-48.2
+Phuket;-57.1
+Uusikaupunki;-33.8
+Laanoussar;-85.2
+Danilovgrad;64.4
+Pūliguntā;-23.7
+Pāchhāpur;-25.3
+Amboasary-Gara;83.3
+Avranches;31.4
+Sacapulas;8.1
+Lummen;55.3
+The Valley;90.4
+Folsom;68.6
+Quito;-31.2
+Danghara;-26.8
+Troitsk;-70.0
+Malepur;14.4
+Slagelse;-86.9
+Tiruvannāmalai;78.7
+Ryde;-54.2
+Giurgiu;68.3
+Akropong;99.4
+Iskapālem;5.1
+Comitán;70.0
+Promissão;-34.1
+Artondale;75.5
+San Bartolomé Jocotenango;-26.8
+Soldato-Aleksandrovskoye;28.2
+Valga;13.4
+Haifa;1.8
+Barrhead;0.2
+Kovačica;-30.3
+Suwanee;-75.1
+Abéché;61.3
+Kadaiyam;96.2
+Shahr-e Bābak;65.5
+Soanenga;-30.9
+Netāpur Tānda;-0.7
+Gukeng;-1.2
+Sablan;89.2
+Rho;58.9
+Stanford le Hope;-78.9
+Yurihonjō;-33.4
+Partāp Tānr;-64.5
+Senica;-62.8
+Mohiuddinnagar;-63.9
+Saugerties;59.3
+Bình Minh;-31.8
+Kodumudi;31.3
+Saint-Saulve;18.5
+Kiuruvesi;-57.4
+Narsingdi;-29.3
+Montefiascone;-57.8
+Hāvi Bhauār;88.9
+Rohnert Park;39.1
+Mīt Salsīl;-87.1
+Evanston;71.1
+Wasquehal;-43.7
+Brevik;-17.4
+Sariwŏn-si;95.5
+Polanco;90.6
+Port Orange;-28.4
+Başkale;8.5
+Jataìzinho;72.6
+Kurāwar;-48.3
+Fraga;-41.3
+Lake Monticello;11.4
+Casatenovo;-44.6
+Palmares;-4.9
+Gunjur;-36.4
+Rongcheng;85.1
+Lathrop;1.2
+Capitol Hill;47.7
+Algonquin;-55.4
+Degeh Bur;-18.6
+Menfi;-0.1
+Negapatam;-99.1
+Isla Vista;-77.7
+Labytnangi;31.3
+Cómbita;49.0
+Chinna Mushidivāda;-39.0
+Bernards;80.7
+Aït Faska;68.3
+Tonypandy;9.8
+Saint-Cloud;97.7
+Palhālan;-23.5
+Hoddesdon;-75.2
+Pokaran;7.2
+Blaydon;5.5
+Grottammare;34.4
+La Puente;-80.6
+Majholi;42.4
+Klötze;46.8
+Konan;-27.4
+Kamnik;47.5
+Liangwancun;-51.1
+Xırdalan;70.5
+Bosilegrad;56.4
+Canterbury;-89.5
+Atchison;-48.1
+Berezhany;53.7
+Jordbro;-56.3
+Saint Neots;30.0
+Tosu;38.8
+Ban Du;-19.2
+Ban Tap Tao;17.4
+Phuket;-78.3
+Marblehead;-25.3
+Binisalem;50.2
+Annan;-49.2
+Wood River;-40.6
+Paldorak;-65.1
+Moul El Bergui;-90.4
+Zelenogradsk;-82.5
+Silvia;63.8
+Dossenheim;-1.5
+Quzhou;-83.1
+Sugar Land;12.8
+Ambohidanerana;-34.6
+Sétif;-93.5
+Matías Romero;-86.8
+Sehnde;2.0
+Murlīganj;-51.4
+Ibaiti;65.0
+Pacoti;-77.0
+Iklod;-87.4
+Santa Lucía Cotzumalguapa;16.3
+Chintalapūdi;58.9
+Si Mustapha;3.3
+Skelmersdale;-94.2
+Gazojak;-45.2
+Peoria;-47.7
+El Kelaa des Srarhna;-48.3
+Vargem Grande do Sul;57.7
+Ben;-45.7
+Imbituba;-58.3
+Jouy-le-Moutier;78.6
+Carver;-59.1
+Cantemir;71.9
+Green Valley;-91.2
+Maiquetía;45.0
+Juatuba;-92.2
+Tarangnan;-8.4
+Mount Laurel;37.4
+Santa Teresa del Tuy;53.2
+Bāneh;83.6
+Phulwāria;-7.2
+Biharamulo;46.9
+Talcahuano;-29.0
+Santa Bárbara de Pinto;-21.6
+Supaul;-26.4
+Kīlminnal;-14.9
+Ban Pa Sak;-2.3
+La Vega;-28.5
+Zanjān;77.2
+Pataili;73.8
+Clusone;68.4
+Chinandega;26.2
+Lovington;40.5
+Piskent;12.3
+North Kingstown;-66.7
+Guskhara;-15.4
+Echuca;-0.5
+Patsanda;38.7
+Badnāwar;-44.2
+Birkirkara;-75.8
+Bhainsahi;-97.6
+Dimasalang;14.1
+Zhangshicun;-31.7
+Gurwaliā Biswās;15.9
+Tonantins;57.9
+Shchigry;-44.8
+Wembley;95.5
+Curti;-26.5
+Beasain;92.8
+Patna;93.1
+Khulm;50.0
+Quétigny;95.3
+Kaniama;63.7
+Mansfield;23.1
+Rybinsk;6.0
+Belūr;69.9
+Tequixquiac;14.2
+Barangka;-58.9
+Neu-Anspach;74.1
+Gannavaram;-63.5
+Melun;85.2
+Orodara;-80.4
+Cruz das Almas;67.0
+São Vicente Ferrer;63.3
+Olmsted Falls;-4.6
+Bebandem;57.4
+Rovira;35.3
+Padang;18.1
+Teminabuan;-78.3
+Madakasīra;22.9
+Malepur;58.6
+Brody;75.4
+Fray Luis A. Beltrán;90.3
+Babar;-77.1
+Catford;-15.2
+Chermen;-90.2
+Zapotlanejo;85.9
+Ocara;26.0
+Gilgit;83.8
+Ometepec;-29.0
+Gardelegen;-26.1
+Borgo;-1.6
+Wyckoff;-91.9
+Warud;56.0
+Ploufragan;80.3
+Gävle;-61.5
+Dasai;-67.8
+Kelandis;74.0
+Soignies;7.8
+Bandar-e Torkaman;81.3
+Cremona;-63.6
+Matão;-12.4
+The Nation / La Nation;-20.7
+Chatham;-71.4
+Sarāvān;-3.5
+North Little Rock;5.2
+Kobo;30.4
+Temixco;-72.7
+Hellín;-34.9
+Bad Fallingbostel;-87.4
+Bebandem;55.6
+Vecchiano;-1.6
+Sha Kok Mei;-85.6
+El Maitén;-23.8
+Takayama;-11.1
+Ébolowa;-26.6
+North Royalton;-38.8
+Karakax;-2.9
+Ansfelden;-49.3
+Ash Shaykhān;16.2
+Yerbas Buenas;26.0
+Oud-Beijerland;57.0
+Relizane;-40.3
+Kimje;-22.4
+Queimada Nova;55.8
+Lagarto;-23.3
+Sambir;-73.3
+Shuangshuicun;-64.1
+Agrigento;-93.6
+Ribeirão Claro;15.9
+Homs;-39.6
+Benedito Novo;81.2
+Pārvatipuram;-25.4
+Đông Hòa;-88.7
+Greystones;-92.8
+South Amboy;-43.9
+Caguas;27.3
+Sturbridge;62.1
+Middlebury;71.8
+Country Walk;64.3
+Dongmaying;-66.3
+Rubim;52.9
+Koila Dewa;-24.2
+Namli;72.6
+Clifton Park;-64.5
+Homs;-57.9
+Göygöl;41.6
+Nyūzen;-49.2
+Ulan-Ude;-8.0
+Itapira;-55.5
+Rocca di Papa;10.8
+Mānjha;77.4
+Naţanz;86.4
+Vallet;-14.8
+Chakradharpur;-51.9
+Padre Las Casas;-65.1
+Ujjain;21.4
+Yingcheng;35.3
+Villa Carlos Paz;18.2
+Syke;-5.3
+Burām;91.1
+Škofljica;-18.5
+Pinhão;11.4
+Le Relecq-Kerhuon;57.5
+Thuận Tiến;-90.4
+Namsos;-90.0
+Mersch;-68.4
+Sapahi;-79.6
+Mount Eliza;-83.8
+Grodzisk Wielkopolski;-9.4
+Mian Channun;-43.7
+Northwich;63.1
+Fier;-51.9
+Old Orchard Beach;-83.2
+Messina;2.9
+Agrínio;-58.2
+San Juan de Aznalfarache;44.1
+Azové;-66.8
+Swadlincote;73.4
+Frederikshavn;43.7
+Opole;34.5
+Beyne-Heusay;46.5
+Jiadong;71.5
+Sekimachi;83.0
+Sugar Land;1.9
+Martínez;-94.8
+Bratislava;69.9
+Panchkula;61.0
+Jaguaquara;5.4
+Nigrán;75.7
+Sūrat;29.6
+Jamsher;-91.8
+Poljčane;80.6
+Lutz;85.2
+Herāt;92.2
+Ciudad Tula;-56.4
+Huangshan;-36.9
+San Ignacio de Velasco;-68.8
+Gebre Guracha;15.1
+Heath;12.6
+Nāthpur;32.1
+Gurmia;85.7
+Santos Reyes Nopala;43.1
+Rondon;42.7
+Conner;-62.6
+Tissemsilt;-99.6
+Pétion-Ville;-48.4
+Tulsa;-49.3
+Heyuan;29.6
+Montebello;10.1
+Ayolas;33.3
+Beverley;-90.1
+Olovyannaya;-44.0
+Skippack;29.8
+Helsingborg;-5.8
+Dravograd;-21.6
+Cuito Cuanavale;-48.8
+Kūhbil;85.9
+Dinan;-15.2
+Brunn am Gebirge;95.3
+Tabount;91.2
+Latisana;76.2
+Tadas;-42.6
+Nampula;31.8
+Eldersburg;33.3
+Greenock;-82.0
+Batié;7.7
+Qarqīn;-17.6
+Govindāpuram;-42.6
+Ilog;24.7
+Green Valley;74.8
+Matão;-68.7
+Aberystwyth;80.5
+Sainte-Maxime;-84.4
+Semey;3.7
+Naval;44.4
+Comrat;55.7
+San Gennaro Vesuviano;41.9
+Tolosa;-24.0
+Aspe;8.4
+Aznakayevo;-12.7
+Bình Long;-48.0
+Ban Don Kaeo;-98.1
+Mutis;-80.4
+Krosno Odrzańskie;-72.4
+Sumisip;-48.6
+Tadaoka-higashi;-19.2
+Altamira do Maranhão;54.8
+Surt;-99.2
+Shirley;-44.8
+Manapla;-19.4
+Atchison;-35.8
+Guastalla;20.9
+Paso de Carrasco;78.6
+Oliveira do Bairro;80.1
+Tummapūdi;-51.4
+Tepecoyo;-96.5
+Vempatti;-67.8
+Morriston;20.6
+Berezniki;43.1
+Arecibo;-88.0
+Usumatlán;-56.0
+Wattrelos;24.1
+Værløse;55.7
+Fredonia;1.6
+Três Rios;99.8
+Kishundāspur;7.9
+Yunak;67.6
+Bontoc;47.5
+Nāri Bhadaun;-70.0
+Al Balyanā;25.3
+Majdel Aanjar;-12.9
+Oosterwolde;69.3
+Cross Lanes;83.0
+Srikhanda;-57.0
+Sales Oliveira;-96.4
+Port Alberni;37.9
+San Mauro Torinese;81.6
+Rimini;-10.0
+Tiaong;40.7
+Oberursel;-43.4
+Summerville;-70.0
+Tangará;-46.3
+Namakadu;24.0
+Gurnee;-52.9
+Llaillay;18.5
+Caazapá;24.2
+Abarán;-7.9
+Parwāha;3.5
+Lahaina;-31.8
+Ibirataia;80.4
+Lower Macungie;59.9
+São Gotardo;69.6
+Mehtar Lām;97.4
+Potters Bar;16.7
+Los Amates;-72.5
+Mineral de Angangueo;-18.4
+Protvino;-82.6
+Colombes;50.0
+Kiklah;-92.6
+Pilis;-73.3
+Petroúpoli;8.5
+Betania;44.9
+Lakkampatti;-6.9
+Shuixi;-39.9
+Damanhūr;66.5
+La Unión;-16.9
+Antanankambano;58.1
+Yapraklı;-6.6
+Swadlincote;23.6
+Tha Yang;-36.8
+Pacoti;59.5
+Vimmerby;-87.3
+Ocara;58.0
+Ban Don Kaeo;-29.0
+Lago Ranco;61.3
+Tabaco;-24.8
+Oulad Zemam;-60.5
+Mistelbach;28.6
+South Bend;23.3
+Kumagaya;75.2
+São Leopoldo;-95.7
+Würzburg;-51.5
+Festus;2.9
+Douar Messassa;-95.2
+Villa Allende;-71.4
+Bouarouss;-51.3
+Seven Hills;24.7
+São Filipe;-97.3
+Lagoa do Ouro;2.6
+Bandung;76.8
+Santa Teresinha;-68.0
+Deodha;28.5
+Gonzalez;61.1
+Mīt Salsīl;-6.3
+Kalutara;-0.5
+Pontiac;-17.8
+Yahotyn;64.7
+Santa María Jacatepec;49.2
+Labytnangi;25.1
+Sukurhutu;-86.1
+Talladega;-17.7
+Güngören;-61.3
+Varkaus;54.2
+Valencia;97.9
+Leonberg;-69.0
+Notre-Dame-de-Gravenchon;58.6
+Iwata;9.3
+Benxi;-65.6
+Saint-Sulpice-la-Pointe;-73.8
+Castillo de Teayo;-29.1
+Ban Houayxay;-39.0
+Rivalta di Torino;-30.4
+Cospicua;-56.5
+Kisanuki;91.9
+Narsingdi;69.0
+Bedford Heights;22.3
+Hirehadagalli;91.7
+Woodlawn;-63.2
+Pulilan;43.2
+Narashino;67.3
+Saboyá;68.4
+Suceava;1.7
+Koropí;-89.0
+Macerata;-68.6
+Uarini;-70.3
+Yekaterinburg;-98.8
+Jingdezhen;20.4
+Tocancipá;-3.8
+Nusaybin;-44.9
+Palayan City;25.6
+Tanguiéta;65.3
+Iwate;19.0
+Ichalkaranji;-39.9
+Kankipādu;-50.6
+Gorantla;-88.6
+Kavār;-15.1
+Minnetonka;-79.1
+Degeh Bur;-71.1
+Karungu;-13.9
+Shrīrangapattana;-93.8
+Kampong Cham;75.8
+Brugnera;-14.1
+Ciudad Insurgentes;11.6
+Ouro Fino;-98.8
+Cistérniga;-47.5
+Yeppoon;-60.3
+Xiada;37.9
+Voskresensk;17.6
+Rāver;-97.0
+Limbe;-45.2
+Pangunattam;92.2
+Rudersberg;-73.9
+Raita;-89.1
+Sugar Land;25.8
+Conceição do Coité;-18.3
+Pailón;58.8
+Saudade;-7.9
+East Moline;-10.8
+Damanhūr;-66.7
+Havza;19.0
+Bhiwāni;-41.4
+Zhigulevsk;51.2
+Helena;44.9
+Rāmāreddi;-17.1
+Jemaat Oulad Mhamed;90.1
+Bishopbriggs;22.6
+Olenëk;-92.5
+Rahui;51.8
+Gandikunta;-33.7
+Dodarasinakere;-15.9
+Butte;-55.1
+Bela Vista;87.1
+Olenëk;92.0
+Nagari;-79.2
+Montecatini Terme;56.9
+Dallas;-48.7
+Adra;11.7
+Petrovec;93.8
+Rāyadrug;-68.7
+Santa Rosa del Sur;-11.9
+São Domingos;-13.1
+Tarbes;-89.0
+Jämsä;-25.0
+Ulchin;-99.2
+Mananjary;-31.5
+Miriālgūda;-22.1
+Baiyin;-87.1
+Melaka;71.2
+Røyken;-77.4
+La Palma del Condado;-93.3
+Obernai;59.4
+Mmadinare;43.6
+Samāstipur;69.7
+As Sarw;-17.0
+Jaqma;28.3
+Leighton Buzzard;51.6
+Kurmuk;-71.9
+Vilyuysk;-62.1
+Cernavodă;-67.4
+Catchiungo;62.7
+Sugar Land;-96.8
+Shrewsbury;-18.7
+Tagajō;-99.8
+Cuencamé de Ceniceros;82.6
+Kasongan;-9.8
+Red Bluff;27.4
+Peyziwat;37.0
+Fredericton;72.9
+Eslohe;-66.7
+La Vega;-88.4
+Medellin;-61.6
+Bhattiprolu;-2.2
+Huanghuajie;-88.8
+Marechal Floriano;79.1
+Woodway;48.6
+Tepatlaxco;42.8
+Líbano;-53.8
+Fouriesburg;-43.7
+Madhubani;-41.7
+Wālūr;-85.5
+Muttunāyakkanpatti;89.3
+Waiyuanshan;-22.2
+Harborne;-36.5
+Zijinglu;-90.9
+Karlovo;94.4
+Rostam Kolā;24.0
+Malgrat de Mar;91.4
+Chaniá;-69.9
+Maihma Sarja;13.2
+Saint-Jean-de-Luz;43.7
+Corato;-92.8
+Govindāpuram;19.4
+Tangjia;88.7
+Needham;-14.9
+Meicheng;34.9
+Erumād;-89.9
+Kalach;80.0
+Bluefields;24.4
+Santa María Colotepec;91.1
+Ampanefena;-92.0
+Mabaruma;-89.4
+Bongor;-47.5
+Howell;12.3
+Ulongué;-91.7
+Mala Vyska;40.3
+Huanghuajie;-13.7
+Seagoville;-13.8
+Colbún;-10.4
+Carei;-85.8
+Corumbá de Goiás;-70.7
+Manthani;66.9
+Glória do Goitá;79.3
+Arājpur;-86.1
+Helsingør;-95.1
+Piripá;13.4
+Awka;71.0
+Charkhi Dādri;-55.3
+Samundri;64.1
+Statesville;62.0
+Akropong;22.4
+Bahraigh;-60.9
+Bahraigh;-70.4
+Jutaí;-35.9
+Sedico;-17.5
+San Sebastián de los Reyes;-41.3
+Shiojiri;50.5
+Carver;67.7
+Besana in Brianza;-45.2
+Landeh;-55.7
+Ciudad General Escobedo;99.2
+Mensora;44.4
+Chifeng;-18.7
+Konibodom;59.6
+Gadsden;16.7
+Shīrūru;-24.6
+La Uruca;2.4
+Lagoa Vermelha;9.3
+Chang’an;-27.8
+Puerto de la Cruz;44.4
+São Gonçalo do Amarante;23.0
+Kumagaya;-58.0
+Chom Thong;-56.3
+Çilimli;21.0
+Kent;-43.6
+Dondon;71.5
+Fihaonana;88.4
+Lumphat;-36.2
+Gədəbəy;99.8
+Medellin;-20.4
+Narasingapuram;31.2
+Talatamaty;-3.0
+Sokółka;-78.1
+Karkamış;-13.9
+Zürich;23.8
+Wusong;50.4
+Kilkenny;-74.7
+Silvania;38.6
+Aigáleo;-1.6
+Katowice;49.8
+Murree;-52.9
+Udayagiri;27.9
+Liberal;21.2
+Ansfelden;14.2
+Aerzen;75.5
+Videm pri Ptuju;-50.8
+La Roda;79.3
+Perth East;21.6
+Jijel;46.0
+Yahotyn;-33.5
+Cerveteri;-84.1
+Al Karnak;-73.9
+La Mesa;-0.8
+Sete Lagoas;-58.1
+Banská Bystrica;-82.3
+Diinsoor;77.4
+Mirante;89.9
+Bužim;-49.2
+West Columbia;51.3
+Pala Oua;26.1
+Annonay;-15.7
+Bahādurganj;79.2
+Sapeaçu;56.2
+Szekszárd;20.3
+Chenārān;-66.2
+Jouy-le-Moutier;19.5
+Cêrro Grande;-43.7
+San José Ojetenam;25.8
+Chīchkah;-66.7
+Momanpet;2.2
+Holzwickede;-98.2
+Ādaži;-39.4
+Doranahalli;-97.5
+Xiamen;40.3
+Bauchi;66.2
+Upper Moreland;-51.4
+Nemili;-25.3
+Siraha;54.4
+Wildomar;-40.0
+Glückstadt;-35.0
+Saratamata;-49.9
+Camas;-71.6
+Gundugolanu;76.2
+Chaozhou;-78.9
+Oued Lill;35.8
+Göygöl;85.2
+Sønderborg;-68.6
+Maga;15.0
+Volkach;97.2
+Bhusāval;78.7
+Zehak;29.7
+Diinsoor;-87.0
+Sovetskoe;49.7
+Oborniki;58.0
+Marsala;-17.1
+Huanghuajie;-92.9
+Nohsa;-54.0
+Meerhout;35.4
+Majadahonda;-29.3
+Saint-Charles-Borromée;-36.6
+Songkhla;-10.8
+Stoke-on-Trent;-54.8
+Cañada de Gómez;-78.1
+Staszów;56.4
+São Brás de Alportel;34.0
+Matiçan;1.1
+North Royalton;3.3
+Suceava;4.8
+Catania;-87.6
+Silao;-82.3
+Bodupāl;42.2
+Trofarello;96.2
+Genk;33.0
+Ayaş;-57.2
+Capoterra;59.6
+Tezpur;14.3
+Skenderaj;-88.9
+Baroda;-36.5
+Basibasy;50.5
+Katowice;-19.9
+Gaffney;56.4
+Araraquara;81.0
+Greystones;10.6
+Tanjombato;-71.2
+Nāthpur;64.8
+Alaplı;-12.9
+Kīlvishāram;-67.7
+Kuje;-17.6
+Paraíba do Sul;-29.6
+Nabunturan;-80.1
+Cefalù;-16.3
+Oldeani;-68.0
+Schoten;-13.3
+Charsadda;19.0
+Kloten;-18.7
+Almus;-63.2
+Alfonsine;23.1
+Valinda;81.7
+Cazanga;94.0
+Ho;74.4
+West Falls Church;56.0
+Nayoro;-89.4
+Gretna;88.8
+Asola;-26.0
+Maisons-Laffitte;21.2
+Xiantao;-26.4
+Hlučín;-76.7
+Yurihonjō;-34.6
+Lucao;-62.8
+Glenvar Heights;-96.5
+Rychnov nad Kněžnou;4.2
+Eidsvold;-25.8
+Chandauli;-62.2
+Nederland;34.5
+Gibraleón;-58.5
+Radolfzell am Bodensee;-6.5
+Almusafes;-70.5
+Bogra;26.9
+Candelaria Loxicha;58.3
+Florange;24.2
+Nyagan;-52.0
+Lévis;-19.2
+Gurmia;-44.8
+Souk Et-Tleta des Oulad Hamdane;-20.7
+Chuy;16.1
+Big Bear City;48.7
+Zhujiacun;-66.5
+Fengyicun;-45.8
+Tecklenburg;23.5
+Dumanjog;-86.5
+Kavarna;-88.4
+Poás;-39.1
+Ebo;-36.3
+Khurmi;5.5
+Sombrerete;44.9
+Rudersberg;49.8
+Oberursel;69.7
+Tshilenge;-77.4
+Torre del Campo;-7.1
+Siraha;-27.2
+Tsiroanomandidy;-98.2
+Quaraí;-49.9
+Stjørdalshalsen;-30.1
+Qarataū;53.4
+Guateque;-85.3
+La Vista;-91.4
+Tādif;16.6
+Medjez el Bab;-82.9
+Sfax;12.8
+Chilpur;-66.8
+Bind;34.9
+Mahazony;-81.2
+Manjimup;-37.3
+North Royalton;79.6
+Hillside;-16.8
+Sungailiat;16.5
+Millstone;50.3
+Lake Morton-Berrydale;-71.7
+Anderson;45.7
+Vaihingen an der Enz;-72.6
+Landskrona;-75.7
+Mecheria;-56.5
+Cao Bằng;-44.0
+Nansang;-26.2
+Findlay;64.5
+Kenzingen;7.7
+Sugauna;-18.9
+Qo’shko’pir;-82.3
+Črna na Koroškem;44.9
+Hershey;60.6
+Kardzhali;-52.5
+Tasiusaq;64.0
+Monastir;26.5
+Trzin;4.3
+Kawachinagano;-93.9
+Veľký Krtíš;5.5
+Ad Dabbah;42.5
+Guisa;-52.6
+Port Orange;-70.4
+Noisy-le-Grand;59.5
+Tāybād;42.3
+Neqāb;25.4
+San Ġiljan;1.3
+Şuşa;-5.7
+Gräfenhainichen;12.5
+Basāpatna;59.3
+Komen;-78.1
+Khorramdarreh;2.5
+Ārumuganeri;71.4
+Mijas;-61.3
+Abong Mbang;-17.4
+Bagnolo in Piano;-28.6
+Kuşadası;65.2
+Valencia;58.6
+Annāmalainagar;-84.6
+Kumçatı;-8.7
+Little Falls;1.1
+Conceição do Almeida;-90.0
+Okara;-99.1
+Holíč;-64.3
+Hacienda Heights;-39.5
+Guaraciaba;57.0
+Åmål;-56.1
+Dang‘ara;-40.0
+Dera Baba Nanak;-83.8
+Tricase;-77.9
+West Seneca;53.0
+Azzaba;95.0
+Kabale;-77.8
+Saito;-49.0
+Ban Mae Sam Laep;-40.4
+Lomita;15.9
+Piprāhi;-95.6
+Durmersheim;-70.5
+Dagana;83.9
+Vallirana;93.9
+Mandera;-37.2
+Parbata;94.5
+Chiramba;-68.4
+Amla;-65.4
+Glan;-33.1
+Catamarca;65.7
+Balvādi;11.4
+Scotts Valley;6.3
+Gohna;-71.3
+Pombas;84.7
+Eral;30.9
+Nieuw Nickerie;-6.5
+Lemery;-98.0
+Soe;-37.1
+Ķekava;80.6
+Sekimachi;-99.2
+Parobé;13.0
+Rocha;4.8
+Santa Cruz Itundujia;94.0
+Hatsukaichi;50.2
+Mettet;-86.9
+Sangre Grande;28.7
+Tirupati;21.2
+Nevele;-45.5
+Linxi;-25.9
+Kāzerūn;42.5
+Rocky Point;-1.6
+Kerman;63.7
+Ukiah;-58.9
+Sīlaiyampatti;-27.5
+Międzyrzecz;96.5
+Paro;24.6
+Roth;36.6
+Visnagar;17.8
+Nosibe;48.3
+Rasskazovo;-0.7
+Negotino;-11.6
+Agrigento;-95.8
+Qionghu;57.0
+Aßlar;-61.5
+Jinxing;28.6
+Zerong;79.2
+Mairi;-76.2
+Chandīgarh;-54.0
+Knowsley;-47.0
+Langerwehe;18.3
+La Palma del Condado;1.9
+Stolin;11.2
+Lohutí;-28.1
+Umbertide;59.8
+Mūlaikkaraippatti;-9.0
+Partāp Tānr;-54.0
+Jaguari;19.6
+Muttayyāpuram;-65.7
+Skarżysko-Kamienna;-3.8
+Nordestina;-32.7
+Nubl;-22.5
+Sihma;-50.3
+Burbaliq;-93.0
+Daytona Beach;39.3
+Yongcong;-15.7
+Marugame;-89.7
+Puerto El Triunfo;-5.4
+Keza;-38.8
+Bistrica ob Sotli;84.1
+Xiedian;-27.1
+Kościelisko;33.7
+Löwenberg;-3.8
+Chavusy;-4.0
+Volterra;28.9
+West Little River;-95.3
+Karivalamvandanallūr;-0.1
+Middle Valley;-75.1
+Rybinsk;4.5
+Cospicua;-29.9
+Vendas Novas;-66.6
+Kanigiri;15.9
+Oshwe;19.2
+Meleuz;15.3
+Bo‘ka;-33.4
+Iúna;-22.5
+Lausanne;-82.0
+Jīran;0.0
+Kottayam;-43.7
+Ambongamarina;-43.5
+Yoqne‘am ‘Illit;-18.2
+Beli Manastir;78.9
+Nieuw Nickerie;53.1
+Marivorahona;-61.6
+Aksay;-66.8
+El Reno;-95.7
+Ipecaetá;65.4
+Villa Mercedes;77.5
+Guaraí;35.4
+Tsing Yi Town;-53.2
+Barberton;-20.9
+Al Qurnah;-8.7
+Etchojoa;69.3
+Cantemir;16.8
+Pyay;21.3
+Lake Zurich;-96.6
+Ghadāmis;37.1
+Tasiusaq;42.4
+Salihli;-38.3
+Monsey;63.1
+Ijevan;87.8
+Atasū;-28.3
+Sidi Bousber;50.5
+Llorente;39.8
+Dayr Abū Sa‘īd;0.6
+Jamira;12.4
+Brugnera;-64.0
+La Uruca;-79.3
+Yongcong;-49.4
+Yazu;-31.8
+El Bolsón;10.4
+Al Karnak;87.9
+Rye;66.6
+Ghardimaou;28.0
+Almeria;39.9
+Henichesk;-70.5
+Delmenhorst;-97.1
+Pannawonica;26.5
+Kressbronn am Bodensee;-2.3
+Arauquita;44.9
+Manerbio;53.1
+Bad Schwalbach;-79.0
+Tsunō;-77.7
+Siniscola;3.1
+Reddipalle;-87.4
+Battambang;-98.3
+Ilampillai;-49.9
+Cantemir;-39.2
+Beledweyne;-33.5
+Vevey;84.5
+Rāmbilli;-26.4
+Chinú;-35.8
+IJsselstein;-90.8
+Montmeló;-34.2
+Cumayeri;52.8
+Masagua;-28.4
+Osmaniye;-49.3
+Baubau;61.0
+Montanha;2.4
+Dravograd;11.1
+Las Cruces;66.1
+Cristino Castro;8.4
+Rygge;-79.1
+Sertã;88.7
+Kaliningrad;81.0
+Sada;47.1
+Nadiād;-3.9
+Raba;50.8
+Shchuchyn;97.8
+Ambohimahazo;36.4
+Katagami;-24.4
+Halachó;13.2
+Key Largo;30.6
+Tavagnacco;46.8
+Löwenberg;-84.5
+Lonāvale;10.3
+Saudade;-56.8
+Muzo;57.6
+Rasaunk;25.3
+Iruma;-43.7
+Andalusia;30.7
+Candolim;-27.9
+Gāndarbal;32.9
+Bhārella;67.0
+Xékong;-75.5
+Tepic;-17.7
+Ulan-Ude;0.1
+Rho;-14.4
+Shorewood;-23.0
+Briançon;-80.8
+Clemencia;55.4
+Pedra;-73.7
+Bayur;39.2
+Kavār;-45.1
+Dokuchaievsk;-10.5
+Riviera Beach;-6.7
+Fenoarivo Atsinanana;-22.7
+Igarapé-Açu;11.8
+Freiburg im Breisgau;-56.0
+Macetown;-29.6
+Merthyr Tudful;16.8
+Haskovo;44.9
+Al Ḩamdānīyah;33.7
+İncirliova;22.0
+Parihārpur;-1.7
+Ladyzhyn;-90.2
+Trenčín;46.1
+San Martino Buon Albergo;65.8
+Shirbadgi;-79.0
+Boise;-80.5
+Jatibonico;97.0
+Três Pontas;-9.9
+Sarh;-89.5
+Iwaizumi;-36.7
+Saintes;-88.5
+Obukhivka;-30.5
+Apatzingan de la Constitucion;27.3
+Saanich;-66.9
+Oran;-72.5
+Nigrán;-44.7
+Betton;14.5
+Jarqo‘rg‘on;-7.4
+Itambé;-40.4
+Kāzerūn;30.1
+Ierápetra;-69.0
+Calumpit;90.3
+Nurmo;-2.3
+Bam;-54.4
+Phenix City;-36.1
+Bezhetsk;-21.8
+Amānganj;-57.1
+Justice;-84.9
+Svetlogorsk;-10.6
+Pèrèrè;-65.3
+Bluefields;43.1
+Mindelo;0.4
+Bristol;-44.9
+Carrboro;-90.8
+Çankaya;-56.1
+Homs;-59.1
+Aldan;56.8
+Majhgawān;94.6
+Tasikmalaya;-52.5
+Lapão;-14.2
+Jitwārpur Kumhra;37.0
+Rongcheng;61.5
+Rainbow City;-95.6
+Schenectady;39.5
+Mascoutah;38.4
+Harran;-11.6
+Lone Tree;95.6
+Neuburg;44.2
+Columbus;-31.7
+Gukeng;-71.1
+Collinsville;-93.0
+Santaquin;7.2
+Santa Comba Dão;-72.7
+Harrow Weald;-96.6
+Sambir;-73.3
+Elk Grove Village;61.9
+Kalmar;79.6
+Hūn;81.5
+Lesnoy;35.1
+Marano Vicentino;-97.2
+Carauari;-18.1
+Undi;33.3
+Biel/Bienne;66.8
+Porto Valter;-26.1
+Podolsk;51.4
+Moore;85.5
+Strzelce Krajeńskie;-55.7
+Chystiakove;25.8
+Caloto;-1.3
+Chatan;-11.8
+Arma;-91.7
+Tasikmalaya;-40.3
+Rieti;82.9
+Fuyang;33.4
+Bhagwāngola;-74.7
+Sandino;78.9
+Henichesk;-71.2
+Summit;-69.3
+Bacliff;-23.0
+Yauco;-64.8
+Sahambala;81.1
+Tricase;-57.4
+Mercogliano;-62.4
+Tsushima;-82.4
+Foça;64.3
+Ch’ungmu;49.9
+Eskişehir;-86.7
+Eichenau;-23.3
+Vadakādu;-34.3
+Hawaiian Gardens;80.2
+Bottesford;-60.5
+Herāt;31.1
+Reshetylivka;52.5
+Santiago de Tolú;-28.3
+Amnéville;-43.0
+Nakanoto;34.8
+Biryusinsk;91.2
+Thalwil;-45.2
+Sa Pa;-88.0
+Ludwigsburg;-93.7
+Loma Plata;55.4
+Mohnyin;-86.4
+Ankaramy;58.9
+Founougo;87.3
+Itatuba;26.6
+Tecoluca;73.3
+East Retford;87.9
+Ammavārikuppam;-18.1
+Trofarello;-43.3
+Seaside;-39.5
+Steinfeld;-81.9
+Nideggen;-73.9
+Aberystwyth;14.2
+Sōja;-68.2
+Perry Heights;57.5
+Tocuyito;93.0
+Buyende;-94.2
+Podu Iloaiei;-78.4
+Bichkunda;-1.3
+Worthing;-6.9
+Masku;45.9
+Leizhou;-13.4
+Sohtha;40.7
+Dagupan City;89.6
+Bato;-72.5
+Oqqo‘rg‘on;39.2
+Colbún;55.6
+Lorgues;-54.4
+Wood River;26.2
+Río Grande;-21.5
+Salāya;47.7
+Tezpur;-95.6
+Ousseltia;-99.5
+Capoterra;85.6
+Pojuca;-61.6
+Sremski Karlovci;98.4
+Anjozorobe;-10.7
+Rychnov nad Kněžnou;57.5
+Westview;-6.3
+Ma’mūnīyeh;-9.0
+Soltau;-83.5
+Angalakurichchi;-18.4
+Bluffdale;-86.3
+Village Green-Green Ridge;2.6
+Seekonk;-6.2
+Dearborn;-22.5
+Chigasaki;18.2
+Ban Tat;-45.6
+Ganshoren;-16.9
+Koila Dewa;26.9
+Yingtan;5.0
+Voyenno-Antonovka;-4.5
+Örkelljunga;4.5
+Garfield Heights;-78.5
+San Pedro Ixcatlán;-80.9
+Founougo;-19.0
+Missão Velha;-94.4
+Chong Nonsi;-18.9
+Pargi;77.0
+Dalāwarpur;40.9
+Tarbes;8.2
+Kāoni;53.6
+Meschede;-87.7
+Gajwel;43.5
+Wildomar;-54.1
+Cuautitlán;57.1
+Fomento;-79.8
+Lymm;-46.5
+Boujediane;-9.2
+Fernán-Núñez;52.4
+Kulattuppālaiyam;9.8
+Millstone;-29.8
+Ankafina Tsarafidy;-8.3
+Halikko;-14.3
+Tulare;79.9
+Alicia;9.7
+Hirehadagalli;-85.0
+Kirikera;94.9
+Paro;87.8
+Brunn am Gebirge;-65.9
+Dipaculao;53.1
+Eenhana;-80.4
+Chilecito;-33.3
+Sedico;31.1
+Port Alfred;63.2
+Carregal do Sal;-40.3
+Saulkrasti;-15.0
+Liesveld;7.1
+Buzdyak;-45.4
+Cypress Lake;61.4
+São João do Triunfo;21.8
+Altlandsberg;50.1
+Novopokrovka;61.3
+Pillutla;-75.1
+Muy Muy;84.2
+Bima;-28.0
+Rushall;1.1
+Kinel’-Cherkassy;53.0
+Tallbīsah;-87.1
+Wörth am Rhein;7.5
+Katowice;-44.3
+Guaduas;-25.6
+Rosedale;41.9
+Çumra;-64.8
+Yerba Buena;-49.0
+Banabuiú;-38.5
+Ārumuganeri;8.5
+Bacolor;-57.6
+Holzminden;-31.4
+Granja;11.6
+Fuzhou;7.5
+Sennan;-89.2
+Zhujiacun;54.9
+Sikandarpur;40.9
+Garrison;-44.3
+Melun;-98.5
+Khowrāsgān;74.7
+San Martino Buon Albergo;36.9
+Santa Teresinha;-90.5
+Beach Park;-22.1
+Kalemie;-47.2
+Sāmbre;50.0
+Primorsko-Akhtarsk;-83.9
+Kuangfu;-25.0
+Beur;-82.3
+Airdrie;85.2
+Kemer;-86.2
+São Gonçalo dos Campos;30.7
+Pangkalpinang;78.8
+Aïn Beïda;88.4
+Bajo Boquete;-43.4
+Paso de Carrasco;90.8
+Bingmei;1.2
+Perungulam;89.7
+Villa Verde;-82.4
+Kenzingen;51.2
+Wilmot;-82.4
+Canterbury;-96.2
+Lishaocun;-99.1
+Körmend;-49.0
+Don Sak;-89.9
+Tulchyn;91.5
+Welland;-67.9
+Veľký Krtíš;52.4
+Guotang;-84.3
+Tulcán;-8.8
+Graneros;71.9
+Ban Tha Pha;-97.0
+Bélabo;50.7
+Nekarikallu;-73.6
+Nguigmi;45.3
+Pābna;34.3
+Manteno;-9.0
+Paingkyon;-56.1
+Oceanside;33.5
+Surt;90.0
+North Madison;50.2
+Ōshū;-58.5
+Solofra;-0.2
+Indiaroba;-56.0
+San Francisco Zapotitlán;46.4
+Braselton;24.0
+Ridgefield;17.9
+Antarvedipālem;21.5
+Brusciano;-4.7
+Tunguskhaya;7.0
+Pescantina;-41.7
+Lingyuan;64.8
+Ashmyany;9.8
+Waconia;33.2
+San Pancrazio Salentino;-78.4
+Uppalapādu;-17.1
+Benaulim;-71.7
+Madaoua;-44.8
+Knowsley;-71.5
+Sebt Labrikiyne;-50.7
+Lincolnia;-52.9
+Santo Anastácio;-46.0
+Kuwana;81.1
+Dhanupra;-55.1
+Chesham;59.1
+Ambohitrambo;-73.1
+Teapa;-66.0
+Daejeon;44.7
+Vespasiano;95.2
+Comayagua;69.1
+Lagoa do Ouro;-45.2
+San Juan Lalana;62.2
+Cerveteri;-46.1
+Uzwil;6.5
+Sharg‘un;-7.8
+Leven;-68.6
+Hoskote;-98.6
+Hillcrest;-0.3
+Houten;-38.3
+Sudley;38.6
+Gioia del Colle;-80.7
+Neumünster;-25.1
+Suzuka;-85.0
+Ostashkov;-85.0
+Le Relecq-Kerhuon;33.2
+Huejutla de Reyes;27.5
+Ézanville;13.6
+Red Oak;84.6
+Kilifi;54.0
+Liugoucun;-28.1
+Koch;17.2
+Leerdam;-41.5
+Hillside;-79.1
+Duptiair;-89.4
+Līvāni;74.3
+Mahalapye;-43.3
+Fair Lakes;-33.9
+San Carlos del Zulia;42.4
+Laatzen;33.3
+Migdal Ha‘Emeq;75.3
+Quimbele;-48.3
+Ellisville;68.7
+Sturbridge;-94.0
+Hershey;-96.6
+Nakhon Sawan;3.1
+Lytkarino;-17.1
+Pokaran;22.2
+Zevio;-41.8
+Arenzano;-91.4
+Balaka;10.6
+Wagin;-97.8
+Kelandis;45.4
+Silao;72.9
+Porto;81.1
+Jaito;7.4
+Criciúma;-44.9
+Piedras Negras;-72.9
+Rudersberg;5.4
+Zarand;-34.0
+Jocoro;-56.1
+Steiner Ranch;-44.6
+Flieden;-45.4
+Pāta Ellamilli;4.4
+Darłowo;42.9
+Bryans Road;-28.2
+Hōfu;-54.7
+Sihu;36.0
+Sturgeon Bay;-99.6
+Poonamallee;38.4
+Tongyangdao;14.8
+Amasya;7.7
+Sultan Kudarat;55.7
+Senigallia;-58.1
+Campinas;-14.5
+Alajuelita;-80.5
+Roztoky;-43.4
+Ainaro;53.2
+Mareeba;-42.2
+Krasnokumskoye;14.6
+Sabanagrande;-76.4
+São Vicente Ferrer;-37.0
+Kafue;91.1
+Vargem Grande;17.8
+Jataìzinho;-52.7
+Barnaul;-77.2
+Bontoc;-95.9
+Charlotte;28.0
+Antonina;-46.5
+Deming;29.1
+Huber Heights;-64.9
+Acquaviva delle Fonti;30.8
+Vettavalam;78.8
+Alicante;27.6
+Pathanāmthitta;86.7
+Belhi;-63.1
+Chakapara;-43.8
+Mbuyapey;-34.5
+Tirupparangunram;10.4
+Morungaba;84.2
+Myski;61.5
+Lebon Régis;51.3
+Mangatarem;39.4
+Whakatane;51.0
+Podatūrpeta;-36.4
+Manjimup;-68.7
+Vadugapatti;71.9
+Khirpai;-5.9
+Mangalam;-84.2
+Glückstadt;-22.2
+Catford;-34.0
+São Miguel dos Campos;67.3
+Tualatin;-35.2
+Bhusāval;-15.3
+Ochër;87.4
+Kotturu;-39.7
+Imġarr;-82.5
+El Marmouta;-84.1
+Hongseong;-9.8
+Mayskiy;-74.3
+La Roda;-93.2
+La Presa;-68.8
+Vlašim;2.8
+Takahagi;59.2
+Câmara de Lobos;70.7
+Cavriglia;36.2
+Sūlūru;42.6
+Anosy Avaratra;98.2
+Blackfoot;97.8
+Taulahā;74.5
+Cuenca;-25.2
+Kothāpet;-5.0
+Orekhovo-Zuyevo;-11.8
+Al Fqih Ben Çalah;34.6
+Sertã;22.6
+Solano;39.8
+Saint John;-45.3
+Markt Indersdorf;52.2
+Ginowan;-7.5
+General Pinedo;7.7
+Oloron-Sainte-Marie;65.4
+Keene;-14.9
+Swieqi;17.5
+Ribeirão Pires;-38.8
+Brunswick;-6.5
+Mentone;95.0
+Mương Theng;41.0
+Harran;-74.1
+Pontiac;52.5
+Pacuarito;-87.6
+Rongcheng;86.6
+Niederkrüchten;-94.8
+Molíns de Rey;81.1
+Kaluvāya;10.1
+İncirliova;-16.2
+Tangier;-94.8
+Fucecchio;94.3
+Lowshān;41.4
+Urbana;14.3
+Khāsbalanda;1.6
+Velike Lašče;-92.6
+Ust’-Ilimsk;-81.9
+Basarabeasca;55.7
+Porac;-39.9
+Bafoulabé;39.1
+La Tour-de-Peilz;-54.8
+Rāsipuram;79.5
+Puerto Lleras;-33.3
+Ban Huai Hin;-34.9
+Oud-Beijerland;-94.1
+Funyan Bīra;5.1
+Pianezza;-3.9
+Cruces;-69.9
+Eugenópolis;-72.0
+Kawai;-41.1
+Ātmakūr;6.9
+Sulakyurt;-14.9
+Bhainsahi;-14.3
+Terrabona;93.3
+Drezna;-80.8
+Vecsés;-17.4
+Yuba City;51.9
+Bikin;-19.5
+Namakadu;0.1
+San Juan Lalana;97.6
+Pontes e Lacerda;-26.9
+Sokółka;84.2
+Suthālia;-61.1
+Gonghe;-14.1
+McNair;-86.8
+Talatamaty;-57.9
+Alwar;53.9
+Siraha;86.5
+Caister-on-Sea;85.8
+Boppard;36.2
+Guariba;-20.2
+Porac;-71.0
+Small Heath;77.1
+Malaya Vishera;-88.4
+Shiojiri;-79.7
+Yavuzeli;51.1
+Mandi Bahauddin;-25.9
+Philadelphia;82.8
+Wulong;93.4
+Liuzhou;44.4
+Sompeta;-57.6
+São Gonçalo;-29.9
+Itambacuri;-62.0
+Usol’ye-Sibirskoye;-11.5
+Navani;37.2
+Jemaat Oulad Mhamed;-16.0
+Rurrenabaque;72.5
+Poynton;-18.5
+Nuevo San Juan Parangaricutiro;28.6
+Mapiri;-64.4
+Teixeira Soares;-8.5
+Zama;59.5
+Vicuña;-32.9
+Ala;0.8
+Zittau;59.7
+Bordj Okhriss;-72.0
+Kukshi;16.9
+Bariri;-17.5
+Itapeva;21.5
+Qarqīn;11.7
+Kotturu;-94.9
+Dondo;-28.4
+Collinsville;-83.7
+Ḩadībū;-97.2
+Moston;98.8
+Cuyahoga Falls;-93.6
+Kuwait City;-21.2
+Tuchola;7.4
+Villacidro;41.9
+Naval;85.0
+Santa María Jacatepec;-3.7
+Chaita;-91.4
+Ban Bang Rin;28.0
+Point Pedro;47.4
+Chapeltown;-61.5
+Matão;-47.5
+Laren;83.6
+Trissino;-9.5
+Country Walk;-3.1
+Steinkjer;27.7
+Cabrera;88.6
+Kawayan;29.5
+Jaggayyapeta;-5.9
+Ciudad Madero;94.5
+Cedar Lake;51.0
+Dourbali;-94.7
+Kozy;29.4
+Kitakōriyamachō;97.5
+Fruitville;-1.3
+Kaišiadorys;-55.6
+La Ligua;94.3
+Skive;-90.3
+Ereymentaū;70.8
+Barbana;3.9
+Greenock;-78.8
+Ighrem n’Ougdal;-2.2
+Shangxiao;-11.3
+Ciudad General Escobedo;5.7
+Bīr;79.5
+Llallagua;-68.5
+Piro;-6.0
+Al Mafraq;-41.9
+La Vega;40.6
+Big Bear City;-71.0
+Baojishi;-26.7
+Haverhill;34.8
+Rychnov nad Kněžnou;21.2
+Lakshmeshwar;-67.8
+Pianezza;98.1
+Bluefields;-47.1
+Port Royal;99.8
+Tortolì;44.9
+Shangping;-32.7
+Twinsburg;36.9
+Bhangha;88.0
+Sandūr;71.2
+Bacolod;59.9
+Ise;55.9
+Tomisato;-41.5
+Cabot;-97.3
+Alhaurín el Grande;-34.6
+Llallagua;-47.7
+Piazzola sul Brenta;-10.8
+Gədəbəy;-20.3
+Vaikuntam;49.4
+El Bolsón;-29.3
+Ad Dakhla;71.5
+Tabango;-10.3
+Gāndarbal;54.4
+Banda Aceh;-73.7
+Teixeira Soares;54.4
+Kīlvishāram;-22.1
+Kümmersbruck;-88.4
+Sulop;93.7
+Sliema;63.0
+Küçükçekmece;-69.7
+Mazamet;-72.4
+Rengo;99.1
+Esil;64.6
+Lukovica;-86.7
+Kalpatta;-21.4
+Mezőtúr;39.0
+Miorimivalana;16.1
+Stanytsia Luhanska;79.2
+Santa Cruz do Rio Pardo;-61.9
+Oran;10.3
+Gubakha;-34.3
+Nueva Granada;86.4
+Founougo;-46.7
+Barreira;54.0
+Howli;-33.9
+Danihe;-89.2
+Przeworsk;6.8
+Walsall;37.0
+Del Carmen;88.3
+Lamsabih;-83.5
+Mapiri;-12.6
+Karungu;61.4
+Lakinsk;-89.9
+Lusanga;-92.6
+Suttamalli;-20.9
+Tall Abyaḑ;37.3
+Rancho Palos Verdes;69.8
+Sandnes;-44.3
+Baroda;27.6
+Panzos;86.2
+Sonwān;-51.5
+Orpington;-37.6
+Brčko;49.3
+Valday;72.3
+Quzanlı;24.6
+San Bartolomé Jocotenango;40.5
+Santo Tomás La Unión;32.4
+Liberal;-76.7
+Sunbury;51.7
+Al Quway‘īyah;-0.6
+South Normanton;40.6
+Iesi;-9.1
+Infanta;35.8
+Metzingen;-29.6
+Kalach;98.6
+Payyannūr;34.5
+Ifs;-48.5
+Montalvânia;-10.2
+Gyomaendrőd;79.1
+Ratba;41.2
+Partiāla;-33.5
+Paldorak;97.8
+Changping;44.8
+Sabana de La Mar;7.0
+Liangwancun;-59.2
+Curti;71.2
+Agarpur;-93.1
+Bösel;74.8
+Royton;-62.1
+Aspen Hill;-43.8
+Voorschoten;24.3
+Benaulim;76.8
+Egra;88.0
+Braselton;-16.8
+Holzwickede;33.6
+Brčko;-35.3
+Kyzyl-Kyya;-69.2
+Yacuanquer;81.0
+Genzano di Roma;52.7
+Castillo de Teayo;18.2
+Bryans Road;-62.8
+Cape Coast;-95.4
+Betamcherla;98.7
+Buzhum;-56.5
+Killingworth;-13.9
+Kano;-36.8
+Chaozhou;33.3
+Umag;-78.9
+Kankipādu;14.0
+Andradas;-32.3
+Calasparra;-3.4
+Pendurti;7.5
+Katano;-0.8
+Gorham;-25.5
+Evanston;-78.3
+Malacky;-73.6
+Jarville-la-Malgrange;-68.3
+Paulo de Faria;-37.3
+Hacı Zeynalabdin;8.1
+Skipton;73.4
+Jaen;90.3
+Quzhou;59.3
+Suthālia;85.7
+Al Hāshimīyah;-42.8
+Kāngayam;-61.5
+Nefasīt;52.7
+Cavarzere;-72.5
+El Progreso;-67.0
+Lugoj;39.7
+Canford Cliffs;-83.4
+Oulad Zemam;-89.1
+Camponogara;58.3
+Preston;81.3
+Buckeye;-25.0
+São José do Calçado;98.9
+Redruth;-90.1
+Kukawa;1.2
+Kita Chauhāttar;-32.8
+Parbhani;-64.9
+Lakinsk;3.3
+Borovichi;67.4
+Ramenskoye;66.7
+Al Majāridah;62.3
+Castle Rock;16.8
+Temixco;84.2
+Mississippi Mills;-18.7
+Caranavi;-8.9
+Nedumangād;-48.7
+Tilingzhai;-28.6
+Ahar;38.1
+Novosibirsk;10.1
+Vinces;-0.6
+Kérouané;-60.5
+Strood;-46.2
+Unity;-86.2
+Nanuet;89.7
+Kladovo;23.1
+Tupaciguara;77.4
+Mauren;-36.5
+Catonsville;-82.8
+Clusone;-49.1
+Daanbantayan;5.2
+Lagdo;-58.8
+Redruth;99.3
+Stuhr;33.9
+Enamadala;11.5
+Guarulhos;-3.5
+Akivīdu;-82.3
+Tāybād;-80.0
+Huanghuajing;-89.3
+Haeryong;-4.6
+Lovejoy;-74.2
+Chaparral;85.2
+Fidenza;25.8
+Flower Hill;6.2
+Umbrete;-30.0
+Tarakan;4.2
+Mādugula;-74.1
+Sōma;3.8
+Bevonotra;-65.1
+Trece Martires City;-47.6
+Antonina;88.4
+Waconia;-16.1
+Demerval Lobão;-75.8
+Otrokovice;-51.4
+Sant’Ilario d’Enza;9.8
+Bredbury;-59.2
+Chini;60.0
+Yakhroma;33.3
+Stolin;-97.2
+Luling;95.3
+Dokkum;-6.8
+Ratlām;7.3
+Liugoucun;-44.5
+Santo Antônio do Descoberto;-94.4
+Plottier;-40.5
+Fredonia;-28.0
+Duggirāla;-25.5
+Bungoōno;32.4
+Tupiza;73.7
+Zanica;49.1
+Pebble Creek;7.0
+Castilla La Nueva;65.3
+Paju;49.0
+Paso de Ovejas;11.1
+Settimo Torinese;-56.7
+Kulmbach;-55.8
+Ayagawa;15.0
+Nguigmi;98.0
+Mucari;-4.1
+Fort Bonifacio;57.3
+Pine Ridge;2.0
+Liesveld;-76.9
+Ban Pong;-26.3
+Burleson;74.8
+Ternitz;85.5
+San Manuel Chaparrón;31.3
+Matão;-52.0
+Zoma-Bealoka;-85.2
+Grand-Bassam;-90.3
+Chinchinim;-37.8
+Paamiut;44.7
+Bernards;-78.0
+Bávaro;-34.2
+Nieuw Amsterdam;66.1
+Hailun;77.2
+Nakao;-59.8
+Fife;-86.8
+Kaniama;-85.9
+Sākhmohan;-9.7
+Höllviken;-83.7
+Thorold;40.2
+Viadana;-2.3
+Gardēz;53.1
+Cimitarra;74.5
+Havza;-7.5
+Daytona Beach;27.0
+Florencio Varela;62.1
+Şemdinli;97.8
+Jérémie;-92.7
+Freire;98.1
+Southside;20.3
+Douar Echbanat;83.8
+Gouvêa;2.5
+Ometepec;-65.9
+Białogard;-44.4
+Shahr-e Bābak;-54.9
+Ans;79.5
+Tualatin;-68.7
+Buíque;14.9
+Niederkassel;64.4
+Tam Hiệp;-25.0
+Ottobrunn;-96.5
+Iwate;8.1
+Honwād;-48.3
+Chicago Ridge;-12.5
+Garfield Heights;-20.8
+Berezhany;72.5
+Beydağ;-3.9
+Cernavodă;66.5
+Fonte Boa;73.8
+Bandung;40.3
+Royal Leamington Spa;0.9
+Oakham;77.1
+Bhilai;74.5
+Karnobat;23.3
+Niederzier;-46.2
+Gioia del Colle;-23.0
+São Joaquim;52.0
+Kuppachchipālaiyam;-8.3
+Niutuo;-90.1
+Bayang;36.8
+Dunkirk;60.6
+Piraju;60.0
+Lebon Régis;-19.9
+Namutumba;-11.8
+Manvel;49.9
+Cambridge;52.0
+Saraikela;-95.1
+Kaimāti;89.1
+Witney;-32.7
+Streetly;-52.6
+Laiyuan;56.7
+Donaueschingen;-60.9
+Pili;80.5
+Mỹ Lương;-40.0
+University Heights;76.2
+Cumnock;-87.5
+Lakeland Village;-64.1
+Siki;53.9
+Yamba;-31.7
+Rafael Castillo;-67.0
+Shanywathit;63.2
+Natividad;12.0
+Nueva Granada;28.6
+Margraten;36.4
+Sítio do Mato;-7.7
+Denison;7.9
+Piripá;89.6
+Lālgola;-14.0
+Sulop;16.5
+Datian;-22.9
+Khuzdar;-61.2
+River Grove;-12.9
+Patiāla;-97.6
+Joünié;-80.9
+Medulla;-7.5
+Phra Pradaeng;49.2
+Uray;-6.0
+Bāsmanpur;-83.0
+Goussainville;66.0
+Fucheng;-49.3
+Xiada;-24.1
+The Valley;-1.7
+Arpaçay;-95.7
+Usuki;41.4
+Nekarikallu;57.1
+Chaozhou;52.6
+Bad Doberan;84.0
+Mellacheruvu;53.7
+Longmont;50.7
+Muktsar;21.1
+Wawizaght;-44.1
+Wells;85.4
+Baraguá;6.2
+Boskoop;43.4
+Maracaí;-37.6
+Bello;97.5
+Anjozorobe;71.1
+Glenvar Heights;-24.4
+Beveren;-16.2
+Del Rio;53.8
+Lincoln;-54.4
+Tranovaho;-14.8
+Rāmgundam;-91.9
+Bugalagrande;43.1
+Karema;43.5
+Woodlyn;-97.0
+Puerto de la Cruz;74.4
+Benetúser;89.7
+Wanding;-67.7
+Tomé-Açu;40.8
+Pernik;-19.4
+Cruces;-0.6
+São Gonçalo dos Campos;74.9
+Schöningen;-65.8
+Neufahrn bei Freising;19.6
+Jiangna;32.8
+Candolim;-85.1
+Kasempa;92.2
+Kurşunlu;-57.2
+Ciudad Melchor Múzquiz;58.4
+Mahalapye;82.4
+Tulare;97.4
+Middlebury;92.8
+Arles;77.7
+Vushtrri;37.1
+Nowy Dwór Gdański;36.8
+Xalapa;97.9
+San Angelo;-15.3
+Irungalūr;-61.2
+Makedonski Brod;-25.8
+Mercedes Umaña;-45.6
+Ludwigsburg;-89.4
+Fuyang;88.7
+Prien am Chiemsee;-24.6
+Agua Blanca Iturbide;-3.3
+Angeles City;-30.9
+North Kensington;-3.3
+Uruçuca;-83.2
+Vlagtwedde;-67.6
+Ludwigsburg;88.0
+Talusan;-21.2
+Mūlaikkaraippatti;-88.7
+’s-Gravenzande;68.3
+Montalvânia;96.3
+Gastonia;94.7
+Benicasim;-98.3
+Termas de Río Hondo;-30.2
+Tolūprpatti;27.9
+Ambodihara;-55.8
+Bagu Na Mohra;-93.7
+Shahr-e Kord;98.3
+Ganshoren;-39.5
+Stoke-on-Trent;99.4
+Lice;-93.7
+Markt Indersdorf;88.0
+Tleta Taghramt;-42.2
+Sierra Bullones;75.3
+Endicott;32.1
+Umbertide;13.4
+Brugnera;-35.2
+Eldersburg;40.2
+Trofarello;-54.6
+Saugeen Shores;38.5
+Barotac Nuevo;-58.7
+Ryde;8.2
+Burkburnett;85.2
+Wiwilí;-2.7
+Rialto;-58.1
+Dagami;-41.8
+Puerto Lleras;71.2
+Tzaneen;-9.2
+Sorombo;-27.1
+Neuenhaus;-69.6
+Bijai;-76.9
+Carrières-sous-Poissy;94.0
+Kobayashi;-90.6
+Grand Falls;92.0
+Ḩadībū;-72.6
+Pescantina;-63.5
+Al Fāw;-65.6
+Mbala;77.3
+Hœnheim;84.8
+Châteauroux;33.5
+Zozocolco de Hidalgo;64.4
+Eqlīd;-95.7
+Ban Pet;98.0
+Photharam;-41.8
+Hillcrest;55.4
+El Centro;57.9
+Varakļāni;27.7
+Shelbyville;79.7
+Nederland;-66.4
+Virgem da Lapa;90.2
+Dēra;48.8
+Timbiras;-83.2
+Waldshut-Tiengen;-65.1
+Kavarna;64.8
+Pickerington;-26.0
+Farroupilha;-54.5
+Aniche;86.4
+Wargal;37.1
+Riofrío;17.6
+Didcot;-1.7
+Pedro Brand;-97.1
+Konstantinovsk;43.1
+Moss Point;92.4
+Eggenstein-Leopoldshafen;-74.1
+Sini;-28.3
+Yeovil;87.6
+Oyonnax;59.6
+Dodworth;50.5
+Frisco;-83.8
+Klazienaveen;-88.2
+San José del Fragua;62.5
+Cospicua;-94.0
+Pānchi;54.8
+Okinawa;-64.0
+Boechout;21.0
+Junik;-1.3
+Weirton;-27.5
+Manatuto;-55.7
+Duptiair;-97.0
+Radovljica;3.1
+Boljoon;53.0
+Huangshan;23.9
+São Gotardo;-19.2
+Gerd Farāmarz Shāhedīyeh;-79.4
+Lower Hutt;-15.4
+Patna;-30.0
+Birkirkara;3.8
+Edmonton;97.5
+Skippack;59.1
+Partūr;-28.8
+Medellin;-38.9
+Kafr Qāsim;24.2
+Uzwil;90.3
+Seydunganallūr;-47.7
+Pontoise;34.6
+Duyun;-68.5
+Vigan;-96.7
+Havre de Grace;8.2
+Masagua;-85.4
+Kezi;34.1
+Piro;45.3
+Palu;79.5
+Mohan Eghu;18.0
+Modi‘in Makkabbim Re‘ut;-63.6
+Charuānwān;97.2
+Xinyuan;-30.1
+Nūzvīd;-37.8
+Issum;-30.2
+Split;30.9
+Rasskazovo;-93.5
+Pulilan;-13.6
+Buda-Kashalyova;-49.8
+Dimasalang;9.0
+Yunoshima;-31.4
+Jori Kalān;85.2
+Stonington;-49.4
+Artemisa;-4.5
+Manvel;-21.5
+Tallahassee;96.0
+Mavorano;-17.5
+Liberal;-15.3
+La Mornaghia;98.6
+Ardal;-92.4
+Dalupo;-32.9
+Marojala;-51.9
+Velden am Wörthersee;67.2
+Vorsma;92.1
+Hesperia;40.2
+Hrebinka;52.0
+Ibrāhīmpatnam;-90.0
+Muhembo;60.9
+Chaplygin;-80.1
+Kathu;2.4
+Baravāt;-44.3
+Ridgewood;98.1
+North Mankato;-17.4
+Lyepyel;-52.8
+Jingdezhen;-52.9
+La Ciotat;67.6
+Şowme‘eh Sarā;-69.3
+Ruppichteroth;78.8
+Gretna;-32.3
+Evergreen Park;-87.6
+Firou;-91.5
+Thongwa;77.9
+Amānganj;-21.4
+Cramlington;-17.3
+Modachchūr;54.2
+Doctor Mora;-83.7
+Koila Dewa;29.9
+Aigáleo;26.5
+Auchel;-60.1
+Ardal;86.6
+Dire Dawa;58.1
+Giesen;21.2
+Minamisatsuma;-1.3
+Nangis;7.0
+Vleuten;50.3
+Saijō;-69.2
+Tukchi;-94.2
+Manglūr;-88.5
+Ayapel;81.6
+Yazıkonak;-70.6
+Farafenni;-69.0
+Villa Constitución;-99.8
+Babati;-5.5
+Omsukchan;-44.6
+Cruces;-28.8
+Rumoi;89.6
+Phan Rang-Tháp Chàm;61.8
+Tulcán;69.9
+Bhayandar;27.7
+Ambatomirahavavy;-30.0
+Putian;-80.8
+Ecclesall;-81.5
+Aracruz;18.8
+Painesville;0.4
+Valašské Meziříčí;-64.0
+Lagdo;-7.1
+Maués;-83.3
+Sowa Town;43.8
+Ibiapina;8.5
+Aruvikkara;-11.0
+Don Sak;91.9
+Amgachia;39.2
+Jalkaura;-40.9
+Kouka;47.9
+Scionzier;-93.0
+Iernut;-4.6
+Cramlington;-26.5
+Waldshut-Tiengen;-71.4
+Diamou;94.1
+Monteros;0.2
+Somotillo;-85.7
+Santa Lucía Milpas Altas;-38.8
+Aringay;44.3
+Pūrna;-64.4
+Calatayud;-36.6
+New Glasgow;27.0
+Hārohalli;-95.1
+Parādīp Garh;-96.2
+Oriximiná;-18.7
+Umtata;97.1
+Taihecun;25.0
+Baraguá;-34.8
+Parādīp Garh;-62.0
+Melton Mowbray;-50.0
+Lanham;88.2
+Krommenie;-61.2
+East Retford;-64.4
+Alto Paraná;-33.5
+Metairie;-19.7
+Ribeiro do Amparo;44.2
+Janzūr;66.5
+Pasaul;-74.9
+Lesnoy;81.4
+Reus;2.3
+Nanchital de Lázaro Cárdenas del Río;-23.8
+Ghadāmis;97.9
+Port-de-Paix;-85.9
+Rothenburg ob der Tauber;82.4
+Toccoa;43.8
+Cuito Cuanavale;-35.2
+Santa Catalina;-47.5
+Koani;23.5
+Pszczyna;-39.2
+Morriston;19.1
+Nedre Eiker;99.0
+Orem;-35.2
+Suhr;-95.9
+Yerrapālem;-89.7
+Lenexa;-51.9
+Kamaishi;-49.1
+Chaniá;91.4
+Almusafes;-75.5
+Masjed Soleymān;67.1
+Svetlogorsk;-32.7
+Eklahra;-44.0
+Shache;-97.5
+Umm el Faḥm;-74.6
+Puerto San Martín;30.7
+San Pedro Perulapán;-28.7
+Cubellas;34.6
+Ālwārkurichchi;98.6
+Tansandra;-11.7
+Villa Canales;-27.2
+Cotuí;-50.8
+Semīrom;26.5
+Voorschoten;-42.9
+Castilho;46.0
+‘Ajmān;-41.3
+Koani;-9.5
+Māmā Khēl;-29.0
+Lake Forest Park;-46.0
+Bhopāl;-51.9
+Pingshang;-10.0
+Jiutepec;-58.1
+Sandnes;80.0
+São Jorge d’Oeste;-11.6
+Şemdinli;65.5
+Brent;6.7
+Ashoknagar;75.9
+Moulins;29.2
+Dongxiaozhai;26.2
+Złocieniec;-19.0
+Koekelare;89.4
+Rāyagada;-36.6
+Bandora;86.2
+Isilkul;-83.6
+Richmond;69.9
+Uvarovo;18.3
+Ipiranga;-18.9
+Raita;13.8
+Al Qurayyāt;19.8
+Klosterneuburg;40.1
+Ometepec;-25.3
+Darsi;-20.5
+Belém;69.1
+Koropí;-64.8
+Anjanazana;-73.9
+Diinsoor;97.3
+Seligenstadt;-72.7
+Texcaltitlán;61.1
+Orihuela;-96.6
+Lantapan;10.3
+Lagoa Vermelha;16.8
+Guābāri;18.8
+Heemstede;4.3
+Pihra;10.8
+Motul;49.3
+Náfpaktos;-16.4
+Nguigmi;-81.7
+Spáta;-82.1
+Songkhla;19.3
+Bosilegrad;58.9
+Sciacca;-0.2
+Thāndewāla;-38.9
+Mansfield;-46.8
+Fredrikstad;-51.5
+Mograne;59.3
+Khagaur;-39.8
+Penrith;-75.9
+İncirliova;-4.7
+Kilibo;-63.1
+Tébessa;-14.1
+Ter Apel;-67.5
+Sidi Tabet;69.6
+Piazza Armerina;-15.1
+Scotchtown;-98.0
+Devonport;67.9
+Meerhout;-99.8
+Rạch Giá;-38.0
+Otradnyy;-73.0
+Sompeta;36.6
+Seaside;-44.5
+Missão Velha;-22.9
+Lower Hutt;59.7
+Concórdia;51.9
+Claypole;-29.9
+Tsiroanomandidy;-60.1
+Saint-Cloud;-43.1
+Empalme;-34.9
+Islāmābād;-64.8
+Gaibandha;-61.8
+Kāngayam;-49.7
+Bhārella;-80.6
+Trecate;-67.6
+Aizawa;-65.9
+Torrelavega;66.8
+Hatta;8.5
+Dérassi;-16.2
+Kulmbach;-54.0
+Clichy;62.3
+West Seneca;65.6
+Bariri;95.3
+Kobarid;-60.1
+Kalvārpatti;-76.5
+Sidi Tabet;-28.6
+Half Way Tree;-46.6
+Shuixi;-45.8
+Walton upon Thames;-28.5
+Zhengzhou;-28.4
+Kalongo;-0.7
+Pahrump;66.9
+Batumi;-57.1
+Mollendo;91.4
+Vendrell;-64.4
+Nizhniye Sergi;-4.2
+Lendava;-45.3
+Beach Park;0.4
+Zarqān;96.8
+Franklin;37.4
+Juatuba;-35.4
+Kaiwen;-64.9
+Punjai Lakkāpuram;-82.7
+Sturgis;-83.1
+Kujri;-23.2
+Tadas;78.2
+Yingshouyingzi;-25.3
+Vasiana;-15.8
+Niederkrüchten;45.2
+Enamadala;-22.8
+Biganos;-9.7
+Omegna;19.7
+Fiľakovo;97.1
+Río Colorado;-90.7
+Motomiya;-93.8
+Mundybash;36.5
+Sārī;-21.9
+Medulla;-8.8
+Ostrowiec Świętokrzyski;-90.1
+Dombāchcheri;62.3
+Monsummano;-99.3
+Bitlis;-42.8
+Zahlé;93.1
+Ilampillai;-89.9
+Chake Chake;-89.6
+Khartsyzk;15.6
+Felpham;16.3
+Lyantonde;10.2
+Grenoble;34.5
+Edelény;95.8
+Yurihonjō;-1.2
+Kalawana;-57.2
+Sūrat;-34.2
+Nawabshah;-34.6
+Dáfni;-69.2
+Zhongxiang;-20.7
+Ābīy Ādī;27.8
+Kanigiri;11.3
+Kavār;-60.3
+Frei Miguelinho;-8.6
+Bānkura;1.6
+Koło;-18.0
+Carlos Chagas;32.5
+Shiqiao;1.1
+Port Shepstone;80.1
+Santos Reyes Nopala;-61.6
+Nanyangcun;97.8
+Nanchital de Lázaro Cárdenas del Río;-67.5
+São Félix do Araguaia;-73.8
+Venafro;-10.1
+Celorico de Basto;75.9
+Kolomna;-0.6
+Statesville;56.5
+Gangārāmpur;-38.4
+Przeworsk;80.5
+Arluno;11.3
+Nagari;-25.5
+Solymár;-0.9
+Kincardine;75.2
+Cabo San Lucas;90.7
+Sarayönü;-3.3
+San Javier;-17.1
+Buffalo;78.4
+Los Llanos;-76.3
+Aubervilliers;91.3
+Huainan;-26.6
+Barro;-28.6
+Azusa;94.6
+Leposaviq;7.1
+Svetlyy;-66.2
+Hiranai;70.0
+Kotabommāli;85.5
+Texcatepec;55.8
+Tepehuacán de Guerrero;-51.9
+Domingos Martins;-92.1
+Talne;-97.0
+Bāyaram;-7.8
+Edison;-55.6
+Aurahi;-67.2
+Librazhd-Qendër;14.4
+Limeira;-67.5
+Koila Belwā;4.4
+Mount Pleasant;-30.5
+Manzhouli;-42.9
+Mumbwa;-21.8
+Holden;77.6
+Dourbali;-72.9
+Beverley;-27.5
+Ibagué;56.2
+Bad Bentheim;3.2
+Bulolo;-38.9
+Madan;-40.6
+Matanao;9.4
+Lanškroun;-42.6
+Ehningen;-97.3
+Wauwatosa;96.6
+Hybla Valley;5.9
+Xiva;-96.5
+Siteki;5.1
+Madukkūr;22.4
+Tiptree;-90.5
+Libertador General San Martín;84.4
+Wani;-29.2
+Villa Mercedes;-60.3
+La Nucía;34.1
+Higashi-Hiroshima;63.2
+Newberg;-50.9
+Tolyatti;63.7
+Ashton;61.7
+Constanza;54.8
+Bužim;-37.3
+Bragança Paulista;-51.7
+Saka;-19.8
+Tarascon;62.8
+Eislingen;37.6
+Dongtai;-87.4
+Shelton;-4.4
+Carmiano;86.5
+Palikir;-5.4
+Federal Heights;24.8
+Châtillon;-51.1
+Festus;-61.1
+Waldenbuch;-67.7
+Sainte-Maxime;84.5
+Sakubva;44.1
+Rāyagada;84.6
+Bình Long;56.6
+Hannan;-25.4
+Myrtle Beach;-46.0
+Capão do Leão;-20.1
+Amudat;-57.3
+Pirapora;39.4
+Krasnyy Kut;-30.2
+Old Bridge;34.2
+Miami Springs;19.7
+Undi;-86.0
+Asbury Lake;-1.5
+Duvvūru;13.9
+Sīpālakottai;-93.1
+Hellín;4.2
+City of Parañaque;64.4
+Bhansia;32.5
+Baraboo;31.9
+Alfafar;-49.3
+Karnobat;-34.8
+Korolëv;66.3
+Tuku;-79.9
+Aurora;93.8
+Mala Vyska;-72.4
+Vallet;-57.5
+Glanmire;-14.3
+Manthani;-32.2
+La Ligua;-50.3
+Pendurti;-80.5
+Chantilly;-24.8
+Diébougou;28.1
+Garlasco;37.6
+Dračevo;92.3
+Litherland;-78.7
+Lincoln City;-60.3
+Hounslow;83.7
+Swāmimalai;-65.5
+Māndvi;28.4
+Neftekumsk;-94.7
+Nabarūh;5.6
+Jājireddigūdem;69.0
+Machico;-95.5
+Ratba;-57.3
+Apucarana;-66.5
+Grand Bourg;-37.3
+Pedro Brand;-46.6
+Sīlaiyampatti;-79.5
+Barhiya;22.5
+Frameries;35.8
+Rumuruti;-94.1
+Arakvāz-e Malekshāhī;92.9
+Braine-le-Comte;-63.2
+Tōon;50.0
+Borodyanka;-18.3
+Longkoucun;98.4
+Ambohimanga Atsimo;73.8
+Dracena;-95.0
+Artik;98.9
+Fraga;-19.6
+Agar;-18.8
+Sântana;15.2
+Mangrauni;-62.3
+Mława;-35.2
+Shāhīn Dezh;4.3
+Lopik;0.9
+Royston;-83.8
+Ifs;-75.2
+Gangaur;-88.0
+Alpu;-54.5
+Petrel;62.9
+Bafra;88.6
+Nangis;17.2
+Ban Pet;78.7
+Tostado;-35.7
+Zamora;-34.8
+Akot;36.4
+Nīkshahr;-10.1
+Akhmīm;42.0
+Bedford Heights;96.9
+Cascais;28.3
+Suhiya;15.9
+Cacuso;64.2
+Ban Bang Rin;-80.2
+Umm Qurūn;-24.8
+Oceanside;57.3
+Kānchrāpāra;57.5
+Betim;24.2
+Chandrakona;66.6
+Teutschenthal;41.8
+Qom;73.1
+Shirley;-99.1
+Trier;85.4
+Dagana;57.3
+Žepče;-12.6
+Sidi Bousber;5.8
+Clermont;75.9
+Masamagrell;16.7
+Maragondon;42.6
+Kenema;-28.4
+Pualas;-8.4
+Abilene;10.3
+Hartselle;38.1
+Inékar;-28.7
+Pānapur;-17.2
+Senigallia;-11.4
+Nikolayevsk;32.8
+Penn Hills;-66.7
+Boguchar;15.8
+Modica;78.4
+Kalādgi;-28.8
+Canandaigua;-49.0
+Sondrio;-36.0
+Driouch;-18.4
+Askøy;-54.1
+Darby;48.8
+Lake Monticello;-22.4
+Itamonte;13.1
+Crowley;-43.4
+Hoh Ereg;-60.2
+Eshtehārd;19.1
+Podlehnik;73.3
+Knik-Fairview;3.9
+Luxembourg;-10.0
+Montecatini Terme;-98.3
+Saint-Jean-de-Luz;58.9
+Country Walk;75.7
+Sint Anthonis;20.2
+Longba;95.5
+Cologno Monzese;31.1
+Igbanke;-39.1
+Łask;-90.9
+Minehead;-22.7
+Ibirama;17.8
+Oostkamp;82.3
+Baytown;76.5
+Charkhi Dādri;85.6
+Meyrin;64.6
+Sechura;0.9
+Sleepy Hollow;-50.4
+Terre Haute;87.0
+Gorham;17.9
+Windsor;-15.8
+Ērer Sātā;35.9
+Neu-Anspach;-11.6
+Poselikha;-75.8
+Festus;38.9
+Merāl;73.0
+Llanera;6.3
+Soumagne;57.8
+Luza;-4.9
+Jalkaura;-65.1
+Palma;99.6
+Tottori;87.4
+Joplin;94.3
+Debrecen;-73.4
+Laiyang;-43.0
+Shalaurova;-16.8
+Gbarnga;30.3
+Tabaco;87.0
+Buda-Kashalyova;-35.0
+Ban Sai Yoi;14.4
+Pekin;14.1
+Biên Hòa;-24.3
+Sipacapa;-90.1
+Qal‘eh Tall;-29.6
+Kouka;-28.5
+Senhora da Hora;4.8
+Catu;-83.9
+Wenden;14.6
+Naini Tal;46.2
+Harqalah;49.9
+Neves;14.1
+Momanpet;20.1
+Monroe;-35.0
+Al ‘Arīsh;-13.2
+Gonzaga;-5.2
+Malar;21.0
+Bulungu;-13.7
+Karkamış;53.6
+Kafr Takhārīm;-33.9
+Grand Baie;34.8
+San Donà di Piave;-84.2
+Imerintsiatosika;51.7
+Raitar;63.9
+Dumanjog;24.5
+Rocas de Santo Domingo;-93.8
+Columbus;-83.3
+Nānguneri;13.9
+Nikolayevsk;-62.0
+Antsiatsiaka;78.0
+Kalemie;-53.4
+Zhufeng;-33.6
+Alfonso;80.6
+Āppukkudal;-53.1
+Besozzo;-77.6
+Boyabat;-18.3
+Dāganbhuiya;-12.5
+Doctor Mora;-37.0
+Gālivedu;87.5
+Zemrane;-1.4
+Al Quşayr;29.2
+Kirensk;66.6
+Göygöl;62.6
+Mangūr;-83.4
+Kall;82.0
+Seram;92.8
+Monroeville;23.9
+Mutis;55.0
+Lapão;60.1
+Boppard;-86.5
+Bystrzyca Kłodzka;-85.3
+Conceição do Mato Dentro;11.9
+Boosaaso;24.1
+Petrovsk-Zabaykal’skiy;38.4
+Rafael Castillo;68.6
+Jitwārpur Kumhra;11.3
+Yuscarán;-53.8
+San Martino Buon Albergo;76.9
+Łask;-1.6
+Ja‘farīyeh;-19.2
+Mobetsu;-46.2
+Bronkhorstspruit;59.3
+Goodyear;28.5
+Julu;53.2
+Capul;-99.6
+Dindori;-69.4
+Bandar-e Torkaman;-1.7
+Reriutaba;-58.5
+Debre Tabor;45.0
+Southern Cross;4.0
+Amman;-13.8
+Lakewood;-96.1
+Peka;-2.6
+Maués;40.9
+Mīt Salsīl;28.9
+Mallasamudram;40.7
+Poxoréo;1.9
+Bothell East;91.4
+Novo Horizonte;-74.2
+Southeast;73.2
+Qarqīn;-38.8
+Culver City;28.0
+Sacapulas;-58.1
+Guadalupe;96.0
+Paro;-63.6
+Apucarana;-65.3
+Soe;-61.1
+Makati City;-35.2
+Thiruvananthapuram;-75.3
+Bredbury;7.7
+Chubbuck;-27.6
+Labinsk;-44.8
+Vilvoorde;4.3
+Nova Vas;33.7
+Curvelo;20.6
+Neno;-11.9
+Punta Arenas;42.4
+Kauswagan;17.0
+Halfeti;-36.9
+Nancy;93.8
+Bünde;1.4
+Giurgiu;-4.4
+Bishops Cleeve;-19.2
+Greenock;94.8
+Dongguan;83.4
+Guskhara;-35.3
+Alhaurín de la Torre;-90.1
+Antsoso;-69.1
+Kalaiyamputtūr;-4.9
+Haifa;-38.5
+Cumayeri;-17.7
+Cuautitlán;56.2
+Danvers;-59.5
+Kozy;-91.7
+Volkhov;-64.6
+Chiredzi;-92.4
+Zunilito;27.7
+Charuānwān;-51.6
+Haymana;90.6
+Manzhouli;-68.3
+Bình Minh;-4.8
+Asti;32.9
+Mazhang;-85.8
+Chirpan;65.3
+Cuarte de Huerva;75.0
+La Roda;32.7
+Altlandsberg;-24.1
+Someren;-88.2
+Marechal Floriano;-23.8
+Adjahomé;86.6
+Roding;49.0
+Margherita di Savoia;95.0
+Plympton;-66.7
+Karivalamvandanallūr;-48.7
+Monkseaton;53.9
+Khātegaon;-10.4
+Pekin;0.5
+Bovingdon;82.4
+Pobé;-89.8
+Barreira;18.3
+Llorente;29.5
+Seevetal;44.6
+Pollāchi;43.6
+Grenoble;49.1
+Bongaigaon;2.3
+Diez;8.2
+Tlagasana;-85.2
+Chisec;67.5
+Ban Yang Hom;-47.8
+Ozamiz City;-46.0
+Tetovo;15.4
+Aïn el Mediour;-85.2
+Şırnak;-56.3
+Shihezi;-2.9
+Beringovskiy;-99.5
+Ganeshpur;-16.6
+Altamira;34.1
+Bethany;-32.8
+Wood River;11.3
+Ban Duea;-66.5
+Kadamalaikkundu;58.0
+Hillcrest;-38.2
+Calvizzano;-61.7
+Upi;-12.8
+Bhāgsar;-85.6
+Blaydon;34.3
+Westchester;20.2
+Solano;64.4
+Riviera Beach;-17.2
+Carlópolis;-47.6
+Sainthia;15.0
+Hōfu;18.9
+Ticul;97.1
+Devendranagar;-15.5
+Huaraz;4.4
+Chinnatadāgam;25.0
+Criciúma;-76.6
+Kelandis;-4.6
+Myrtle Beach;24.8
+Xiantao;53.4
+Tibbar;8.4
+Āthagarh;-70.9
+Calvizzano;99.1
+Khagaur;75.2
+Algiers;-37.0
+Çardak;89.1
+Karianga;15.4
+Tupaciguara;-31.0
+Colwyn Bay;32.4
+Bad Pyrmont;-78.8
+Gebze;-24.5
+Soquel;23.5
+Melonguane;49.8
+Myski;-17.4
+Brumadinho;-55.9
+Salta;-2.0
+Cumnock;-0.4
+Katanning;-2.9
+Araraquara;-7.7
+Sneek;37.2
+Dipaculao;-74.5
+Cuito Cuanavale;22.0
+Guateque;57.9
+Holalagondi;50.3
+Santa Rosa;-21.6
+Andilana Avaratra;-94.3
+Jixi;38.9
+Geneva;39.5
+Lakewood Ranch;29.4
+Halgeri;56.4
+Jobat;-86.1
+Saulkrasti;97.3
+Dhanwāda;-49.1
+Piprāhi;-20.4
+Al Fayyūm;94.6
+Tendrara;75.9
+Kakkalapalle;-94.5
+Oiba;29.5
+Moreton;59.1
+Tarqui;-77.2
+Guaraí;-86.0
+Telmar;-26.8
+Marotsiraka;-79.2
+Narat;-90.7
+Santana do Paraíso;-84.4
+Buriti do Tocantins;-50.4
+Guildford;-86.0
+Wetter (Ruhr);91.0
+Hünenberg;77.6
+Oullins;-33.8
+Rājgarh;92.6
+Manatí;0.5
+São Geraldo;-2.1
+Merefa;-93.4
+Zile;-17.8
+Sugauna;-6.2
+Chatham;69.1
+Ely;-31.4
+Vargem Grande do Sul;-8.2
+Edwardsville;-85.8
+Wiwilí;-27.4
+Melonguane;-55.8
+Ardabīl;-36.3
+Babayevo;44.6
+Ayapel;13.8
+Siruvāchchūr;53.3
+Ngaparou;94.0
+Sumbas;-28.6
+Utkholok;-84.9
+Andırın;71.3
+Troisdorf;41.3
+Metzingen;49.8
+Rygge;53.0
+La Romana;-47.5
+Seven Corners;-36.1
+Husepur;97.0
+Greenwood;49.7
+Bāba Bakāla;-93.3
+Köse;17.9
+Tríkala;46.3
+Yate;-47.2
+Mobetsu;63.9
+Araioses;-16.6
+Jādupatti;3.0
+Talence;40.7
+Hokota;84.8
+Tampakan;-99.0
+Carlos Chagas;-22.2
+Chicomba;18.6
+Tocancipá;-6.5
+Belfast;65.2
+Masjed Soleymān;-2.7
+Paracuellos de Jarama;-89.6
+Patsanda;-88.4
+Göppingen;-57.9
+Chicomba;-60.7
+City of Calamba;-1.4
+Joplin;93.2
+Woonsocket;-64.7
+Barru;-29.4
+Varatanapalli;49.0
+Ierápetra;-49.4
+Road Town;17.8
+Gold;44.9
+Pedro Brand;-87.2
+Fontainebleau;-8.7
+San Juan Lalana;-60.5
+Pagqên;-42.2
+Sinanpaşa;-23.1
+Nakao;-98.9
+Toccoa;-20.8
+Comalapa;46.8
+Gangāpur;-42.2
+Pittsburgh;-89.2
+Mangūr;21.2
+Rāmjībanpur;-72.5
+Daping;29.0
+Majhgawān;-36.0
+Tokunoshima;23.1
+Mâncio Lima;87.5
+Brumadinho;-59.1
+Marsella;6.0
+Al Fqih Ben Çalah;-29.5
+Forest Hill;-10.5
+Witney;54.5
+Mādugula;-16.5
+Dubnica nad Váhom;-69.9
+Masinigudi;60.9
+Sidi Chiker;-83.9
+Don Sak;-9.1
+Samashki;-49.1
+Gulbarga;65.5
+Ban Mae Ngon Khilek;-9.4
+Ellicott City;62.9
+Ruston;27.0
+Rāiparthi;-16.1
+Barod;86.0
+Henstedt-Ulzburg;-87.6
+Capitão de Campos;-26.0
+Belhi;41.3
+Teghra;6.6
+Ngaoundéré;-31.1
+Belfast;-47.5
+Caister-on-Sea;82.2
+Sheopur;30.5
+Vandalūr;-25.5
+Praia do Carvoeiro;49.3
+Penacova;-65.2
+Liberty Triangle;-67.9
+Menggala;-58.2
+Melun;75.4
+Sertã;33.0
+Kūhbil;-12.3
+Köse;-84.7
+Choi Hung;17.3
+Boville Ernica;-80.2
+Karnobat;25.2
+Česká Třebová;51.4
+Kusāha;46.9
+Mercedes Umaña;51.7
+San Alejo;18.5
+Thanh Hóa;76.6
+Terzigno;70.2
+Temascalapa;-15.5
+Boguchar;7.3
+San Benedetto del Tronto;-93.4
+Kalawana;-5.6
+Khātegaon;1.1
+Uspantán;-94.7
+Chai Prakan;-53.0
+Fidenza;34.6
+Ban Mae Sam Laep;-20.0
+Pingshang;48.1
+Warud;74.3
+Barberena;-26.7
+Tōgane;90.0
+Międzyrzecz;96.3
+Nandazhang;-76.7
+Nārāyanganj;-6.5
+Vinces;-2.1
+Xinyuan;3.7
+Irungalūr;99.5
+Xingtai;5.7
+Chimá;81.6
+Featherstone;86.2
+Nāḩiyat al Kifl;23.4
+Dixon;64.8
+Sariwŏn-si;-90.2
+Cerklje na Gorenjskem;-15.0
+Gibsonton;50.5
+Samundri;-27.3
+Eufaula;-67.2
+Palmaner;-83.3
+Ofunato;87.9
+Rāmdiri;37.5
+Ban Thung Tam Sao;40.6
+Poço Branco;-57.9
+Mentone;-2.0
+Azle;76.3
+Adra;9.4
+Maserà di Padova;38.6
+Slochteren;8.5
+Mandello del Lario;-78.3
+Haiphong;63.9
+Migdal Ha‘Emeq;53.1
+Tlanalapa;-91.8
+Nerkunram;84.0
+Ploufragan;-70.1
+Saitama;-33.5
+Karma;-50.1
+Zijinglu;40.3
+Itapiranga;41.9
+Vinaroz;62.3
+Oeiras do Pará;-95.4
+Guadalupe;-60.3
+Mediouna;-76.0
+Sairé;68.6
+Ambohipihaonana;59.0
+Tulcán;-54.1
+Uluberiya;-17.8
+Dazhou;-59.5
+Tadjourah;-24.2
+Bingmei;-26.8
+Kenema;66.4
+Chifeng;12.7
+Hesarghatta;-6.7
+West Boldon;17.1
+Mānwat;-42.5
+Lumphat;-10.3
+Pointe à Raquettes;57.5
+Arês;-20.5
+Ḩadībū;65.9
+Villers-lès-Nancy;50.2
+Plaisir;-8.7
+Akanavāritota;40.9
+Founougo;6.2
+Jemaat Oulad Mhamed;64.4
+Winter Springs;37.6
+Quesada;13.9
+Janzūr;-88.0
+Kenzingen;88.4
+Waconia;90.0
+Cachoeira;46.6
+San Alberto;73.9
+Chigasaki;82.3
+Bacliff;86.2
+Paraty;67.8
+Vail;-55.6
+Pataili;-96.9
+Gavirate;79.9
+San Jose;61.8
+Samacá;-36.8
+Karasburg;98.8
+Plymouth;13.7
+Bamendjou;84.0
+Monserrat;91.5
+Cumaru;31.2
+Tottori;-1.0
+Sūrat;99.3
+Höllviken;12.7
+Arques;53.3
+Mollendo;-90.6
+Hoskote;-36.9
+Ban Bang Yai;0.1
+Mohács;-99.7
+Newcastle under Lyme;-42.9
+Teminabuan;-1.5
+Deniliquin;75.5
+Portoferraio;-18.3
+Barranquilla;-27.3
+Zhongxiang;-58.4
+Ash Shāmīyah;-99.8
+Ożarów Mazowiecki;91.9
+Hungund;-59.5
+Varandarapilli;86.7
+Itapeva;-48.4
+Sowān;33.4
+Limeira;-82.8
+Tokunoshima;-53.2
+Tissemsilt;-83.0
+Idappādi;-97.6
+Buxar;54.0
+Dip;-69.7
+Boosaaso;-0.8
+Sedico;-47.2
+Myanaung;28.3
+Säffle;-16.4
+Volkhov;-2.5
+Carmelo;47.7
+Siayan;65.7
+Regenstauf;74.3
+Zhukovka;92.4
+Petroúpoli;-39.3
+Tamponala;21.3
+Shangtianba;-66.7
+Hawaiian Gardens;-11.9
+Bom Sucesso;-71.5
+Elumalai;-72.0
+Rivalta di Torino;-51.0
+Altata;23.3
+Tangjia;-54.2
+Haiyang;25.5
+Fīshvar;85.1
+Birnin Kebbi;0.7
+Pinhão;-47.0
+Huaishu;-65.8
+Senda;-64.4
+Choix;80.0
+Tomelloso;16.4
+Jalkaura;55.9
+Capitol Hill;-43.6
+Kothi;-80.5
+Collierville;69.0
+Ellisville;-57.4
+Amba Icharua;42.4
+Chula Vista;91.4
+Luís Antônio;83.8
+Aviano;96.2
+Malanje;32.3
+Rosolini;-42.7
+Kodumudi;19.4
+Choix;-1.5
+Sahave;-2.4
+Panchimalco;-52.2
+Pereira;-67.2
+San Mateo;-38.0
+Higashimurayama;12.5
+Ādīgala;37.3
+Rohnert Park;16.0
+Melun;-38.1
+Nalbach;27.9
+Hódmezővásárhely;46.8
+Drahichyn;-78.2
+Sohta;28.8
+Itanhaém;-49.7
+Takayama;33.1
+Kangaroo Flat;2.6
+Gobārdānga;-88.7
+Puliyampatti;-5.0
+Kamisu;33.3
+Caluquembe;-92.9
+Daiwanishi;-18.2
+São Bento;-46.0
+Borovichi;-84.7
+Sombrio;62.2
+Rāmanāyakkanpālaiyam;95.2
+Gjirokastër;28.1
+Gandorhun;-77.5
+Veroli;78.5
+Yirol;60.4
+Ariranha;9.8
+Khānjahānpur;-73.6
+Barros Blancos;29.8
+Burām;-4.2
+Valeggio sul Mincio;-30.2
+Tekpanja;64.6
+Goba;-89.6
+Teminabuan;42.0
+Sokcho;3.0
+Glória;-54.0
+Latisana;47.0
+Ferros;5.1
+Masagua;97.3
+Isaka;32.2
+Cosautlán;-36.3
+Osakarovka;-85.7
+Teotepeque;-38.9
+Burām;10.0
+Loma Plata;-6.8
+Makó;-24.2
+Riehen;-21.6
+Loznica;-56.0
+Guéné;-47.1
+Pszczyna;39.7
+Ivoamba;-52.8
+Soanenga;13.2
+Tiqqi;29.3
+Semra;80.7
+Pararia;31.8
+Osnabrück;-1.5
+Puerto Heath;-87.2
+Urbana;-89.5
+Fällanden;39.7
+Yulee;-45.4
+Hampden;-22.5
+Siktiāhi;46.4
+Borgerhout;12.8
+Bafoulabé;-85.0
+Brest;-53.9
+Altata;56.6
+Sri Mādhopur;-13.7
+Acworth;34.4
+Perumuchchi;-8.4
+Iiyama;-0.9
+Sierre;-64.5
+Needham;7.7
+Vaddādi;-25.3
+Kizhake Chālakudi;-67.5
+Nanwucun;-86.9
+Sodražica;-88.6
+Chimteppa;-16.4
+Miranda do Corvo;-27.2
+Bávaro;-91.4
+Ourinhos;35.3
+Orem;27.1
+Rāyagada;97.3
+Olney;-62.5
+Pasil;1.6
+Meguro;63.2
+Bandora;92.9
+Police;29.5
+Ambalaromba;-86.9
+Pualas;-99.8
+Coriano;75.8
+Mettet;43.3
+Saint-Gilles;23.2
+Koło;88.0
+Königswinter;61.9
+Soklogbo;-3.8
+Brandermill;94.3
+Melena del Sur;95.1
+Boa Vista do Tupim;66.5
+West Columbia;-52.9
+Suan;28.0
+Yakushima;93.9
+Vyshhorod;-16.8
+Jamsher;31.4
+Chimaltenango;-99.0
+Bauchi;26.8
+Worpswede;-51.7
+Kountouri;-88.3
+Anolaima;81.9
+Macetown;34.0
+Zagorje;-42.8
+Witney;92.6
+Suhr;-91.3
+Cramlington;89.1
+Llanera;-88.3
+Mineral Wells;80.1
+Nabas;43.4
+Fredonia;-57.5
+Midyat;-37.3
+Sahoria Subhai;33.4
+Bargteheide;79.7
+Siklós;81.4
+Tonneins;31.2
+Oulgaret;-68.4
+Vaikam;69.9
+Mâncio Lima;-24.6
+Zemrane;61.5
+Umbertide;74.2
+Weibo;-89.6
+Gukeng;-75.1
+Kyankwanzi;37.7
+Bandio;15.8
+Juan de Acosta;-59.1
+Holzminden;4.5
+Chāltābāria;-69.5
+Rathfarnham;51.1
+Huanghuajie;-8.9
+Bela Crkva;57.0
+São Filipe;-48.7
+Sant’Anastasia;-60.1
+Laranjeiras;-97.1
+Bieruń Stary;21.7
+Kirrāyach;12.6
+São Vicente Ferrer;99.5
+Fernley;55.6
+Piraju;56.3
+Bensalem;-68.9
+Saint Helena Bay;35.1
+Reriutaba;61.0
+Sha Kok Mei;28.0
+Iernut;-77.9
+Mikhaylovka;52.5
+Vilvoorde;16.6
+Niquelândia;44.3
+Montmagny;3.0
+Barros Blancos;-59.6
+Blegny;79.5
+Rio Tinto;-49.7
+Gavirate;21.4
+Đông Hòa;20.1
+Miami Springs;45.4
+Mālīnagar;-90.6
+Porto Valter;46.8
+Compton;11.2
+Mestre;-74.0
+Yelm;6.0
+Alwar;17.6
+Poxoréo;-69.1
+Hennef;-5.4
+Akassato;-40.1
+Villa Constitución;73.0
+Przasnysz;-36.9
+Goussainville;22.0
+Sumner;33.6
+Kadalādi;30.1
+Kapellen;97.4
+Luofeng;81.7
+Qal‘at an Nakhl;46.4
+Redruth;36.3
+Hrastnik;-23.3
+Maisons-Laffitte;40.6
+Kusāha;-26.2
+Gundumāl;32.1
+Panchimalco;-51.7
+Wekiwa Springs;-99.5
+Aytos;-93.0
+Androka;-19.4
+Chicureo Abajo;14.8
+Khaniādhāna;57.4
+North Bergen;41.5
+Rumuruti;-39.1
+Lomita;-63.9
+Šmartno;-68.3
+Auch;-16.1
+Bottesford;38.4
+Wembley;23.7
+Takon;26.4
+Göygöl;-19.6
+Albert;-52.6
+Nowogard;89.8
+Dabola;88.8
+Marumori;-38.9
+Hamworthy;-54.9
+Yazoo City;56.8
+Pānapur;-87.8
+Moody;39.3
+Mallasamudram;-14.1
+Bantay;-6.7
+Khirpai;-51.5
+Vadapalanji;4.1
+Camocim;29.8
+Marumori;-6.6
+Muddanūru;-48.1
+Altata;-87.5
+Chifeng;25.9
+Tualatin;-19.7
+Ébolowa;54.8
+Tamparan;-59.0
+Lolokhur;-21.0
+Archdale;90.5
+Rösrath;-47.1
+McAllen;-99.2
+Douchy-les-Mines;-2.4
+Tadworth;37.1
+Xishan;-64.7
+Bamumkumbit;75.9
+Zuyevka;36.8
+Kalgi;80.1
+Maroviro;99.7
+Krasnokumskoye;74.5
+Samālkha;78.0
+Relizane;-56.8
+Çeltik;19.7
+Gárdony;-99.4
+Maiquetía;-97.9
+Vellalūr;-88.4
+Cramlington;5.5
+Skippack;53.8
+Carmen de Areco;-16.9
+Banagi;71.3
+Tubao;42.2
+Manlleu;-76.4
+Ambatondrakalavao;46.6
+Wilnecote;-65.8
+Osnabrück;-25.7
+Governador Dix-Sept Rosado;-10.9
+Zawyat Ahançal;81.6
+Wenxian Chengguanzhen;-86.9
+Killamarsh;28.8
+Nasiyanūr;15.1
+Itārhi;39.4
+Capitão de Campos;-45.6
+Kitob;-94.9
+Villa González;-55.4
+Yerba Buena;-50.5
+Gonegandla;-20.3
+Lismore;-49.3
+Shuixi;-46.9
+Kataha;-20.4
+Kandahār;-71.8
+Santa Catarina Otzolotepec;22.6
+Sanharó;50.4
+Castilho;12.8
+Ronda;41.9
+Santa Rita de Cássia;-65.3
+Ciudad Tula;-32.6
+Zürich;-35.5
+Suzak;-27.2
+Pécs;49.4
+Cospicua;56.9
+Banaybanay;-27.2
+Tuzdybastaū;-49.5
+Doura;-58.9
+Debagrām;-46.2
+Woodland Park;99.8
+Itapira;-10.8
+Nakanoto;65.5
+Chahār Dangeh;65.6
+Kouka;11.6
+Fort Wellington;26.3
+Buriti do Tocantins;40.2
+Huntington;71.6
+Ichinomiya;95.6
+Utkholok;-93.7
+Boissy-Saint-Léger;-60.5
+Sahasmal;-51.6
+Nāthpur;-77.5
+Laatzen;-21.4
+Libreville;-19.1
+Parigi;57.3
+Kanoni;98.3
+Morarano Chrome;-63.9
+Lesnoy;-42.3
+Beypore;85.3
+Ehningen;-64.2
+Negēlē;80.8
+Barwon Heads;20.7
+Laoang;45.5
+Kothāpet;81.7
+Schoten;-41.6
+Kattagan;43.3
+Ribera;-47.9
+Santa Teresita;-79.0
+Lumbatan;93.1
+Baía Farta;-61.0
+Nabeul;-70.4
+Sowa Town;38.6
+Maihma Sarja;-8.8
+Zolochiv;-69.2
+Toguchin;7.3
+San Cataldo;70.1
+Jarqo‘rg‘on;51.9
+Mariental;-24.0
+Nigrán;40.5
+Itoigawa;-70.1
+Peralta;-81.8
+Avranches;-26.1
+Girau do Ponciano;-38.0
+Udayagiri;23.5
+Shawnee;28.8
+Dīnānagar;78.2
+Malappuram;69.6
+Alhama de Murcia;-53.3
+Lumbayanague;-16.9
+Halfmoon Bay;-40.6
+Zumpango del Río;73.9
+Çardak;82.4
+Panukulan;-31.0
+Concordia;-62.3
+Bonou;35.8
+North Vancouver;44.5
+Santo Domingo de los Colorados;-4.4
+Koila Dewa;74.5
+Villeneuve-Saint-Georges;58.0
+Ypacaraí;24.8
+Masangshy;12.0
+Pindoretama;75.2
+Reserva;-80.7
+Takasagochō-takasemachi;79.0
+Vellālāpuram;-38.5
+Copalchí;23.7
+Akkuş;-89.2
+Melonguane;-37.2
+South Venice;32.4
+Kāliganj;77.8
+Nideggen;28.9
+Shelton;-28.2
+Bozyazı;82.8
+Raha;39.2
+Aigues-Mortes;-74.8
+Al Mālikīyah;33.4
+Sinincay;-95.4
+Kāttukkottai;-14.6
+Kropyvnytskyi;-39.8
+Sayville;-46.7
+Merzenich;55.1
+Nāttarampalli;-83.9
+Cacuaco;-7.1
+Lippstadt;14.4
+Stockerau;-0.7
+Bello;70.3
+Baía da Traição;-44.1
+Herford;-78.5
+Grand-Couronne;-71.4
+Bon Air;-81.4
+Sarauni;68.4
+Petnjica;-77.4
+Manne Ekeli;49.3
+Navipet;-80.3
+Hewitt;-53.5
+Phuket;-34.1
+Paracuellos de Jarama;15.4
+Falls;-71.5
+Statesville;30.0
+Sidi Redouane;35.0
+Ishikari;-70.4
+Zheleznogorsk-Ilimskiy;11.4
+Arroyito;-14.0
+Izalco;-89.6
+Nidderau;10.5
+Diu;38.6
+Kulhudhuffushi;81.2
+Ruppichteroth;-42.1
+Phú Yên;73.0
+Kalungu;-47.7
+Dashtigulho;45.3
+Balighattam;-54.0
+Ongwediva;-57.1
+Aldan;-64.4
+Murlīganj;-18.9
+Erada;77.0
+Puerto Varas;61.1
+Sierre;-79.0
+Timişoara;72.2
+Lede;-0.6
+Sapiranga;8.2
+Sales Oliveira;96.3
+Flitwick;-59.3
+Gorodets;20.7
+Sambir;-23.8
+Chatham;69.4
+Santa Rosa;70.2
+Unión de Reyes;59.4
+Clarines;-8.2
+Ālwārkurichchi;-32.0
+Perungulam;10.5
+Šakiai;-48.0
+Havlíčkŭv Brod;71.8
+Bargteheide;99.2
+Komatsu;-61.8
+Vadugapatti;7.0
+Yozyovon;-51.5
+Egilsstaðir;93.5
+Esenyurt;-11.9
+Toboali;45.0
+Fontainebleau;48.3
+Foumban;9.8
+Tulshia;99.9
+Viškovo;36.3
+Shahr-e Bābak;31.2
+Gouandé;32.2
+Kouandé;-63.4
+Muddanūru;56.6
+Porcia;62.3
+Shepshed;-52.9
+Al Quway‘īyah;-28.9
+Katoomba;-81.1
+Lagarto;-53.2
+Ban Huai Hin;-51.1
+Dinapore;-82.5
+Tlacolula de Matamoros;-42.7
+Imi n’Oulaoun;86.7
+Tequixquiac;-92.1
+Vīrapalle;-31.8
+Wembley;96.2
+Paamiut;-55.1
+Mill Hill;51.0
+Reddiyapatti;23.9
+Tengampudūr;-4.6
+Canandaigua;-84.5
+Boljoon;-76.3
+Nieuw-Vennep;-15.3
+Parasurāmpūr;-10.0
+Pingshang;69.8
+Sebastião Laranjeiras;90.0
+Banaue;-67.4
+Saratamata;74.9
+Natchitoches;-75.2
+Afmadow;5.6
+Chillicothe;0.6
+Road Town;-44.0
+Chāltābāria;86.4
+Basibasy;5.0
+Frameries;-0.1
+Konotop;61.6
+Nyagan;-25.9
+Licata;17.2
+Jelgava;-62.6
+Monteros;64.3
+Châtellerault;-78.3
+Wieringerwerf;29.4
+Monument;37.0
+Gədəbəy;61.9
+Danvers;9.5
+Itārhi;-94.3
+Amman;-44.3
+Yhú;-12.5
+Kolonodale;36.6
+Ban Tha Phra;-62.5
+Hasuda;-78.5
+Guinguinéo;-53.2
+Dixon;-17.7
+Shōō;51.2
+Korangal;2.4
+Dodarasinakere;-73.3
+El Reno;99.2
+Ashmyany;-83.5
+El Progreso;85.0
+Acri;-69.5
+Orihuela;-67.6
+Biarritz;-23.0
+Matina;-15.8
+Khutubi;20.0
+Hybla Valley;96.6
+Florencio Varela;-43.0
+Ambesisika;40.1
+Köse;-92.6
+Skenderaj;-55.0
+Ambalamanasy II;69.0
+Tolūprpatti;28.6
+Ixmiquilpan;90.9
+Akanavāritota;61.7
+Piraí do Norte;-54.1
+Poço Fundo;-31.0
+Fort Morgan;50.9
+Nanyangcun;79.0
+Ijevan;72.8
+Laranjeiras;-81.5
+Dauin;-13.0
+Dipaculao;23.3
+San Felice Circeo;-24.2
+Ferros;90.8
+Mihama;-67.1
+Lishui;-42.8
+Rāmbilli;77.3
+Yulin;29.5
+Riedlingen;51.4
+Wangjiabian;-11.4
+Ignalina;1.7
+Chavusy;-40.0
+Novopavlovka;-74.2
+Parkersburg;24.4
+Pompéia;-12.5
+Liangwancun;10.0
+Bebandem;-19.6
+Bemarivo;30.6
+Huazangsi;15.8
+Bāruipur;-69.3
+Bonate di Sopra;-79.9
+Tilougguit;-70.1
+La’tamna;51.5
+Umbertide;-59.7
+Penn Hills;-38.2
+Padre Las Casas;-68.0
+Mégara;-26.2
+Embu;-0.4
+Năvodari;-85.6
+Qo’shko’pir;30.5
+Kauswagan;-28.8
+Anshun;88.0
+Abashiri;68.6
+Boguchar;-45.4
+Gouandé;68.1
+Ta’ Xbiex;-42.9
+Pilāni;-2.2
+Handa;62.6
+Umreth;40.0
+Tomé-Açu;-11.5
+Longba;74.0
+Tāybād;30.6
+Ajax;83.3
+Salgar;34.8
+Hālīsahar;81.8
+Yanai;57.4
+Lishui;17.7
+Linquan;-21.8
+Bevonotra;74.2
+Marugame;19.6
+Moon;65.5
+Kanding;-60.5
+Constanza;42.0
+Er Regueb;-51.9
+Porumāmilla;96.6
+Sulop;51.0
+Mudhol;-8.0
+Golden Gate;82.9
+Montmagny;74.8
+Nivala;47.5
+Janów Lubelski;84.1
+Pojuca;-28.6
+Nidderau;-90.1
+Ōji;-11.9
+Monforte de Lemos;40.9
+Putignano;70.9
+Ikongo;39.5
+Mablethorpe;-61.4
+Laranjeiras;-22.1
+Shalqar;-66.0
+Roth;-55.8
+Fruitville;-64.7
+Landsberg;36.1
+Bekipay;85.6
+Chicago;-60.9
+Khammam;-31.7
+Columbus;-59.3
+Zyryanovsk;-63.9
+Dedza;-79.9
+Lampa;-24.8
+Dearborn;-55.7
+Kodumudi;87.5
+Dasai;98.8
+Roverbella;-6.6
+Labytnangi;34.2
+Ayaş;57.5
+Jemaat Oulad Mhamed;7.5
+Middlebury;-47.1
+Duggirāla;-24.3
+Peresecina;30.6
+Arecibo;51.7
+Deventer;-9.5
+Kurşunlu;-67.9
+Biblis;20.5
+Wugang;71.6
+Ātmakūru;-60.3
+Anantpur;-4.1
+Ichnia;49.0
+Capão do Leão;-6.2
+Biel/Bienne;-23.5
+Papillion;0.3
+Navalmoral de la Mata;-46.6
+Chīchkah;-18.1
+Gidha;-57.1
+Sabanitas;-43.0
+Sānrha;-24.5
+Mudhol;86.0
+Dáfni;81.7
+Buenaventura Lakes;-97.5
+Betamcherla;91.5
+Fihaonana;48.4
+Gangaikondān;-48.0
+Alhaurín el Grande;-79.6
+Llandudno;96.1
+Charalá;-65.2
+Santa;-60.2
+Rocha;-61.6
+Martha Lake;-68.4
+Ban Sathan;6.1
+Pleasantville;69.9
+Rustington;45.1
+Eberswalde;-86.7
+Tanki Leendert;17.6
+Dongxiaozhai;-74.2
+Centurion;-40.3
+Altônia;42.2
+Mayuge;37.3
+Le Havre;-11.4
+Rājula;82.1
+Panchānandapur;38.7
+Vallejuelo;47.5
+Dehlorān;12.4
+Niefern-Öschelbronn;73.0
+Gorāya;49.0
+Tostado;62.8
+Encruzilhada;49.1
+Calviá;-20.0
+Aïn Cheggag;-67.4
+Kurmuk;87.4
+Belle Glade;-79.4
+Deniliquin;-22.9
+Gardēz;32.6
+Nuevo Ideal;-38.7
+West Whittier-Los Nietos;-86.8
+Cêrro Grande;96.8
+Sumisip;79.3
+Lorgues;-21.6
+Caldera;84.2
+Boyabat;57.4
+Sainte-Maxime;-88.0
+Kitaotao;-90.7
+Balayan;27.8
+Castelfranco Veneto;-76.4
+Jinhua;-60.9
+Kollipara;96.8
+Warud;9.8
+Nagykanizsa;-93.4
+Idrija;53.8
+Burghausen;-79.8
+Kalyandrug;49.6
+Vadakku Ariyanāyakipuram;63.4
+Llandudno;67.9
+Villeneuve-Saint-Georges;98.3
+Penzance;98.3
+Ugep;-59.9
+Çiçekdağı;45.6
+Neston;95.6
+Loxstedt;64.7
+Ambohinamboarina;-50.0
+Sarpavaram;60.7
+Ōmachi;-44.0
+Tecklenburg;-89.6
+Gannavaram;-91.9
+Mossel Bay;-98.9
+Milot;61.5
+Pacora;96.4
+Tulsa;6.9
+Waltershausen;-48.6
+Qəzyan;33.6
+Rautara;31.5
+Coolidge;-11.0
+San Nicolás de los Ranchos;-40.2
+Sääminki;-4.0
+Pattikonda;14.0
+Pastrana;90.3
+Jesús María;60.9
+Shōbara;7.9
+Cambrils;79.1
+Ampefy;92.0
+Gunjur;-45.0
+Schöningen;44.2
+Hallbergmoos;-55.2
+Al Madrah Samā’il;-13.9
+Witney;22.0
+Lamitan;83.6
+Tolú Viejo;-46.0
+Jarville-la-Malgrange;-40.7
+Lālgudi;75.9
+Aldan;58.5
+Aginskoye;-43.3
+Sturbridge;38.1
+Solim;17.6
+Sa Pa;37.1
+Langerwehe;-80.8
+Campos Belos;65.6
+Aşağı Quşçu;61.5
+Springfield;25.6
+Jutaí;-8.9
+Camponogara;-15.7
+Roeselare;21.8
+Nandazhang;-93.1
+North Valley;83.6
+Thônex;64.3
+Birkerød;91.8
+Tamsaout;59.4
+Plougastel-Daoulas;-81.0
+Saint-Georges;91.6
+Gardabani;11.2
+Chiredzi;-72.8
+Castro Alves;82.0
+Acqui Terme;-44.8
+Guariba;68.0
+Taimali;-55.7
+Barei;54.8
+Amoucha;69.4
+Pacatuba;-20.0
+Sitionuevo;26.2
+Donetsk;60.0
+Altos del Rosario;-39.5
+Pistoia;-77.5
+Moosburg;-6.3
+Mestre;7.0
+Ostrov;8.0
+Shrīrangapattana;-8.0
+Wilton Manors;60.4
+Ski;16.5
+Tsararivotra;17.6
+Kisanuki;73.7
+Terralba;-53.3
+Nguékhokh;-71.5
+Sabanagrande;-38.1
+Mānjhi;6.3
+Houten;-11.3
+Statte;8.5
+Xinyuan;-98.4
+North Madison;-2.1
+Bāniyās;3.6
+Kāzerūn;-25.1
+Przeworsk;7.5
+Sonoita;0.0
+Inékar;82.6
+Snina;12.7
+Empalme;-12.1
+Ciudad Madero;67.7
+Beydağ;-16.9
+Sleepy Hollow;89.6
+Caucete;-13.5
+Mel Bhuvanagiri;90.6
+Pebble Creek;-87.5
+Hillside;45.9
+La Grande-Motte;51.2
+Bangaon;90.2
+Changting;-47.1
+Ālwārkurichchi;-19.4
+Viqueque;-65.7
+Richmond;-89.7
+Werlte;70.6
+San Juan Cotzocón;-68.5
+Jastrebarsko;-87.9
+Sadābād;-3.4
+Nový Jičín;58.1
+Senta;55.8
+Peri-Mirim;37.6
+Quierschied;-39.9
+Shchuchyn;-59.6
+Islāmābād;57.2
+Bāghīn;-79.5
+Bedford;-23.7
+Schaan;-30.4
+Ban Tap Tao;-79.5
+Lecherías;65.4
+Isahaya;-21.3
+Banabuiú;54.7
+Villena;25.3
+Minobu;-44.1
+Al Hāshimīyah;-88.0
+Kadiria;-1.2
+Beasain;-6.8
+Zhukovskiy;49.1
+Kuriyama;-85.4
+Beni Enzar;-56.8
+Caraga;70.8
+Safidon;3.4
+Arauco;-84.9
+Bălţi;32.0
+Martínez;92.5
+Kloten;-99.5
+Goodyear;91.2
+Montevista;85.2
+Groß Kreutz;-27.6
+Vuyyūru;37.9
+Baruāri;-66.9
+Derventa;-19.1
+Mauren;-44.9
+Laguna Beach;19.6
+Sainthia;-3.1
+Placentia;55.1
+Çayeli;-61.8
+Solaro;-56.9
+Tadaoka-higashi;88.4
+West Hollywood;6.4
+Timbiras;72.9
+Flieden;35.9
+Wołomin;30.7
+Lādwa;57.0
+Armūr;91.7
+Kungsängen;80.3
+Ban Ngio Ngam;-39.5
+Atushi;76.4
+Ambatofotsy;5.0
+Antaritarika;34.5
+Thung Sai;-16.1
+Aurahi;32.8
+Sindangan;-18.0
+Candiba;80.1
+Novo Mesto;64.2
+Xiazhai;-26.7
+Pachino;-79.6
+Bayombong;-27.8
+Ibiúna;63.3
+Vargem Grande do Sul;94.1
+Kafr Takhārīm;63.5
+Ladue;96.7
+Tatebayashi;93.1
+Genzano di Roma;-3.1
+Bujanovac;66.3
+Everswinkel;-41.2
+Rheinau;-56.8
+Olton;-0.3
+Niepołomice;-82.0
+Torre del Campo;6.5
+Kovačica;-90.6
+Homburg;-88.3
+Pannimadai;72.2
+Zaouiet Says;-27.2
+Tarawa;87.2
+Đà Nẵng;-87.6
+Jarville-la-Malgrange;29.9
+Barra;4.7
+Markala;79.6
+Noicattaro;-60.3
+Cieszyn;-30.5
+Chikodi;1.8
+Makilala;21.2
+Urzhum;-93.3
+Helena;-32.4
+Brevik;-90.5
+Yelmalla;41.9
+San Alberto;14.1
+Balya;53.8
+Llorente;-42.5
+Sebt Labrikiyne;-33.6
+Bamumkumbit;-71.6
+Magstadt;61.0
+Buxar;89.4
+Kapaa;0.6
+Mbini;53.2
+Lippstadt;48.0
+Aspe;90.5
+Eral;-15.9
+Dahibhāt Mādhopur;-28.0
+Nowshera;78.3
+Iselin;54.2
+Ajaccio;73.9
+Nakhl-e Taqī;96.3
+Pôrto União;48.0
+Texcatepec;-79.6
+Encruzilhada;-86.1
+Namakadu;-59.1
+Leonia;0.7
+Pedda Kotayalanka;-87.4
+Laranjeiras do Sul;-86.1
+La Mornaghia;-52.8
+Atiquizaya;4.0
+Sant’Ilario d’Enza;-64.7
+Chembagarāmanpudūr;-73.2
+Sokółka;-39.8
+Uppūr;-60.1
+Venkatagirikota;-86.4
+Pepillo Salcedo;-38.1
+Velappādi;-32.9
+Challapalle;0.2
+Bayur;-0.8
+Szprotawa;75.4
+Poljčane;-71.8
+Kärdla;-32.5
+Porto Real;58.4
+Bourne;-35.8
+Fort Knox;52.3
+Bielsko-Biała;50.4
+Khanewal;-95.5
+São Gotardo;-92.5
+Melgar;27.0
+Usol’ye-Sibirskoye;-97.7
+Mahārājgani;42.8
+Rotonda;20.0
+Lake Stevens;-66.7
+Shihezi;-77.1
+Tālakulam;6.4
+Fihaonana;82.4
+Marg‘ilon;-33.6
+Windorah;2.8
+Santa Pola;-58.2
+Ajaccio;98.8
+Rylsk;76.7
+Nāthpur;63.2
+Algemesí;-98.7
+Kennett;-82.5
+Lubutu;73.9
+Mirbāţ;70.0
+Ryki;-90.1
+Carcassonne;-50.5
+Oldeani;-78.2
+Marosangy;47.3
+Kazarman;-16.6
+Ambohidanerana;32.0
+Pétion-Ville;66.2
+Sultanbeyli;4.4
+Belmopan;-47.3
+Bhawānipatna;70.8
+Didymóteicho;21.8
+Rāmanāyakkanpālaiyam;36.9
+Tecklenburg;-86.3
+Lebon Régis;50.3
+Juan Rodríguez Clara;94.9
+Golden Gate;-20.8
+Ambinanindovoka;-54.3
+Monza;61.0
+Paranacity;33.9
+Chabāl Kalān;89.3
+Union Park;-82.3
+Blegny;-74.8
+Sudogda;85.9
+Västerhaninge;-93.9
+Buda;22.2
+Surakarta;22.2
+Carlos Chagas;-93.6
+Weirton;-26.8
+Kalungu;44.3
+Tibú;57.8
+Samāstipur;-32.5
+Bình Minh;-39.8
+Al Kūt;70.3
+Holzwickede;37.5
+Marosangy;66.9
+Pudūr;-49.9
+Chorhat;51.6
+Duvva;42.9
+Guéné;18.0
+Candaba;-41.5
+Błonie;74.8
+Goaso;86.4
+San José de las Lajas;87.3
+Drimmelen;-13.6
+Minato;73.2
+Portici;53.9
+Esquipulas Palo Gordo;-40.3
+Phenix City;-55.1
+Voghera;85.4
+Azusa;33.7
+Kobarid;-1.9
+Haymana;-32.6
+Justice;95.5
+Sütçüler;43.7
+Iluppur;-4.1
+As Sulayyil;-87.1
+Balneário do Rincão;28.4
+San Ignacio de Velasco;-40.9
+Itele;-43.2
+Montecatini Terme;-34.2
+Kamlāpur;-0.7
+Deux-Montagnes;-87.9
+Jonnagiri;8.8
+Laurens;84.7
+Pyt’-Yakh;30.7
+Udawantnagar;2.4
+Pontchâteau;-49.2
+Pacoti;72.3
+San Gavino Monreale;29.2
+Alzano Lombardo;10.8
+Ambinanindrano;96.2
+Sant’Antonio Abate;-24.3
+Mareeba;99.0
+Morbegno;-3.2
+Guastalla;-0.8
+Uppugunduru;-92.5
+Tāki;60.7
+Oboyan;-59.4
+Gōtsuchō;86.7
+Kerman;-50.9
+Mladá Boleslav;57.2
+Vaikuntam;74.1
+Tayakou;70.6
+Caraga;90.9
+Chervonopartyzansk;-64.2
+Tall Salḩab;45.4
+Titao;11.4
+Dabola;-93.4
+Poblacion;58.7
+Wąbrzeźno;-5.7
+Pala Oua;-43.5
+Takeo;33.4
+Caoayan;57.8
+Sandino;-4.7
+Arsanjān;74.9
+Punjai Puliyampatti;62.5
+Baabda;44.4
+Halfmoon Bay;18.0
+Zhigulevsk;83.3
+Howli;99.2
+Dresden;9.0
+Kežmarok;55.7
+Simdega;-42.0
+Ambalamanasy II;-87.3
+Kathāniān;-56.3
+Allada;21.8
+Mujikharf;-47.8
+Wąbrzeźno;15.2
+Lālejīn;66.7
+Guarabira;-59.3
+Azusa;98.0
+Mo i Rana;-28.5
+Mount Evelyn;82.9
+Ribeirão;-98.0
+Paso de los Toros;26.0
+Raxruhá;-32.9
+Ping’an;49.4
+Campos;50.8
+Lokeren;11.1
+Seagoville;-14.3
+Port-de-Paix;87.8
+Antonina;45.5
+Nakasongola;1.5
+Aïn Beïda;-99.3
+Lubutu;34.5
+Hillview;13.1
+San José del Fragua;87.5
+Caleta Olivia;53.6
+Swāmimalai;-5.2
+Ifatsy;69.5
+Takelsa;16.6
+Merelbeke;-55.2
+Nūrpur;-92.4
+Wetter (Ruhr);72.0
+Waldenbuch;64.3
+Ghadāmis;13.5
+Barrancabermeja;32.8
+Shelton;-13.3
+Pābna;-45.4
+São Domingos;-88.6
+Palavūr;65.6
+Dongguan;56.9
+Giesen;-28.9
+Arakvāz-e Malekshāhī;-30.4
+Bhind;-3.5
+Cava de’ Tirreni;98.8
+Nekā;19.0
+Črenšovci;-66.4
+Eilendorf;60.4
+Bahrain;-69.5
+Pojuca;32.3
+Akure;-20.5
+Waldbröl;-82.3
+Belo Jardim;23.3
+Ciudad Tula;-91.6
+Moosburg;-61.9
+Phoenix;93.7
+Samālsar;-47.5
+Kilkenny;-3.4
+Fria;-58.1
+Naliya;-97.3
+Niederkassel;71.8
+Châteauroux;-53.2
+Pyt’-Yakh;25.9
+Gingee;-1.9
+Stone Ridge;27.5
+Weno;-77.0
+Elgin;66.2
+Zhukovka;-51.9
+Trabzon;-57.7
+Durağan;71.0
+Achim;71.7
+Havant;64.5
+Stroitel;48.0
+Gonaïves;-13.5
+Lerici;-63.1
+Lismore;6.1
+Larantuka;-88.2
+San Nicolás de los Ranchos;51.0
+Nāhargarh;-90.5
+Granja;-89.3
+Garrison;37.0
+Khmilnyk;-83.2
+Kyzyl-Suu;42.3
+Karnobat;-88.2
+Ndali;23.6
+Pannawonica;37.8
+Nuevo Paysandú;-36.7
+Tulare;-58.2
+Alhama de Murcia;-5.3
+Forres;97.6
+Agarpur;-55.4
+Silvia;27.8
+Mount Pleasant;2.8
+Borgoricco;38.3
+Iheddadene;12.7
+Kennett;10.1
+Castaños;-19.1
+Sayville;-13.9
+Srikhanda;-35.0
+Carnaubal;17.6
+Koropí;30.2
+Reykjavík;-24.6
+Baraguá;72.3
+São Gonçalo do Amarante;-65.1
+Vīrapāndi;-34.4
+Solymár;-17.1
+North Richland Hills;-21.5
+Uar Esgudud;37.4
+Villa Verde;34.5
+Curacautín;48.0
+Mallawī;-93.0
+Branford;-84.5
+Kowdalli;36.7
+Myingyan;-97.4
+Sapahi;-47.6
+Kalyandrug;90.8
+Vijāpur;-55.8
+Bīr;-95.8
+North Royalton;-91.8
+Bonate di Sopra;89.9
+San Juan Lalana;-80.8
+Candelaria Loxicha;-93.3
+League City;9.5
+Junqueirópolis;83.4
+Zheleznogorsk-Ilimskiy;-26.2
+Vāsco Da Gāma;-73.2
+Nangavalli;-34.7
+Nārāyanganj;94.5
+Floridia;27.1
+Sakawa;-83.5
+Yangi Mirishkor;-72.3
+Bacabal;4.7
+Caba;40.4
+Zerong;88.3
+General Viamonte;93.6
+Bestwig;-59.9
+Bad König;-83.7
+Kuppam;1.1
+São Francisco do Maranhão;79.3
+Ficarazzi;-81.7
+Rubirizi;53.4
+Tīrthahalli;-98.4
+Eberswalde;34.1
+Wasquehal;55.6
+Moreni;-2.0
+Sorombo;-76.8
+Manor;-29.5
+São Romão;-56.8
+Vushtrri;-30.3
+Weno;65.0
+Hybla Valley;-42.6
+Nalayh;87.8
+Sodražica;-45.9
+Karattuppālaiyam;-78.4
+Kahama;28.7
+Ainaro;79.4
+Pecos;69.7
+Paderno Dugnano;-84.3
+Weingarten;9.8
+Jakarta;-17.7
+Preston;49.3
+Bokākhāt;-52.7
+Gilgit;-75.1
+Kocaeli;13.5
+Police;20.0
+Neuchâtel;61.9
+Ighrem n’Ougdal;-28.6
+Capenda Camulemba;-37.8
+Oran;18.7
+Xo‘jayli Shahri;-36.9
+Antônio Prado;-61.3
+Dogbo;-42.4
+Šiauliai;54.0
+Voghera;86.0
+Tasiusaq;-34.3
+Jāsk;59.5
+Lingen;-70.7
+Pradera;4.3
+White House;-24.8
+Gubkin;-92.8
+Las Cabezas de San Juan;-99.4
+Chimá;37.4
+Ajnāla;97.5
+Jonnagiri;54.9
+Suwanee;-65.3
+Dondo;-70.0
+Alūksne;-42.6
+Achères;44.3
+Gjirokastër;-14.1
+Villa Riva;-55.6
+Sunyani;48.3
+Nuevo Casas Grandes;71.6
+Yabayo;-58.6
+Cheyenne;75.5
+Kano;8.9
+Poranki;-22.8
+Chhāgalnāiya;-93.3
+Ronkonkoma;16.4
+Coseley;38.9
+Gülbaar;-76.7
+Hindarx;1.3
+League City;67.4
+Iwamizawa;-77.3
+Velappādi;73.8
+Indio;-94.9
+Bijaynagar;82.4
+Gioia del Colle;-65.9
+North Kensington;-98.0
+Lewiston;-0.1
+Markt Indersdorf;-69.5
+Calasparra;-7.4
+Penacova;-69.6
+Bazhajiemicun;55.1
+Fusagasugá;-28.7
+Kupiškis;29.0
+Portugalete;50.5
+Mirganj;7.3
+Marsala;24.2
+Zile;-5.7
+Hennef;-41.7
+Pacé;89.3
+Jáltipan de Morelos;-46.2
+Tilvalli;-40.6
+Sittwe;81.7
+Mundargi;30.1
+Paso Canoas;-7.4
+Middlebury;-4.2
+Nang Rong;-51.7
+Bački Petrovac;93.8
+Nizhniye Sergi;30.3
+Qigexingcun;69.8
+Tournon-sur-Rhône;-39.2
+Baba I;-82.8
+Witney;-57.4
+Ocara;85.7
+Mograne;59.7
+Shaxi;25.8
+Babylon;48.8
+Manolo Fortich;-99.7
+Muli;-24.8
+Rosales;16.9
+Douar Echbanat;68.3
+Albertville;9.5
+Kaimāti;89.9
+Bishopbriggs;0.4
+Rutland;9.5
+Lamosina;7.0
+Kotturu;-55.8
+Newmarket;41.3
+Puraini;-90.2
+Hagen;-6.5
+Vardannāpet;1.5
+Heppenheim;68.6
+San Luis Río Colorado;-66.2
+Tekpanja;-30.9
+Telmar;-78.8
+Mikhaylovka;79.0
+Barbasa;70.8
+Åstorp;-26.6
+Araguari;95.8
+Semnān;-61.0
+Janów Lubelski;95.9
+Aralık;53.4
+Alaçam;-29.0
+Sungai Penuh;25.0
+Matsumoto;36.6
+Yomitan;78.8
+Mujikharf;-13.6
+Attapu;-78.7
+Menggala;-74.3
+Diamond Springs;42.1
+Dipaculao;-14.2
+Zāhed Shahr;65.4
+Čelić;31.2
+Veľký Krtíš;-89.4
+Marungūr;94.4
+Tepehuacán de Guerrero;61.4
+Chegūr;12.4
+Gunungsitoli;-14.7
+San Juan de Alicante;35.8
+Carauari;-4.4
+Alhama de Murcia;-16.9
+Opelika;-23.2
+Nunihāt;17.9
+Shrīrangapattana;-87.6
+Uppugunduru;67.7
+Kumbhāri;15.4
+Cape Coast;-7.9
+Kataha;38.3
+Sulop;8.7
+Kembhāvi;23.2
+Tamponala;68.4
+Mubi;60.1
+Phopnār Kalān;96.1
+Imst;98.4
+Paracuellos de Jarama;-47.4
+Connahs Quay;63.1
+Matamoros;-5.3
+Higashi-Hiroshima;51.3
+Canelinha;-41.9
+Polysayevo;85.4
+Pulivendla;-48.7
+Juanacatlán;61.9
+Juan Rodríguez Clara;9.3
+Samādh Bhai;82.7
+Mazzarino;34.6
+Jiangna;29.1
+Degeh Bur;44.0
+Kateríni;62.9
+Zahlé;-54.2
+Lingāl;57.6
+Grapevine;57.7
+Kassel;-22.9
+Kothi;-24.0
+Seyyedān;-64.8
+Altenberge;-50.9
+Cruzeiro do Sul;66.9
+Governador Archer;35.0
+Karlovo;82.4
+Barinas;44.0
+San Cataldo;47.1
+Noshiromachi;18.0
+Herkimer;68.4
+Sūlūru;81.6
+Kaunas;-23.7
+Lubumbashi;-72.1
+Khānsāhibpuram;6.1
+El Qâa;-43.5
+Montoro;-17.9
+Les Cayes;-15.1
+Burscough;9.0
+Etchojoa;-53.3
+Cacaopera;-79.4
+Zarzis;76.8
+Basingstoke;-48.3
+Támesis;74.4
+Cosautlán;21.4
+Xiaobazi;-3.1
+Žepče;71.9
+Kattagan;15.7
+Huelva;-68.2
+Santo Domingo Tehuantepec;7.8
+Vĩnh Yên;99.6
+Bahrain;-97.2
+San Pedro;39.7
+Crosia;-75.5
+Le Pontet;12.1
+Kodumudi;93.8
+Abarán;67.3
+Huaquechula;58.9
+Chakradharpur;-28.9
+Menglie;-3.4
+Amasya;24.6
+Abaí;10.2
+Bled;42.0
+Lod;15.3
+Anderson;-47.7
+South El Monte;3.5
+Gaz;-59.0
+Villa Verde;-4.4
+Ghardimaou;80.8
+Qagan Us;53.2
+Banfield;-63.8
+Masamagrell;-21.8
+Vlašim;39.5
+Bormujos;31.8
+Tartagal;39.6
+Barra do Dande;76.4
+Torre del Mar;32.2
+Yhú;23.5
+Gorgonzola;49.4
+Radolfzell am Bodensee;-82.0
+Lincolnia;-13.8
+Bni Khloug;94.2
+Haifa;55.7
+Keene;94.0
+Girau do Ponciano;74.1
+Beloretsk;81.7
+Sīlaiyampatti;66.2
+Alcanena;-59.0
+Saint-Sébastien-sur-Loire;31.9
+Igarapé-Açu;49.8
+Marosangy;-11.3
+Puerto Deseado;67.3
+São Gotardo;-93.4
+East Greenbush;-77.8
+Uppugunduru;-1.8
+Poblacion;8.0
+Visnagar;0.5
+Kladovo;40.3
+Kalaīkunda;-29.3
+Bhawānipatna;-51.0
+Bariri;29.6
+Bambadinca;40.8
+Ski;4.5
+Copperas Cove;-8.4
+Gahanna;-15.8
+Anjozorobe;62.7
+Nabilatuk;33.7
+Rothrist;-14.7
+Watampone;83.6
+Saraikela;-83.1
+Plungė;-37.6
+Penig;-83.6
+Lithgow;-9.3
+Aruvikkara;43.4
+Daegu;61.5
+Le Pontet;-97.8
+Nideggen;94.2
+Bovolone;69.7
+Volterra;-10.9
+Glückstadt;20.1
+Quitilipi;-44.7
+Castrop-Rauxel;-62.2
+Khā̃dbāri̇̄;-41.4
+Montecatini Terme;27.5
+Erumād;-93.6
+Qal‘eh Tall;22.5
+Hsinchu;90.8
+Kānchrāpāra;-6.2
+Manali;-67.3
+Borgo San Dalmazzo;-98.9
+Periyanegamam;60.1
+Philippsburg;-60.6
+Lomita;-50.1
+Đà Nẵng;12.2
+Besançon;35.9
+Guadarrama;-62.3
+Terzigno;-17.0
+Clichy;-94.1
+Boljoon;-20.3
+Ostrowiec Świętokrzyski;54.9
+Lishaocun;95.0
+Sunnyvale;-56.3
+Konstantinovsk;16.3
+Khagaul;77.8
+Schoten;86.8
+Warabi;52.7
+Solofra;82.6
+Titao;-0.6
+Avigliana;-28.2
+Gonzalez;1.8
+Larantuka;19.3
+Dengtangcun;-75.3
+Kościelisko;33.3
+Sumba;-25.9
+Kontiolahti;-16.1
+Nedre Eiker;61.3
+Spring Hill;-25.6
+Chittaranjan;91.1
+Pūlla;17.6
+Burleson;-71.6
+Poko;-15.5
+Kempen;-22.3
+Jiutepec;30.4
+Piscataway;10.5
+Kalutara;-50.2
+Dixon;-86.0
+Gbarnga;86.4
+Sompeta;72.4
+Menglie;25.5
+Fontenay-sous-Bois;-31.2
+Vila Bela da Santíssima Trindade;3.4
+Guadalupe;42.1
+Kimje;40.4
+Tamparan;52.6
+Zumpango del Río;87.8
+Oak Park;-82.3
+Mālthone;79.5
+Peißenberg;92.7
+Samāstipur;70.6
+Koronadal;-61.4
+Tmassah;-14.6
+Inta;7.5
+Sathiāla;68.8
+Allada;-67.3
+Conceição do Almeida;72.3
+Royal Kunia;56.3
+Rudauli;-15.1
+Manki;47.8
+Pereslavl’-Zalesskiy;68.7
+Yurga;-5.0
+Rho;1.6
+Shahmīrzād;1.0
+Mont-Organisé;82.1
+Ban Khamen;22.0
+Mādarpākkam;7.0
+Xinlizhuang;7.3
+Malilipot;-68.4
+Emmen;-40.8
+Sikhio;29.1
+Bad Reichenhall;-1.3
+Tunguskhaya;46.0
+Farshūţ;-73.8
+Lubumbashi;-77.2
+Nizāmābād;-76.8
+Sandbach;-62.8
+Ulongué;95.1
+Mablethorpe;23.9
+Abancay;-31.2
+Fangliao;-50.7
+Vallirana;36.5
+Dabeiba;-53.5
+Alpu;11.1
+Teixeira Soares;-52.6
+Toccoa;90.4
+Cesenatico;-47.9
+Frankfort Square;-97.0
+Bhāgsar;-74.8
+Dedza;-63.3
+Qadsayyā;56.0
+Jamsher;-38.7
+Thanh Hóa;68.4
+Watampone;-99.7
+Severobaykalsk;-65.8
+Fundación;32.8
+Ayagawa;-62.0
+Tinglayan;92.0
+Khōst;-65.6
+Jaen;-16.3
+Dashtigulho;-21.4
+Tendūkheda;98.4
+Baihar;36.4
+Erkner;92.6
+Wittstock;82.0
+Kings Norton;-7.5
+Suganwān;-53.0
+Copperas Cove;-44.5
+Sütçüler;17.0
+Antadinga;-16.0
+Kāzerūn;-96.3
+Semmarikulan;-46.8
+Achhnera;-59.3
+Kaboua;4.8
+Wālūr;16.6
+Senta;-76.1
+Iluppur;48.4
+Romeoville;-57.4
+Kyzyl-Suu;-10.0
+Lototla;62.9
+Pindoretama;-80.5
+Múggia;75.4
+Hokota;-22.5
+Turnu Măgurele;-44.6
+Kīlvishāram;19.0
+Castelfranco Veneto;-46.5
+Bom Lugar;97.0
+Tiruvāsaladi;57.7
+Toyoake;-38.6
+Balaoan;17.0
+Utebo;15.9
+Baranivka;-75.9
+Al Quşayr;44.5
+Staten Island;-62.8
+Philippsburg;-76.6
+Cabo Frio;-52.1
+Belousovo;-62.8
+Tam Hiệp;-58.9
+Duarte;68.8
+İncesu;7.3
+Châlette-sur-Loing;36.2
+Nádudvar;18.6
+Newbury;-93.8
+Half Way Tree;-31.3
+Nauen;-27.1
+Tolosa;-81.3
+Malo Crniće;73.4
+São Francisco do Maranhão;63.2
+Kathmandu;73.0
+Xexéu;-58.9
+Itapema;88.3
+Unity;45.2
+Hilsa;32.8
+South El Monte;91.8
+Elgin;-90.5
+Mukhomornoye;-84.2
+Caraíbas;-46.0
+Yunoshima;-74.5
+Bacoli;80.7
+Qiryat Shemona;97.4
+Bordj Mokhtar;96.7
+Zhengzhou;-12.5
+Cotuí;-61.3
+Knightdale;42.5
+Kozy;76.3
+Wŏnsan;-51.0
+Prāntij;-88.1
+Utkholok;39.1
+Košice;4.2
+Göygöl;-40.6
+Quimperlé;-14.6
+Modica;-88.6
+Takayama;35.3
+Mallasamudram;0.7
+Shangjing;-49.2
+Murungattoluvu;68.2
+Jouy-le-Moutier;-91.0
+Palos Verdes Estates;-93.9
+Māgam;47.4
+Manali;81.6
+Hajīn;54.7
+Pindra;-54.5
+Feuchtwangen;-25.8
+Ronchin;65.5
+Scharbeutz;61.2
+Guisa;13.2
+Karattuppālaiyam;-71.2
+Banjul;49.6
+Muzo;2.3
+Nekarikallu;-10.6
+Split;-7.6
+Stavropol;74.3
+Taxkorgan;39.3
+Kaiwen;4.2
+North Royalton;-83.2
+Ben Arous;90.5
+Lagoa do Carro;-9.7
+Itapororoca;88.2
+Pawtucket;35.2
+Yalamakūru;25.4
+Ochër;60.2
+Harahan;-21.0
+Abancay;-3.1
+Novobërdë;8.6
+Yazoo City;94.6
+Bielsko-Biała;-29.6
+Nuoro;50.0
+Pozorrubio;-98.1
+Pato Branco;-38.7
+Dearborn;41.2
+Tlaxcoapan;-10.5
+Bridgwater;80.6
+Kamlāpur;72.2
+Fuding;54.5
+Chārīkār;9.2
+Cantemir;92.6
+Luofeng;-93.9
+Radyvyliv;46.4
+Trajano de Morais;41.8
+Kolonia;66.2
+Mirabel;-55.0
+Çavdır;-21.5
+Kelandis;-88.3
+Leizhou;-32.1
+Marsella;34.9
+Al Hāshimīyah;73.2
+Fuding;86.7
+Tutrakan;-73.0
+Hatogaya-honchō;22.2
+Tshikapa;-35.3
+Werther;99.9
+Bingmei;84.9
+Hokota;9.9
+Talatamaty;-16.2
+Acarape;53.5
+Witney;-93.3
+Beypore;33.3
+Kambarka;8.3
+Minalabac;29.0
+Beasain;40.5
+Tucacas;-15.2
+Bhanghi;86.7
+Aksay;68.4
+Ovalle;35.3
+Kodumudi;-76.7
+Franco da Rocha;48.8
+Danilovgrad;69.6
+Navahrudak;-55.0
+Berdsk;93.7
+Bad Frankenhausen;27.1
+Bắc Giang;-14.6
+Gūdalūr;98.0
+Tarui;-39.3
+Ārumuganeri;-78.8
+San Remigio;77.4
+San Raimundo;7.0
+Trece Martires City;64.4
+Pacajus;-62.0
+Bossembele;-93.1
+Tayug;84.7
+Ibirapitanga;48.3
+Vijāpur;5.3
+Chato;-93.7
+Ambesisika;-54.7
+Al Ghizlānīyah;-34.7
+Grand Baie;8.8
+Lons-le-Saunier;74.7
+Przeworsk;3.2
+Talne;16.6
+Ajdovščina;31.5
+Dhanwāda;43.3
+Chenango;-87.0
+Markala;-78.3
+Barangka;91.7
+Montes Claros;-34.1
+Lishaocun;-42.1
+Begusarai;76.2
+Ostrów Mazowiecka;-37.4
+Betamcherla;-48.1
+Toconao;45.7
+Alfafar;81.9
+Lingyuan;-88.9
+Yuncos;-49.3
+Eufaula;-37.0
+Sihora;98.6
+Conchas;-47.6
+Quartu Sant’Elena;-82.0
+Castel San Giorgio;-70.8
+Porac;0.2
+Kavār;28.3
+Halikko;15.0
+Llallagua;-43.7
+Ga-Kgapane;48.9
+Klyetsk;96.8
+Sher Muhammadpuram;44.5
+Qarataū;-44.3
+Annūr;-97.6
+West Seneca;-87.8
+Jeonghae;-40.8
+Novopokrovka;33.5
+Yaypan;-58.0
+Rājula;73.1
+Lauderdale Lakes;-63.0
+Comitán;2.1
+Fnidq;-15.1
+Arachchalūr;47.0
+Gaibandha;-60.3
+Koh Kong;19.2
+Village Green-Green Ridge;30.6
+Charuānwān;98.3
+Nocatee;84.4
+Vendas Novas;-77.2
+Ocara;-90.8
+Marāi Kalān;-30.1
+Mocuba;-20.0
+Chaykovskiy;-14.8
+Karasuk;58.5
+Lishaocun;22.3
+Cirebon;-69.4
+Bålsta;-81.9
+Calenga;-18.0
+Sirikonda;-28.6
+Qigexingcun;-16.7
+Xiadian;-23.4
+Hagen;-45.8
+Dighāwāni;-35.1
+São Joaquim;95.0
+Mittweida;-83.6
+Klaipėda;-43.2
+Ersekë;-50.8
+College Station;-99.6
+Nishi;-66.8
+Kotia;-56.5
+Cunit;-33.4
+Uzwil;-72.9
+South San Jose Hills;-68.7
+Cagayan de Oro;-74.3
+Flitwick;56.6
+Ambatondrakalavao;-22.3
+Saranambana;87.6
+Sirmatpur;42.4
+Cacaopera;8.2
+Çınar;-64.4
+Čáslav;-79.6
+Chaykovskiy;-28.0
+Harima;84.9
+Fihaonana;63.5
+Arroyito;-3.2
+Lutz;-27.6
+Kovūrupalli;-27.2
+Ambariokorano;85.5
+Bandio;-81.3
+Maragondon;71.5
+Waldshut-Tiengen;-94.9
+Hopkinton;-58.7
+Bāghīn;-43.3
+P’ungsan;11.4
+San Pedro Necta;-85.4
+Clovis;-48.2
+Manevychi;67.3
+Barberena;-59.2
+Cizre;51.6
+Shatrāna;-66.3
+Ferros;-65.0
+Ghordaur;42.5
+Garlasco;22.6
+Chiquimula;94.3
+Preston;24.4
+Salaspils;52.9
+Pantanal;56.2
+Gohadi;61.2
+Menen;-81.2
+Zombo;-93.7
+Rygge;3.7
+Çınar;55.2
+Ferraz de Vasconcelos;55.8
+Ōarai;55.3
+Stanytsia Luhanska;90.0
+Bieruń;90.5
+Pontypridd;41.8
+Rivalta di Torino;20.9
+Lambarkiyine;45.6
+Heppenheim;26.6
+Chicomba;-71.5
+Sugbongkogon;-43.6
+Kilibo;-17.9
+Curuá;66.5
+Labinsk;55.4
+Mineral Wells;20.6
+Vallendar;5.5
+Pine Ridge;21.3
+Ostrowiec Świętokrzyski;-83.3
+Bokākhāt;-92.7
+Evinayong;-39.3
+Barinas;58.4
+Qorovul;92.2
+Le Petit-Couronne;-51.4
+Krommenie;-19.3
+Soliman;-64.1
+Quixadá;28.8
+Ovalle;46.8
+Shazhou;61.4
+Aldan;-8.3
+Naaldwijk;87.1
+Wu’an;7.4
+Bistrica ob Sotli;-83.4
+Ayagawa;-29.3
+Jutiapa;0.7
+Ambaliha;14.2
+Rye;48.7
+Ryde;-13.7
+Casa Grande;54.3
+San Pedro Necta;-17.9
+Horsham;-40.3
+Leighton Buzzard;-18.4
+Pennsauken;49.5
+Delmenhorst;68.1
+Ébolowa;-80.0
+Herve;-33.6
+Asti;34.0
+Shihezi;36.5
+Kazanlak;64.0
+Valkeala;10.0
+Tiruvāsaladi;-14.9
+San Matías;0.5
+Belmopan;-34.2
+Olmsted Falls;-43.1
+Unterwellenborn;23.0
+Andranovory;-98.6
+Palmerston North;-55.9
+West Seneca;-23.9
+Eséka;-45.2
+Sosale;15.4
+Lingāl;-63.7
+Māndvi;-6.9
+Mwenga;-61.9
+Pulivendla;70.7
+Königswinter;53.4
+Wombourn;-28.1
+Ghātāl;22.3
+Semnān;-73.9
+Mahazoma;-73.8
+Tall Abyaḑ;68.2
+Carpentras;-80.0
+Kinel’-Cherkassy;-35.2
+Terek;-89.0
+Samundri;68.2
+Poblacion;73.4
+Čáslav;25.6
+Pagqên;-45.2
+Zhukovka;23.7
+Parkland;-25.2
+Maţāy;-79.9
+Giesen;-48.2
+Bay St. Louis;88.9
+Schöningen;-8.3
+Downers Grove;22.9
+San Francisco de Macorís;-97.2
+Talusan;-25.0
+Somma Vesuviana;26.5
+Cacheu;-82.9
+Choix;93.4
+Ulan-Ude;-0.5
+Khirhar;-25.8
+Aver-o-Mar;-28.5
+Griswold;-49.8
+Penig;57.2
+Serinhisar;-80.7
+Shamsa;-59.8
+Florange;-37.9
+Chorley;61.1
+Karasuk;4.3
+Mossel Bay;-53.4
+Belper;76.2
+Reykjavík;-84.1
+Jelgava;25.4
+Conceição do Almeida;-14.2
+Punjai Puliyampatti;-4.8
+Baytown;-14.2
+Santo Domingo;38.1
+Jūrmala;29.0
+Polysayevo;-7.7
+Nanzhou;58.6
+Pantabangan;95.0
+Belle Glade;12.0
+Rengo;50.4
+Malanje;-31.4
+Arenzano;-25.4
+Calenga;43.6
+Băileşti;-49.4
+Nova Serrana;20.9
+Galeana;-78.4
+São Gonçalo;-6.4
+Hannover;31.4
+Gevaş;81.2
+Indiaroba;98.9
+Mālthone;-97.3
+Jaggayyapeta;-94.3
+Bīdestān;-88.3
+Ādīgala;70.7
+Paraćin;50.4
+Kālihāti;94.9
+Mara Rosa;-41.2
+Grand Falls;19.6
+San Luis Río Colorado;70.1
+Dunfermline;27.1
+Pāchhāpur;-7.5
+Villenave-d’Ornon;-67.3
+Biblis;-83.6
+Scionzier;-62.5
+Bampūr;93.9
+Teltow;93.0
+Wigan;-80.0
+Aribinda;19.6
+Manvel;-27.3
+Grey Highlands;84.7
+Vihiga;34.8
+Dazaifu;72.4
+Artemisa;97.6
+Daljā;-74.3
+Jitwārpur Chauth;-57.6
+Rājāsūr;72.7
+Nerekhta;67.6
+Mundargi;82.6
+Yonezawa;-66.7
+Peer;99.9
+Manor;6.2
+Bekipay;-13.0
+Narsingdi;60.1
+Zacatlán;30.1
+Xiedian;-0.6
+Rạch Giá;18.8
+Chibemba;77.3
+Andenne;0.5
+Pickerington;-56.0
+Olive Branch;91.3
+Kitaotao;76.5
+Nieuw Nickerie;-67.4
+Cavalcante;13.1
+Palazzolo Acreide;-73.3
+Sairé;84.3
+Cantagalo;-99.7
+Navahrudak;-90.7
+Chitagá;-29.3
+Maizuru;-63.0
+Iluppur;-0.6
+Gavere;-78.4
+Ikongo;33.9
+Kouka;-5.1
+Kowloon;-10.0
+Ixtlahuacán del Río;-35.1
+Ban Mueang Na Tai;-6.0
+Għajnsielem;-19.9
+Cascais;-57.4
+Pāpanāsam;-46.0
+Duptiair;99.2
+Sântana;-93.6
+Esquipulas Palo Gordo;76.1
+Olenëk;-23.8
+Mahuākherāganj;88.3
+Portici;87.6
+Ambalajia;86.9
+Melrose;58.0
+Woodward;81.8
+Tanabe;42.6
+Yomou;-23.4
+Yvoir;61.5
+Saint-Lô;-3.1
+Ferraz de Vasconcelos;-13.0
+Carlos Chagas;-16.6
+Comayagua;-46.9
+Yakossi;71.1
+Negapatam;-64.5
+Husepur;-90.8
+Bo‘ka;-22.5
+Muzo;-97.0
+Dunkirk;-40.6
+Dingcheng;-37.0
+Panthersville;-1.1
+Estepona;84.8
+Oulad Khallouf;1.0
+Xianyang;-46.5
+Llorente;-79.7
+Millington;53.9
+Hitachiomiya;5.2
+Namutumba;24.8
+Horwich;10.5
+Pétion-Ville;-90.3
+Westbury;36.6
+Ribeira Grande;-1.7
+Kameshkovo;-79.0
+Algeciras;-66.1
+Tineghir;38.0
+Kitaotao;11.2
+Xiangxiang;44.7
+Proper Bansud;54.7
+Paterno;74.6
+Hopkinton;28.2
+Al Qurnah;56.7
+Korçë;-6.3
+Marsberg;68.0
+Fermo;-22.7
+Suttamalli;58.9
+Dindori;51.5
+Deerlijk;-50.4
+Nakanoto;22.2
+Taihe;82.1
+Laoaoba;99.8
+Ranohira;-11.7
+Deventer;-61.4
+Bratsk;55.8
+Mel Bhuvanagiri;9.1
+Ban Ngio Ngam;-2.5
+Asbury Lake;39.2
+Piaçabuçu;-58.9
+Gütersloh;-26.7
+Diré;17.2
+Korangal;79.1
+Maiquetía;-62.5
+Nový Jičín;50.3
+Itápolis;-16.1
+Rio Acima;27.2
+Guisa;24.4
+Sępólno Krajeńskie;90.7
+Kaimūh;-18.6
+Tīkamgarh;-28.3
+Bainet;-99.7
+Pāta Ellamilli;56.3
+Kondalāmpatti;68.8
+Boryeong;-39.7
+Markala;-42.4
+Santa Teresita;-27.1
+Goldasht;46.6
+Tsinjoarivo;-68.9
+Eshtehārd;-73.0
+Purcellville;48.3
+Mégara;35.9
+Xánthi;-97.8
+Vila do Conde;66.4
+Narasingam;-97.2
+Seinäjoki;12.2
+Salinas da Margarida;-19.2
+Kannampālaiyam;-18.8
+Bairāgnia;-3.8
+San Casciano in Val di Pesa;2.6
+Shepshed;33.1
+Nova Timboteua;-70.3
+Nieuw Nickerie;-37.5
+Saint Neots;-51.6
+Lapão;81.2
+Pāmban;-60.1
+Biella;45.6
+Kalangala;-43.1
+Michurinsk;-52.9
+Artemisa;78.4
+Peresecina;-65.3
+Şemdinli;-57.0
+Gidha;-6.4
+Bluffdale;74.7
+Zarqān;27.8
+Maihma Sarja;-5.7
+Gold;-11.3
+Dipaculao;-55.9
+Yonabaru;-30.1
+Santa Comba Dão;22.0
+La Vista;38.5
+Sarykemer;-63.7
+Awara;53.4
+Bay St. Louis;39.6
+Winona;-85.5
+Vytegra;43.1
+San Pédro Jocopilas;28.7
+Chakapara;-26.1
+Bayburt;-15.0
+Ortona;62.0
+Nabilatuk;-83.8
+Bahawalnagar;27.0
+Bagac;-92.7
+Khān Yūnis;-26.9
+Natividad;73.8
+Amudat;-37.5
+El Limón;-93.5
+Salem;29.0
+Antioch;-48.9
+Amudat;-88.1
+Kameoka;22.2
+Cumaru;-15.6
+Sedona;-15.1
+Biên Hòa;43.4
+San Ġiljan;-27.1
+Horsham;17.5
+Riviera Beach;-30.1
+Singanamane;62.5
+Al Hāshimīyah;-70.4
+Šoštanj;-55.3
+Kolwezi;-22.4
+Dazaifu;40.8
+Jayrūd;-16.0
+Amboasary-Gara;70.5
+Lons-le-Saunier;6.5
+Buzdyak;89.1
+Laguna de Duero;-48.4
+Kropotkin;-52.1
+Zangāreddigūdem;-10.0
+Constantina;62.2
+Veľký Meder;57.8
+Janhapāra;33.3
+Molsheim;-35.1
+Charlotte;-14.7
+Zhujiacun;-24.3
+Gohadi;36.5
+Tit Mellil;-13.1
+Ottaikkālmantapam;28.2
+Almel;-55.0
+Yaojiafen;-13.0
+Krupka;30.1
+Morris;-59.8
+Terrabona;-22.9
+Howell;8.9
+Nieuw-Vennep;80.7
+Mauá;56.4
+Ārumuganeri;0.1
+Črenšovci;-65.6
+Cotuí;-28.4
+Città di Castello;85.1
+Khartoum;-57.9
+Carros;79.5
+Shamsa;-69.6
+Cruzília;89.8
+Moldova Nouă;-78.9
+Acerra;65.3
+Ózd;-90.8
+Halawa;-9.1
+Kyzyl;-55.5
+Arvika;-85.2
+Mabuhay;69.7
+Collinsville;-88.9
+Santa Comba Dão;-62.0
+Riviera Beach;48.7
+Ayyagarpet;42.3
+Contenda;-48.8
+Collinsville;-37.7
+Bandwār;-7.6
+Ypané;43.6
+Fray Luis A. Beltrán;-94.3
+Drezdenko;91.3
+El Estor;-19.7
+Bhangha;51.3
+Ban Bang Yai;79.6
+Kilkís;8.4
+Naula;-83.9
+Abrantes;79.0
+Edmonton;41.3
+Betim;-41.2
+Bhola;18.6
+Sluis;68.8
+Barranquilla;22.3
+Big Bear City;-17.3
+Marchtrenk;-24.8
+Çumra;97.7
+Codajás;-44.0
+Soldato-Aleksandrovskoye;99.7
+Brody;-32.8
+Ngara;62.3
+Klaipėda;92.9
+Barberena;-70.4
+Joyabaj;-89.6
+Sapeaçu;4.0
+Bensalem;-18.4
+Kretinga;86.4
+Kīlvishāram;28.3
+Statesville;70.1
+Rāmabhadrapuram;-30.6
+Niefern-Öschelbronn;88.8
+Manzanillo;-89.5
+Panitan;-53.2
+Pailón;-79.4
+Romeoville;40.7
+Imi-n-Tanout;83.5
+Dongmaying;-63.2
+Qiryat Ata;-92.7
+Gonzales;-9.3
+Kingisepp;27.9
+Haeryong;84.6
+Naftalan;10.5
+Dobele;86.0
+Huaishu;16.2
+Cavalcante;-62.2
+Jālihalli;-85.3
+Baranzate;2.3
+East Goshen;50.1
+Ban Pa Sak;-33.4
+Bāba Bakāla;21.0
+Ridgeland;-30.6
+Bacarra;62.0
+Lenzburg;91.3
+Danvers;29.4
+Desavilakku;-47.7
+Antanambao Mahatsara;88.1
+Dobhāwān;84.8
+Didcot;94.1
+Panambi;-45.2
+Kyaliwajjala;24.8
+Namsos;0.1
+Haaksbergen;35.3
+Pedro Velho;78.9
+Vallendar;-36.2
+Sihui;13.2
+Essau;-66.3
+Dérassi;-14.5
+Balneário do Rincão;88.7
+Nānguneri;16.1
+Quintero;-73.4
+Ban Don Kaeo;-80.4
+Aleşd;-79.6
+Morena;-58.7
+Finchley;-23.6
+Olive Branch;-72.1
+Coroico;-25.9
+Tadaoka-higashi;83.5
+Holzwickede;53.4
+Villeneuve-le-Roi;64.8
+Nanxingguo;64.9
+Linnich;-57.4
+Las Nieves;13.0
+Szprotawa;58.2
+Palhano;-4.0
+Santa María Colotepec;-43.9
+Bryne;38.5
+Sete Lagoas;-18.0
+’s-Gravenzande;63.7
+Correntina;-47.9
+Târgu Neamţ;94.0
+Forécariah;-77.7
+Wheat Ridge;-64.8
+Villeneuve-le-Roi;-16.0
+Stolin;78.5
+Reddipalle;-73.3
+Lecco;-86.5
+Swāmimalai;36.7
+Castilleja de la Cuesta;-37.8
+Phú Yên;-22.9
+Şaḩnāyā;11.7
+Linquan;-24.8
+Sariq;85.6
+Thalwil;38.6
+Petrovec;-83.4
+Labinsk;-60.3
+Sabaya;84.1
+Corato;25.5
+Fayzobod;72.7
+Wigan;-30.3
+Kokubunji;79.4
+Pisa;-75.0
+Nautanwa;-61.2
+Bhainsa;29.8
+Bābol;6.3
+Saint-Félicien;-17.5
+Bezhetsk;-66.3
+Coseley;-15.6
+Lovejoy;76.6
+Teghra;-13.8
+Cambre;-49.7
+Ikongo;-48.8
+Arima;-34.0
+Soe;-8.6
+Evanston;-70.4
+Baldeogarh;14.9
+Sidi Chiker;21.6
+Cunén;-47.9
+Alto do Rodrigues;-67.4
+Ubajara;-44.3
+Khanewal;-5.3
+Mel Bhuvanagiri;-89.9
+Rāmkali;-86.5
+Qoubaiyat;92.7
+Okinawa;43.0
+Anolaima;-66.6
+Quepem;61.4
+Bexbach;-44.6
+Small Heath;-82.9
+Cipolletti;17.0
+Bensalem;79.2
+Balya;22.8
+Don Sak;71.9
+East Hampton;-74.1
+Girona;31.3
+Gaoya;-6.0
+Pili;-93.1
+Puliyampatti;53.5
+Olivehurst;64.4
+Kembhāvi;96.4
+Carnaubal;-90.3
+Xinbocun;73.2
+North Madison;-5.4
+Ōmihachiman;13.7
+Kotia;-62.8
+Darłowo;18.3
+San Nicolás de los Ranchos;25.5
+Sardulgarh;-88.7
+Saint-Benoît;-31.5
+Tbeng Meanchey;30.4
+Pastavy;24.5
+Florencio Varela;93.3
+Niefern-Öschelbronn;-27.8
+Várzea da Palma;6.0
+Niamey;57.7
+Başkale;-14.6
+Kasaji;-72.6
+Mubi;-59.7
+Korwār;-64.3
+Liberal;44.3
+Debrecen;-18.7
+Palmeira dos Índios;-18.1
+Boulogne-Billancourt;-81.4
+Cospicua;-50.9
+Tualatin;41.2
+Aïn Cheggag;3.3
+Manica;-97.2
+Vīrapalle;-87.8
+L’Isle-Jourdain;-69.8
+Nakhodka;-67.9
+Uripa;34.0
+Whitefield;80.3
+Wilton Manors;-85.4
+Yandrapalle;-59.1
+La’tamna;35.8
+Chorhat;-81.7
+Migdal Ha‘Emeq;-83.7
+Ibanda;96.0
+Tarakeswar;63.2
+Economy;-67.7
+Aribinda;93.5
+Dazaifu;49.9
+Greystones;55.7
+Bhirāha;33.0
+Mezőtúr;-9.6
+Sakuragawa;54.9
+Spilamberto;-46.9
+Caluquembe;64.3
+Nabunturan;0.8
+Bagnolo in Piano;88.3
+Ermenek;-20.6
+São Sebastião do Caí;-11.8
+Tarakeswar;74.5
+Ignacio de la Llave;-89.7
+Buved;15.0
+Iklod;-64.6
+Hlučín;83.9
+Comandante Luis Piedra Buena;-95.5
+Placentia;69.6
+Behara;9.5
+Cihuatlán;-7.2
+Pidigan;-73.3
+Bayur;74.3
+Bungoōno;-53.5
+Kamnik;-83.4
+Manthani;-30.9
+Tsinjoarivo;-18.6
+Central;29.4
+Fredrikstad;-42.1
+Fernley;73.4
+Ereymentaū;36.7
+Achhnera;94.7
+Dayr Abū Sa‘īd;-31.9
+Fort Smith;-18.4
+Rio Acima;-42.8
+Reota;4.7
+Santa Isabel do Rio Negro;-56.3
+Darabani;-80.2
+Janów Lubelski;-67.4
+Cacuso;86.6
+Mbanga;64.5
+Nowshera;-74.8
+Ghaznī;94.6
+Sincelejo;39.0
+Cádiz;-0.6
+Avaré;-52.9
+Longyan;71.5
+Ghanīpur Bejha;24.8
+Paracale;97.5
+Sainte-Maxime;84.7
+Gundumāl;5.5
+Şalkhad;-18.0
+Sortino;-46.5
+Ban Ang Sila;-33.9
+Geislingen an der Steige;-18.9
+Ambinanindovoka;-60.0
+Myingyan;-14.8
+Liperi;-92.1
+Jiabong;94.7
+Carleton Place;-3.5
+Videle;-21.2
+Tixtla de Guerrero;-15.4
+Oulad Khallouf;-63.7
+Kingisepp;90.7
+Veroli;-94.1
+San Agustín;24.5
+Montecatini Terme;-27.6
+San Vicente del Raspeig;-45.6
+Bussolengo;-44.3
+Ben;39.2
+Bávaro;-46.7
+Isangel;-69.5
+Dinnington;-0.4
+Kanyākulam;-40.0
+Zombo;12.8
+Karuvambram;-64.4
+Ampasimanolotra;-28.6
+Plungė;-53.6
+Tukchi;29.4
+Qingxicun;11.2
+Pachchaimalaiyankottai;-36.7
+Waconia;43.2
+Mogpog;79.4
+Fenoarivobe;-45.6
+Ban Du;31.3
+Täby;41.6
+Quibala;56.6
+Muktsar;5.8
+Coolidge;92.2
+Tirunāgeswaram;-29.7
+Tomiño;87.1
+Chintāmani;-82.6
+Jicomé;-92.9
+Dindori;25.0
+Shiraoka;16.1
+Keene;9.6
+Leighton Buzzard;18.3
+Lívingston;97.4
+Canovellas;51.9
+Winona;76.6
+Luxembourg;-51.7
+Luboń;-86.7
+Colomiers;48.5
+Lauderdale Lakes;-19.6
+Altenberge;-86.0
+Lagdo;46.6
+Warendorf;-98.3
+Huaraz;96.7
+Villa González;19.9
+Macetown;-37.0
+Sānampūdi;22.7
+Edmond;98.1
+São Luís Gonzaga do Maranhão;-6.2
+Lowshān;-12.2
+Partanna;47.8
+Torrinha;-33.1
+Brikama;4.5
+Samacá;-15.3
+Buffalo;-30.7
+Gīmbī;4.9
+Manicaragua;51.2
+Tomigusuku;-75.6
+Musiri;29.5
+Soltau;38.0
+Citrus Heights;-47.0
+Beraketa;-1.1
+Şırnak;77.1
+Bekopaka;52.0
+Newberg;75.0
+Egilsstaðir;50.8
+Annonay;29.9
+Downers Grove;-3.1
+Livorno;-96.3
+Ambaliha;-10.9
+Labytnangi;-39.5
+Bozyazı;58.6
+Dacaozhuang;-35.5
+Kaintragarh;37.6
+Toktogul;-14.5
+Oldeani;-29.9
+Bandar-e Gaz;-96.9
+Ban Huai Hin;-39.6
+Velikiye Luki;97.8
+Photharam;-92.4
+Gongzhuling;-99.9
+Shouguang;-60.2
+Głogów;9.5
+Los Muermos;-71.3
+Al Muḑaybī;-42.1
+Tasikmalaya;-49.5
+Bissorã;61.2
+Santa Comba Dão;-98.6
+Santos;64.8
+Casatenovo;51.9
+Gīmbī;28.6
+P’yŏngch’ang;5.3
+Pickerington;31.2
+Dinnington;-2.3
+Dumalag;99.4
+Watsa;-36.8
+Rohnert Park;83.2
+Motul;59.2
+Clark;-22.9
+Algemesí;52.6
+West Seneca;0.3
+Partanna;-66.2
+Americus;2.3
+Peterhead;-66.0
+Krasnouralsk;-91.2
+Greenwood;68.3
+Alga;-32.0
+Duncanville;-49.8
+Litherland;68.1
+Rondon;48.1
+Dabola;31.0
+Njeru;87.8
+Mont-Saint-Aignan;-46.4
+Franklin;72.9
+Sampaloc;-12.8
+Kothi;-50.3
+Llorente;-0.3
+Jinoba-an;69.5
+Rangamāti;-51.4
+Guildford;83.8
+Camarillo;-70.0
+Manta;-20.2
+Adolfo Gonzáles Chaves;-95.1
+Rāmāyampet;82.6
+Cerese;8.2
+Villa Canales;-77.0
+San Matías;48.2
+Pulilan;84.8
+Ban Khek Noi;-34.9
+Riedlingen;48.8
+Hashtpar;5.6
+Medellin;72.0
+Kovačica;-53.2
+Nova Bassano;-80.1
+Alhaurín el Grande;-39.0
+Ban Mae Sam Laep;53.0
+Seekonk;-40.8
+Zeuthen;-66.6
+Ghāziābād;57.0
+Torrelavega;-99.8
+Longtaixiang;-94.9
+Langsa;27.5
+Holmdel;-73.0
+Bāţūfah;5.3
+Poço Branco;-24.7
+Peka;34.5
+Tekes;2.3
+Maria;-53.7
+Isorana;-91.4
+Dar el Beïda;-78.2
+Briançon;9.5
+Little Falls;-34.1
+Matanao;49.1
+Chāltābāria;-87.8
+Sassenage;-19.4
+North Perth;75.2
+Morris;68.1
+Bacolor;-38.4
+Sitionuevo;-22.6
+Sparta;48.6
+Kressbronn am Bodensee;52.9
+Warud;-81.2
+Danville;2.1
+Gonghe;45.6
+Apollo Beach;-97.9
+Ufeyn;55.4
+Sluis;88.9
+Prāntij;90.3
+Inole;-27.7
+Jülich;-73.1
+Coria del Río;-3.1
+Fomento;89.9
+Koh Kong;91.0
+Scotts Valley;0.9
+Songyang;78.6
+Baraçlândia;-48.8
+Ngaoundéré;-82.6
+Wilton Manors;-19.0
+Talwāra;95.6
+Tarapoto;25.0
+Dimiao;-4.9
+Navgilem;-67.2
+Geylegphug;-48.2
+Sütçüler;-39.5
+Dyurtyuli;14.2
+Ibirama;-3.6
+Matochkin Shar;-93.2
+Ixmiquilpan;-52.4
+Altenbeken;-96.0
+Linquan;-25.5
+Sárvár;9.3
+Diepholz;34.0
+Stadtlohn;-86.5
+Provadia;10.8
+Char Fasson;-37.8
+Lumphat;-30.6
+New Windsor;-80.8
+Protvino;15.8
+Gioia del Colle;-9.2
+Valley Stream;-11.7
+Bereket;33.0
+Moengo;-30.4
+Kadganchi;16.5
+Troina;-99.5
+Dashouping;73.6
+Mecitözü;-52.0
+‘Ayn al ‘Arab;-4.8
+Wondelgem;4.0
+Payyannūr;-28.8
+Pôrto Grande;-58.4
+Torcy;-26.6
+Jataìzinho;-63.8
+Kuvshinovo;-0.5
+Itacoatiara;-80.7
+Sindhnūr;32.1
+Connahs Quay;76.6
+Klaipėda;-40.2
+Lohafary;27.0
+Ādīgala;-58.0
+Suffern;-23.1
+Vecsés;65.0
+Málaga;65.1
+Hosdurga;83.7
+Bormujos;-16.4
+Medellin;37.2
+Tocaima;85.4
+Sūrat;-56.4
+Ladyzhyn;40.1
+Bilehra;74.2
+Pato Branco;-67.3
+Phú Yên;-26.7
+Maddūr;-19.9
+Tecámac;24.7
+Stadtlohn;52.2
+Dera Baba Nanak;-76.0
+Matias Cardoso;78.2
+Neuried;16.9
+Korçë;41.7
+Tinipuka;-7.2
+Vimercate;-83.6
+Zhigulevsk;45.5
+Haiphong;55.1
+Rouen;80.2
+Unterwellenborn;-86.8
+Chong Nonsi;-26.2
+Martha Lake;-43.3
+Recreio;-49.4
+Ch’ŏngjin;0.5
+Bad Pyrmont;-95.8
+Matosinhos;22.0
+Goussainville;52.3
+Calvizzano;77.2
+Mauá;13.8
+Takikawa;-56.4
+Panitan;-19.7
+Kilindoni;37.5
+Manamodu;-97.0
+Ocatlán;-65.4
+Greenville;32.6
+Ban Mae Sam Laep;-57.2
+Bull Mountain;-28.8
+Gusau;81.3
+Coromandel;57.7
+Semey;32.8
+Padbury;93.7
+Luboń;-1.3
+Abilene;-1.1
+Ngora;78.5
+Ameskroud;95.7
+Apolo;-90.6
+Pragadavaram;-43.3
+Danilovgrad;40.8
+São Felipe;-10.3
+Noisy-le-Grand;-56.9
+Masagua;89.3
+Badou;-94.7
+Pescantina;-97.7
+Ladan Kara;57.8
+Portici;64.7
+Ngaoundéré;-8.7
+Lummen;94.2
+Bom Jesus da Serra;-54.9
+Tanki Leendert;14.5
+Sântana;16.1
+Sikhio;-10.3
+Wilton Manors;-82.9
+Passa Quatro;-18.2
+Briceni;4.5
+Gretna;57.1
+Country Walk;-97.2
+Kostel;-15.1
+Velappādi;-29.4
+Moorreesburg;34.0
+Chhāgalnāiya;8.6
+Kaeng Khro;-67.8
+St. Albert;28.0
+North Perth;6.3
+Chiquimula;16.3
+Paso de Ovejas;-99.0
+Ambahive;11.4
+Villa Allende;-61.3
+Fanlu;86.9
+Arma;-0.7
+Los Polvorines;-14.1
+Soanenga;-85.5
+Syke;-15.6
+Fucheng;79.1
+Paulo de Faria;16.3
+Corato;-85.2
+Laramie;-42.9
+Ambatondrakalavao;-17.4
+Verkhoturye;-94.3
+San Gennaro Vesuviano;73.4
+San Kamphaeng;-29.0
+Longyan;-53.5
+Angara-Débou;81.4
+Ypacaraí;-74.8
+Lower Allen;-84.0
+Magdagachi;-48.1
+Shatrāna;98.5
+Nevele;63.2
+Darreh Shahr;67.4
+Kozlovka;46.5
+Charkhi Dādri;96.2
+Borgo;-23.3
+Swakopmund;-93.9
+Mo i Rana;-86.5
+Umag;91.4
+Tounfit;5.8
+Carletonville;19.3
+Bar;-38.5
+Navarro;28.1
+Sakuho;-53.2
+Sirka;-43.1
+Manali;-5.5
+Ruhango;-38.7
+Kawaii;89.5
+Groß-Gerau;-40.9
+Bima;10.4
+Słubice;99.1
+Ébolowa;-54.0
+Bueng Kan;-86.9
+Rygge;16.2
+Moldova Nouă;-85.8
+Chilonga;-58.5
+Prosper;54.5
+Viramgām;-70.6
+Mounds View;-40.1
+Al Madrah Samā’il;-99.4
+Assomada;39.9
+Tárnok;-96.2
+Pont-du-Château;73.7
+Sarea Khās;-35.8
+Lobito;-74.3
+Caçapava do Sul;-43.7
+Librazhd-Qendër;-94.8
+Ans;11.3
+Gainesville;87.2
+Nāri Bhadaun;-8.9
+Ribeirão;77.1
+Tam Điệp;-46.2
+Devarapalle;-61.5
+Sungai Penuh;-62.0
+Grenade;69.4
+Wheaton;71.2
+Taylor;78.6
+Nerekhta;-11.9
+Statte;33.7
+Jādupatti;-57.9
+Tuchola;5.1
+The Hague;-90.1
+Nanzhuangzhen;64.8
+Ambalamanasy II;0.9
+Mario Campos;-73.7
+Écija;97.2
+Nanbei;7.1
+Yima;30.9
+Catchiungo;35.4
+Damanhūr;35.8
+Padang;-35.2
+Penig;-46.6
+Marotsiraka;-19.4
+Isaka;51.8
+Namutumba;4.4
+Suffern;-60.8
+Torredonjimeno;-28.5
+Nabas;-67.0
+Glyká Nerá;83.7
+Pānapur;89.1
+Santa Venerina;-85.3
+Vyshneve;-95.6
+Pingxiangcheng;-25.3
+Kaluga;-89.5
+Kyotera;-97.8
+Lemery;48.9
+Cheyenne;9.3
+Tallahassee;-16.6
+Hala;67.4
+Vianden;-66.4
+Chhapra Bahās;-36.7
+Lincoln Village;76.8
+Chennayyanakote;77.0
+Channarāyapatna;76.2
+Polangui;36.8
+Manchester;34.3
+Jemaat Oulad Mhamed;75.7
+Rye;70.1
+Aspe;72.1
+Rongcheng;33.3
+Kamnik;-2.6
+Ḑurumā;-48.5
+Kontiolahti;-77.3
+Capas;36.8
+Lloydminster;34.9
+Succasunna;56.8
+Henstedt-Ulzburg;88.0
+Kaukauna;35.2
+Culver City;-33.3
+Masku;50.9
+Várzea Nova;63.8
+Gogogogo;-13.8
+Chiredzi;67.2
+North Adams;-12.3
+Waterlooville;-37.9
+Maragondon;13.2
+Taihecun;-87.8
+Ātharga;9.7
+Punta Umbría;-95.5
+Los Amates;31.8
+Ridgeland;54.2
+Yoqne‘am ‘Illit;-14.4
+Joünié;38.5
+Wŏnsan;61.1
+Sertã;-5.5
+Uppsala;87.6
+Coronel Fabriciano;55.5
+Büyükçekmece;-11.0
+Matías Romero;70.4
+Milton Keynes;-83.3
+Bhangha;70.5
+Sudipen;-48.1
+Fyzabad;60.7
+Marco;-87.4
+Kāmākhyānagar;27.8
+Ganeshpur;-54.1
+Pinjranwān;-35.2
+Luofeng;-48.1
+Andalusia;-56.8
+Plymouth;67.7
+Bad Honnef am Rhein;21.7
+Mentone;36.4
+Almargem;-25.3
+Koronadal;27.8
+Stuhr;13.3
+Hemmoor;-20.9
+Ryde;-98.8
+Lāmerd;81.3
+Heppenheim;56.5
+Varre-Sai;66.9
+Bāfq;-82.3
+Cazombo;37.3
+Bajo Boquete;17.2
+Nāḩiyat Ghammās;70.9
+Calabanga;-4.5
+McNair;18.6
+Santa Teresa;4.0
+Tsarazaza;46.1
+Harqalah;38.1
+Nyala;46.0
+Pargi;39.1
+Isola del Liri;-4.9
+Timmarāsanāyakkanūr;-13.8
+Groveland;-75.9
+Saint-Lô;78.7
+Laguna de Duero;-47.0
+Zawyat Sidi al Mekki;-34.9
+Police;-52.7
+Entrerríos;-0.7
+Hannover;-77.9
+Polanco;58.7
+Neftekumsk;-44.6
+Majholi;43.0
+Villa Mercedes;34.4
+Sensuntepeque;-11.0
+Singhāra Buzurg;98.8
+Connahs Quay;-55.5
+Bredbury;-30.5
+Bedford;-82.3
+Liwonde;-43.9
+San Antonio Oeste;-32.9
+Nova Era;-9.7
+Ambalamanasy II;60.5
+Qagan Us;-2.6
+Jizhou;93.3
+Cheste;-67.0
+Meylan;-58.0
+Guacarí;-14.4
+Dame-Marie;12.2
+Donmatías;-46.4
+Pinjranwān;66.6
+Dokuchaievsk;-26.3
+Chorhat;62.4
+Kobayashi;-1.1
+Clifton Park;-49.7
+Madakasīra;-40.2
+Bairāgnia;-82.4
+Vāniyambādi;-28.5
+Igaratá;58.6
+Alabel;-69.5
+Perry Barr;-74.1
+Phoenix;-61.6
+Terre Neuve;-36.1
+Arroyos y Esteros;33.5
+Marki;9.9
+Yangshuling;-11.4
+Bužim;95.9
+Akivīdu;-85.3
+Plav;80.2
+Rubirizi;21.3
+Mineral Wells;-51.0
+Hartselle;14.6
+Skenderaj;95.8
+Tasikmalaya;-40.6
+Sowān;39.5
+Codajás;91.4
+Le Pontet;-67.5
+Arbi’a Tighadwiyn;-86.0
+Bad Oeynhausen;-74.0
+Chesham;81.1
+Beur;83.9
+Bāyaram;-37.6
+Golpāyegān;21.9
+Žepče;98.3
+Silver City;-36.0
+Barinas;57.5
+Aït Bouchta;91.5
+Kasese;82.3
+Curti;23.0
+Klazienaveen;82.4
+Nefasīt;-75.0
+Novi di Modena;-67.0
+Pereslavl’-Zalesskiy;39.8
+Vyshhorod;-87.8
+Besozzo;35.8
+Coromandel;35.5
+Aspen Hill;5.7
+Medjez el Bab;51.0
+Ampelókipoi;71.0
+Zawyat Ahançal;75.0
+Cananea;-94.1
+Singhanakhon;32.6
+Genthin;33.3
+Mozhga;-35.7
+Menglie;-57.5
+Hsinchu;23.7
+Angermünde;-82.2
+Ayaş;-89.0
+Raška;-24.9
+Gabrovo;-58.2
+Fenyang;58.8
+Madhubani;42.2
+Ambohidrapeto;24.9
+Comitancillo;40.5
+Sugar Land;-72.8
+Breckerfeld;3.5
+Montelupo Fiorentino;-22.8
+Fereydūnshahr;-7.2
+Edmonton;64.3
+Marsella;97.0
+Uvarovo;-60.2
+Musiri;-74.9
+Le Relecq-Kerhuon;-36.7
+Chicago;46.5
+Dachau;-41.3
+Jīroft;-74.0
+Rothrist;70.4
+Horgen;-41.7
+Lagarto;-8.2
+Saudade;80.4
+Nampula;-23.8
+Ambohidanerana;4.1
+Santana do Cariri;31.5
+Vyshneve;-87.6
+Northlake;35.4
+Mellacheruvu;-87.8
+Lloyd;-75.0
+Castelo Branco;-88.0
+Valga;9.1
+Gonghe;-52.1
+Barguna;38.8
+Danvers;-73.4
+Streetly;17.9
+San José de las Lajas;36.5
+Joplin;29.4
+Tehran;-23.5
+Angul;-31.7
+Ridgewood;-73.6
+San Pedro Perulapán;29.5
+Obernai;18.9
+Chini;26.9
+Khulm;-56.9
+Amposta;99.3
+Duarte;-13.9
+Azusa;-0.3
+Kaarst;24.5
+Wulong;-47.7
+Valenciennes;76.6
+Puebloviejo;41.0
+Sahave;52.9
+Pirna;80.1
+Gateway;-79.8
+Ban Huai Hin;42.2
+Ban Ang Sila;18.3
+Rivière-du-Loup;-99.5
+Nova Crnja;-19.4
+Ban Ang Sila;82.7
+Dewās;-49.7
+Irungalūr;92.4
+Rancho Arriba;-26.1
+Itapiranga;-55.6
+Tummapūdi;19.4
+Matamoros;-21.9
+Besançon;48.4
+Vladimirci;9.4
+San Ġiljan;40.2
+Kocaeli;-98.3
+Harpur Pūsa;-1.7
+Dalgān;-67.9
+Dargaz;-58.2
+Le Locle;-31.4
+Gararu;-91.4
+Carcassonne;-78.7
+Telwa;37.1
+Pārvatipuram;-35.1
+Petroúpoli;41.3
+Schwaigern;83.4
+Bayombong;-81.7
+Mastchoh;-0.2
+Ankilimivory;88.2
+Plaisir;52.8
+Namakadu;-22.5
+San José de Aerocuar;-21.8
+Tavagnacco;-71.3
+Yuncos;-34.5
+Semīrom;23.4
+Yeovil;-2.2
+Babati;-29.3
+El Reno;29.5
+Zhatay;92.7
+Uppidamangalam;1.0
+Tallbīsah;86.7
+Jayrūd;-69.1
+Aït Faska;-24.8
+Grande Saline;74.4
+Stolin;65.0
+Tori-Bossito;45.4
+Casinhas;-45.6
+Piñan;-71.9
+Gobārdānga;48.5
+Pacatuba;34.5
+Carlos Barbosa;80.1
+Maputo;46.2
+Mitrapur;-67.0
+Darsi;36.8
+Wombourn;-29.0
+Hương Canh;-88.3
+Govindāpuram;97.4
+Cistérniga;-61.6
+Ma’mūnīyeh;-23.5
+Cross Lanes;32.0
+Pionerskiy;92.3
+Baku;19.0
+Changde;32.5
+Tamponala;27.8
+Gōtsuchō;-12.2
+Las Cabezas de San Juan;47.6
+Paracuellos de Jarama;77.2
+Baiheqiao;-15.1
+Yangirabot;-33.2
+Hillsborough;39.1
+West Hollywood;-35.1
+Rho;-44.1
+Ezequiel Montes;-85.4
+Šoštanj;-46.9
+Delta;-10.3
+Carei;49.4
+Debre Zeyit;71.8
+Cuenca;56.6
+Mummidivaram;47.9
+Belo Campo;-70.7
+San Carlos City;-95.9
+Nerupperichchal;3.0
+Kilifi;35.0
+Croissy-sur-Seine;-90.8
+Tlaxcoapan;-21.8
+Třebíč;-2.7
+Moorreesburg;-97.3
+Bắc Giang;40.4
+Pobé;21.6
+Arpaçay;-83.1
+Uruçuca;-52.1
+Quixadá;-93.3
+Patiāla;-10.1
+Penig;-94.1
+Anjanazana;-16.6
+Budrio;-17.9
+San Ġiljan;38.2
+Rodolfo Sánchez Taboada;4.3
+Mozhga;73.1
+Kalyānpur;-48.0
+Pokhvistnevo;56.0
+Lewe;65.5
+La Sierpe;-71.9
+Ryde;5.9
+Alebtong;12.0
+Rygge;81.1
+Camaligan;-91.0
+Ibirapitanga;21.8
+Konibodom;-78.1
+South Houston;-58.1
+Yurga;-86.9
+Marki;55.2
+Conceição do Almeida;12.4
+Teapa;28.5
+Huebampo;10.9
+Compostela;84.1
+Natchitoches;-14.1
+Solymár;85.2
+Plottier;89.4
+Gudikallu;24.2
+Kāmākhyānagar;-97.5
+Kiboga;-44.2
+Namsos;-6.6
+Rautara;-44.2
+Sultandağı;27.2
+Tadas;-18.9
+Edwardsville;-63.5
+Aboisso;-23.3
+Saint-Lô;-94.6
+Gangārāmpur;-76.5
+Indūrti;-2.2
+Sant’Ilario d’Enza;-2.1
+Jingcheng;78.6
+Bhāngar;47.8
+Knik-Fairview;88.5
+Baía Farta;-22.6
+Carregal do Sal;-42.0
+Poxoréo;-45.2
+Hải Dương;-7.3
+Rāyagada;70.2
+Pahrump;78.3
+Kingston;-26.9
+Regeneração;-92.1
+Igbanke;73.2
+Gonzales;-36.7
+Port Orange;-76.5
+Cascavel;-53.9
+Sorgun;-78.7
+Bozyazı;-55.8
+West Lampeter;71.6
+Rangsdorf;3.1
+Japeri;-31.7
+Port Alfred;-73.6
+Kānchrāpāra;-35.7
+Steinfeld;-5.5
+Rāmdiri;-66.8
+Błonie;-54.4
+Pennsauken;30.9
+Podatūrpeta;80.8
+Kempele;-84.8
+Half Moon Bay;60.3
+Noisy-le-Grand;27.1
+Rumoi;-56.8
+Nanchital de Lázaro Cárdenas del Río;-99.6
+Sompeta;6.0
+Tsotsin-Yurt;-20.9
+Altamira do Maranhão;78.3
+Meda;30.4
+Bielsko-Biała;12.9
+Gaffney;54.1
+Andorra la Vella;10.9
+Teminabuan;57.4
+Arājpur;-80.8
+Nānguneri;38.1
+Harqalah;2.1
+Del Gallego;-36.7
+Longbenton;-98.4
+Dinnington;-62.9
+Barinas;58.4
+Yağlıdere;34.5
+Kyotera;-25.3
+Narwāna;28.2
+Pančevo;-21.3
+Kopřivnice;-95.1
+Bevonotra;15.9
+Farnley;-45.4
+Papillion;-20.1
+Yuza;-77.1
+Al Qbab;-98.5
+Teningen;-59.4
+Afula;88.8
+Ickenham;75.5
+Büyükçekmece;-24.9
+Volgodonsk;75.7
+Rio Branco;98.4
+Mazhang;14.0
+Sisian;-58.7
+Ottobrunn;-43.6
+Glória;71.7
+Inverigo;-37.4
+Locorotondo;57.1
+Molėtai;-67.9
+Adrogue;-86.1
+Veldhoven;58.6
+Ocatlán;72.0
+Jesús María;-92.5
+Agrigento;31.1
+Catu;-89.1
+Lanškroun;-54.1
+Cruces;-54.8
+Baroni Khurd;-97.7
+Dalgān;-86.1
+Hesarghatta;60.3
+Ans;-53.9
+Parabiago;29.6
+Monteros;-64.5
+Kapoeta;-71.5
+An Thành B;21.5
+Tadjourah;32.0
+Ban Tap Tao;-83.0
+Santa Cruz do Rio Pardo;43.0
+Sihma;47.6
+Abéché;89.2
+Uruçuca;-22.2
+Rāsipuram;58.9
+Ji’an Shi;70.5
+Hobe Sound;-2.0
+Sōja;-32.5
+Yanchep;-18.2
+Aguaí;-73.1
+Akkuş;2.7
+Kasibu;61.4
+Thalwil;-18.6
+Waldkirch;-74.4
+Ahmadābād;93.2
+Kalangala;84.7
+Kapsabet;21.1
+Betanty;93.0
+West Carson;46.1
+San José de Aerocuar;-13.6
+Campbellton;-2.3
+Sakākā;19.9
+Kanyākulam;-51.4
+Christchurch;-47.8
+Tekit;64.3
+Kaikaram;17.2
+Toboali;49.0
+Kezi;46.4
+Achères;13.1
+Cedar Hill;76.8
+Imst;-29.0
+Ichnia;2.1
+Police;88.7
+Chorkŭh;-8.6
+Collinsville;73.3
+West Columbia;-17.9
+Coondapoor;-86.3
+Tolūprpatti;72.7
+Tissemsilt;24.2
+Lanciano;-88.6
+Acala;68.7
+Krasnozavodsk;-14.1
+Hövelhof;-79.8
+Phatthaya;43.5
+Balayan;-30.5
+Cacaopera;-73.5
+Zlín;-63.0
+Watampone;58.0
+Myeik;-78.2
+Rio Branco;79.1
+Baldeogarh;-55.4
+Kuşadası;-20.7
+Pilis;-11.8
+Lenguazaque;19.8
+Gīmbī;37.4
+Al Balyanā;21.6
+Al Jumaylīyah;-81.6
+Tyngsborough;60.8
+Opera;29.4
+Villa González;67.7
+Harwood Heights;-55.8
+Kīlminnal;-88.7
+Sivas;61.9
+Dossenheim;2.7
+Lukovica;51.5
+Ossett;59.4
+Ḩalwān;41.0
+Baranavichy;24.1
+Parigi;-87.8
+Hashima;-33.5
+Uarini;77.8
+Esenyurt;-8.6
+Widnes;-6.4
+Çayeli;31.6
+Löwenberg;-91.5
+Hohenstein-Ernstthal;-64.0
+Jevargi;-13.8
+Hoh Ereg;-58.7
+Château-d’Olonne;-41.9
+Phichit;-37.1
+Berkley;60.0
+Hindupur;49.3
+East Hampton;58.7
+São João do Triunfo;-13.6
+Paianía;-35.8
+Nether Providence;61.4
+Barguna;-95.9
+Jijel;73.0
+Balya;29.3
+South El Monte;-79.9
+Owosso;4.1
+Meddappakkam;-15.6
+Kaunas;-72.3
+Pocatello;15.8
+Słubice;-26.5
+Pruszków;60.2
+Stadthagen;-99.9
+General Santos;37.7
+Markala;65.8
+Maroviro;87.0
+Kasibu;-80.3
+Aguaí;54.3
+Marina;78.7
+Mar’’ina Horka;80.6
+Sorø;-23.7
+Musashino;-42.3
+Montalto Uffugo;-71.6
+Canteras;-89.2
+Palmácia;90.8
+Ghātāl;56.6
+Falls;-38.9
+Dondo;82.7
+North Kingstown;64.3
+Möng Tun;95.5
+Palmares;24.7
+Maragondon;-56.3
+Hagonoy;39.2
+Horb am Neckar;-23.0
+Celorico de Basto;17.5
+Marki;60.5
+Gaillac;-4.1
+Llallagua;50.5
+Fihaonana;84.3
+Hālīsahar;-93.2
+Starše;46.9
+Skhour Rehamna;27.4
+Akkuş;78.1
+Königswinter;97.1
+Banī ‘Ubayd;-41.0
+Berck-sur-Mer;49.1
+Belëv;-31.0
+Minamisatsuma;-85.8
+Mirandela;-60.7
+Lincolnia;-51.1
+Candelaria;35.3
+Indramayu;75.9
+Hamīra;-90.5
+Çine;-14.3
+Conceição do Almeida;-29.9
+Lismore;86.7
+Guarda;38.7
+Howli;14.9
+Sturgeon Bay;-40.8
+Corbetta;85.4
+Butte;30.1
+Mbamba Bay;42.7
+Sodražica;-27.8
+Konkavāripalle;52.3
+Coroico;5.2
+Mount Laurel;-52.0
+Siteki;-21.4
+Kardzhali;-12.4
+Do Gonbadān;69.1
+Cosmópolis;-31.7
+Glückstadt;-52.2
+Mettet;-36.1
+Wasquehal;22.1
+Ochakiv;91.2
+Rathfarnham;27.4
+Beekman;-73.2
+Baza;21.9
+Santa Eugenia;98.7
+Baruāri;-97.6
+Radolfzell am Bodensee;-94.9
+Winchester;11.6
+Carmo de Minas;93.3
+Itapiranga;34.0
+Mengla;-93.6
+Ostrołęka;-13.5
+Qulan;-13.2
+Mokpo;-21.6
+Dalupo;-19.9
+East Goshen;25.2
+Imi n’Oulaoun;-47.5
+Arsin;52.0
+Altônia;96.3
+Roccastrada;17.1
+Remígio;-97.6
+Seyyedān;11.3
+Al Jīzah;42.7
+Krosno Odrzańskie;27.5
+Hillview;81.4
+South Portland;40.7
+Skikda;77.2
+Adamankottai;-24.1
+Quimperlé;-79.8
+Oeiras do Pará;-0.0
+Vadakādu;40.5
+Santa Teresinha;38.7
+Bronkhorstspruit;-94.4
+Delta;-49.1
+Empalme;90.9
+Yahotyn;80.4
+Licata;-79.8
+Santa Cruz Michapa;-37.4
+Shōō;-69.7
+Villeneuve-Loubet;33.2
+Joünié;-55.9
+Masvingo;-80.5
+Dingcheng;-32.0
+Peralta;1.5
+Kościelisko;81.6
+Kaimāti;-47.5
+Taormina;-30.5
+Olten;-76.5
+Sant’Ilario d’Enza;-17.7
+Milicz;-12.2
+Romblon;32.4
+Krāslava;-73.3
+Penacova;-26.8
+Ambohidronono;-59.6
+Hamm;56.6
+Črenšovci;-78.0
+Ochakiv;47.8
+Masindi Port;83.6
+Kafr Qāsim;-71.3
+Höchstadt an der Aisch;5.9
+Casapulla;-66.1
+Wishaw;-47.2
+Komen;-49.2
+Nabua;-61.2
+Iruma;-35.7
+Gonghe;5.1
+Pittsburgh;-98.8
+Makilala;29.5
+Dondon;82.8
+Dishāshah;60.9
+Chaparral;-46.8
+Mahatsinjony;-42.4
+Bhīmunipatnam;78.9
+Kangal;-23.7
+Radyvyliv;-58.7
+Zuyevka;-26.3
+Galhinna;36.7
+Cihuatlán;-73.3
+Maevka;-33.0
+Przemyśl;40.4
+Sabaneta de Yásica;97.3
+Urandi;41.3
+Chinú;1.3
+Yağlıdere;31.0
+Chandili;-62.5
+Santa Cruz de Bezana;57.0
+Værløse;-39.5
+Purranque;-21.2
+Chitaldrug;-65.3
+Olney;-16.5
+Varzaneh;-83.7
+Deniliquin;-89.8
+Funyan Bīra;-38.1
+Sakawa;77.0
+Comendador;8.2
+Soldato-Aleksandrovskoye;82.1
+Pointe-Claire;68.4
+Gandikunta;-20.3
+Sihu;-20.8
+Fernley;98.1
+Monclova;66.4
+Beasain;-70.9
+Qahderījān;77.7
+Tampico;-68.4
+Ibiúna;11.9
+Liugoucun;-62.8
+Mahaditra;25.3
+Ramainandro;-59.1
+Najafgarh;-72.7
+Sant’Arpino;2.6
+Labinsk;50.9
+Tanghin-Dassouri;-12.7
+Torelló;15.5
+Garden Grove;87.8
